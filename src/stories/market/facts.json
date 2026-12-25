@@ -1,0 +1,189 @@
+[
+  {
+    "id": "mk-rock",
+    "claim": "Märket is a bare rock just over 300 metres long. An 1811 description of the border says the line cuts it in two.",
+    "sources": [
+      {
+        "title": "Swedish government bill 1983/84:202, page 5",
+        "url": "https://lagen.nu/prop/1983/84:202",
+        "lang": "sv",
+        "quote": "Skäret Märket i Ålands hav är en kal klippa. Skäret har sin största längd i ungefär öst-västlig riktning — f.n. drygt 300 meter vid normalt vattenstånd",
+        "translation": "The skerry of Märket in the Sea of Åland is a bare rock. It is longest in a roughly east–west direction, at present just over 300 metres at normal water level.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Finnish–Swedish boundary commissions, 1981 boundary papers, part III, page 4",
+        "url": "https://histdoc.net/pdf/Market%201979,%201981%20-%20valtuuskuntien%20ohjeet.pdf",
+        "lang": "fr",
+        "quote": "elle coupe en deux le rocher Märket",
+        "translation": "it cuts in two the rock Märket",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "mk-unmarked",
+    "claim": "Nobody marked the border on the rock itself until 1982.",
+    "sources": [
+      {
+        "title": "Swedish parliament, Committee on Civil Law, report LU 1984/85:16, page 10",
+        "url": "https://data.riksdagen.se/dokument/G801LU16.html",
+        "lang": "sv",
+        "quote": "Någon utmärkning av gränsen på Märket har aldrig skett.",
+        "translation": "The border on Märket has never been marked out.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Pekka Tätilä, secretary to the Finnish commission, Rajamme Vartijat 5/1987, with English translation",
+        "url": "https://www.qsl.net/pa8km/borderland/europa/fi-se-market_bestanden/Rajamme-Vartijat_5-1987-gecorrigeerd.pdf",
+        "lang": "en",
+        "quote": "The work relating to the border demarcation on Märket was carried out on the 10th and 11th of May 1982.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "mk-storm",
+    "claim": "In May 1885 a storm washed the lighthouse builders' materials into the sea. The lamp was first lit on 10 November 1885.",
+    "note": "Both sources give the storm and the lighting date. The detail about tying the boat to the sea marker comes only from the boundary papers.",
+    "sources": [
+      {
+        "title": "Finnish–Swedish boundary commissions, 1981 boundary papers, part III, page 3",
+        "url": "https://histdoc.net/pdf/Market%201979,%201981%20-%20valtuuskuntien%20ohjeet.pdf",
+        "lang": "fi",
+        "quote": "Majakan rakentajat pelastautuivat kuitenkin veneeseen, joka onnistuttiin sitomaan merimerkin huippuun kiinni. Marraskuun 10 päivänä 1885 majakka tarkastettiin ja se sytytettiin silloin myös ensimmäisen kerran.",
+        "translation": "The lighthouse builders saved themselves in a boat, which they managed to tie to the top of the sea marker. On 10 November 1885 the lighthouse was inspected and lit for the first time.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Finnish Lighthouse Society, Märket diary (2017)",
+        "url": "https://www.majakkaseura.fi/?p=6386",
+        "lang": "en",
+        "quote": "an unexpected storm hit Märket on 15.5. and wiped the ready constructions as well as all the materials on the sea",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "mk-side",
+    "claim": "The lighthouse stood about 45 metres inside the Swedish half, and the official papers don't say why.",
+    "note": "Sources differ on the reason. The Finnish Lighthouse Society says the authorities thought the whole rock was Finnish. Sweden's parliament looked and found no explanation in the boundary papers.",
+    "sources": [
+      {
+        "title": "Swedish parliament, Committee on Civil Law, report LU 1984/85:16, page 10",
+        "url": "https://data.riksdagen.se/dokument/G801LU16.html",
+        "lang": "sv",
+        "quote": "Orsaken till att fyranläggningen uppförts på svenskt territorium framgår inte av propositionen eller gränshandlingarna.",
+        "translation": "The reason the lighthouse was built on Swedish territory is not stated in the bill or the boundary documents.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Finnish Lighthouse Society, Märket diary (2017)",
+        "url": "https://www.majakkaseura.fi/?p=6386",
+        "lang": "en",
+        "quote": "it was build on the highest point on the island and the authorities had the impression that the whole islet was Finnish territory",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Our measurement from the official border points",
+        "kind": "measurement",
+        "how": "The middle of the lighthouse is 44 metres west of the rock's official midpoint. The Swedish bill puts the whole site 35 to 60 metres west of it.",
+        "url": "https://lagen.nu/prop/1983/84:202",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "mk-1810",
+    "claim": "The new border had to be based on the rock as it was in 1810. The rock had risen about a metre since then.",
+    "sources": [
+      {
+        "title": "Swedish government instructions of 17 September 1981, in the 1981 boundary papers, part III, page 8",
+        "url": "https://histdoc.net/pdf/Market%201979,%201981%20-%20valtuuskuntien%20ohjeet.pdf",
+        "lang": "sv",
+        "quote": "Gränsen dras med utgångspunkt i de geografiska förhållanden som rådde 1810.",
+        "translation": "The border is to be drawn on the basis of the geography as it was in 1810.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Pekka Tätilä, secretary to the Finnish commission, Rajamme Vartijat 5/1987, with English translation",
+        "url": "https://www.qsl.net/pa8km/borderland/europa/fi-se-market_bestanden/Rajamme-Vartijat_5-1987-gecorrigeerd.pdf",
+        "lang": "en",
+        "quote": "The land elevation on Märket was estimated to have been one meter from the year 1810 until the year 1980.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "mk-swap",
+    "claim": "The lighthouse site went to Finland and an equal area went to Sweden: 3,913 m² each way.",
+    "sources": [
+      {
+        "title": "Swedish government bill 1983/84:202, page 6",
+        "url": "https://lagen.nu/prop/1983/84:202",
+        "lang": "sv",
+        "quote": "ett område om 3913 kvadratmeter öster om den nuvarande riksgränsen överförs till Sverige medan ett lika stort område kring fyrplatsen och alltså väster om den nuvarande gränsen förs över till Finland",
+        "translation": "an area of 3,913 square metres east of the present border is transferred to Sweden, while an equally large area around the lighthouse, west of the present border, is transferred to Finland",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Our measurement from the official border points",
+        "kind": "measurement",
+        "how": "From the 2006 survey coordinates (page 84 of the document), the two pieces measure 3,910 m² each.",
+        "url": "https://www.maanmittauslaitos.fi/sites/maanmittauslaitos.fi/files/Suomen_valtakunnanrajat/FIN-SWE_Valtakunnanraja_Riksgr%C3%A4nsen_2006/FIN-SWE_Raja_Asiakirjat.pdf",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "mk-official",
+    "claim": "The line is fixed with three brass bolts and eight drill holes, and took effect on 1 August 1985.",
+    "sources": [
+      {
+        "title": "Finnish–Swedish boundary review 2006, page 78",
+        "url": "https://www.maanmittauslaitos.fi/sites/maanmittauslaitos.fi/files/Suomen_valtakunnanrajat/FIN-SWE_Valtakunnanraja_Riksgr%C3%A4nsen_2006/FIN-SWE_Raja_Asiakirjat.pdf",
+        "lang": "fi",
+        "quote": "Pisteet 2, 3, 4, 5, 6, 7, 8 ja 9 on kaikki merkitty kallioon poranreiällä. Piste nro 1 on merkitty messinkipultilla.",
+        "translation": "Points 2, 3, 4, 5, 6, 7, 8 and 9 are all marked with a drill hole in the rock. Point 1 is marked with a brass bolt.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Exchange of notes between Sweden and Finland, SÖ 1985:52 (14 June 1985)",
+        "url": "https://www.regeringen.se/contentassets/a573b68a237b4a4386c8c764e5f90044/skriftvaxling-med-finland-om-andring-av-riksgransen-mellan-sverige-och-finland-helsingfors-den-14-juni-1985.pdf",
+        "lang": "sv",
+        "quote": "att gälla från och med den 1 augusti 1985",
+        "translation": "to apply from 1 August 1985",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Pekka Tätilä, secretary to the Finnish commission, Rajamme Vartijat 5/1987, with English translation",
+        "url": "https://www.qsl.net/pa8km/borderland/europa/fi-se-market_bestanden/Rajamme-Vartijat_5-1987-gecorrigeerd.pdf",
+        "lang": "en",
+        "quote": "The border points 1, 11 and 12 were marked using brass bolts embedded in the rock.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "mk-landing",
+    "claim": "People from both countries may land anywhere on the rock, whichever side of the line it is.",
+    "sources": [
+      {
+        "title": "Finnish foreign ministry instructions of 29 September 1981, in the 1981 boundary papers, part III, page 8",
+        "url": "https://histdoc.net/pdf/Market%201979,%201981%20-%20valtuuskuntien%20ohjeet.pdf",
+        "lang": "fi",
+        "quote": "kummankin maan kansalaisten ja viranomaisten perinteiset oikeudet nousta maihin Märketillä säilyvät murtoviivasta huolimatta ennallaan",
+        "translation": "the traditional rights of citizens and authorities of both countries to land on Märket remain unchanged despite the zigzag line",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Swedish parliament, Committee on Civil Law, report LU 1984/85:16, page 9",
+        "url": "https://data.riksdagen.se/dokument/G801LU16.html",
+        "lang": "sv",
+        "quote": "gå i land var som helst på skäret",
+        "translation": "go ashore anywhere on the skerry",
+        "checked": "2026-12-25"
+      }
+    ]
+  }
+]

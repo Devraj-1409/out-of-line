@@ -1,0 +1,165 @@
+[
+  {
+    "id": "hi-rock",
+    "claim": "Hans Island, or Tartupaluk in Greenlandic, is an uninhabited rock of about 1.2 square kilometres, roughly halfway between Canada and Greenland, which is part of the Kingdom of Denmark.",
+    "note": "Many articles say 1.3 square kilometres. The three governments say 1.2, and so does our own measurement.",
+    "sources": [
+      {
+        "title": "Joint press release of Canada, Denmark and Greenland (14 June 2022)",
+        "url": "https://via.ritzau.dk/pressemeddelelse/13653450/canada-and-the-kingdom-of-denmark-together-with-greenland-reach-historic-agreement-on-longstanding-boundary-disputes",
+        "lang": "en",
+        "quote": "The island is approximately 1.2 km², uninhabited and without vegetation or wildlife.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Library of Congress, In Custodia Legis (June 2022)",
+        "url": "https://blogs.loc.gov/law/2022/06/the-hans-island-peace-agreement-between-canada-denmark-and-greenland/",
+        "lang": "en",
+        "quote": "the Danish semi-autonomous country of Greenland (Kalaalit Nunaat). The 1973 treaty deliberately left the border undefined through tiny, uninhabited Hans Island (Tartupaluk), which lies midway between the two countries.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Our measurement on OpenStreetMap",
+        "kind": "measurement",
+        "how": "Area 1.19 km². Shortest distance to Ellesmere Island (Canada) 17.6 km, to Greenland 16.6 km.",
+        "url": "https://www.openstreetmap.org/copyright",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "hi-1973",
+    "claim": "When Canada and Denmark agreed on their sea border in 1973, they couldn't agree on Hans Island, so the agreement left it out.",
+    "note": "The line came up to the island on one side and carried on from the other.",
+    "sources": [
+      {
+        "title": "The NCLOS Blog, Arctic University of Norway (2022)",
+        "url": "https://site.uit.no/nclos/?p=965",
+        "lang": "en",
+        "quote": "When Canada and Denmark (Greenland) negotiated their boundaries in 1973, they were unable to agree on the issue of sovereignty over Hans Island. The 1973 agreement accordingly leaves Hans Island out",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Policy Magazine",
+        "url": "https://www.policymagazine.ca/as-canada-sides-with-greenland-and-denmark-a-reminder-of-the-whisky-war/",
+        "lang": "en",
+        "quote": "In 1973, Canada and Denmark ratified a treaty delineating a continental shelf border in the Nares Strait but deliberately left unresolved the status of Hans Island.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "hi-bottles",
+    "claim": "In 1984 the Danish minister for Greenland, Tom Høyem, flew to the island by helicopter, raised a Danish flag and left a bottle. Canadian and Danish visitors then took turns putting up their own flag and leaving a bottle, Canadian whisky or Danish schnapps.",
+    "note": "Who started it is disputed: one account says Canadian soldiers left a flag and whisky earlier in 1984. The first Danish bottle is called schnapps in most accounts and brandy in others. The writer Kenn Harper says the helicopter pilot went back for it later and drank it with his colleagues. Accounts say the swapping went on for about two decades, but nobody seems to have kept count.",
+    "sources": [
+      {
+        "title": "Kenn Harper, Nunatsiaq News",
+        "url": "https://nunatsiaq.com/stories/article/taissumani_august_29_1871_-_hall_names_hans_island/",
+        "lang": "en",
+        "quote": "Tom Høyem, the Danish minister for Greenland, chartered a helicopter from Thule Air Base to the island and raised a Danish flag, leaving a bottle of Denmark’s finest schnapps at its base. … What Minister Høyem never knew, in 1984, was that the Danish helicopter pilot who flew him to the island retrieved the famous bottle",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Lackenbauer and Nielsen, Arctic Yearbook 2022",
+        "url": "https://arcticyearbook.com/images/yearbook/2022/Briefing-Notes/3BN_-_AY2022_Lackenbauer_Nielsen.pdf",
+        "lang": "en",
+        "quote": "Canada responded in kind with its own sign, a Canadian flag, and bottles of Canadian Club whiskey. This comical dance continued for the next two decades",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "CBC News (14 June 2022)",
+        "url": "https://www.cbc.ca/news/politics/canada-denmark-reach-hans-island-deal-after-50-year-dispute-1.6487325",
+        "lang": "en",
+        "quote": "Military ships visiting the island in the 1980s planted flags and bottles of Canadian whiskey or Danish schnapps to stake their claims.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "hi-split",
+    "claim": "On 14 June 2022 Canada, Denmark and Greenland agreed to split the island along a natural ravine that crosses it from south to north. The west goes to Canada, the east to Greenland.",
+    "note": "On our map, drawn from OpenStreetMap, the Canadian part is 0.52 square kilometres and the part in Greenland 0.68. At the signing the ministers swapped bottles one last time.",
+    "sources": [
+      {
+        "title": "Joint press release of Canada, Denmark and Greenland (14 June 2022)",
+        "url": "https://via.ritzau.dk/pressemeddelelse/13653450/canada-and-the-kingdom-of-denmark-together-with-greenland-reach-historic-agreement-on-longstanding-boundary-disputes",
+        "lang": "en",
+        "quote": "The land boundary on the island follows the natural ravine that runs the length of the island generally in a north to south direction.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "CBC News (14 June 2022)",
+        "url": "https://www.cbc.ca/news/politics/canada-denmark-reach-hans-island-deal-after-50-year-dispute-1.6487325",
+        "lang": "en",
+        "quote": "A border separating the countries will follow a rift in the island that stretches from north to south.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Danish parliament, motion B 14 (2023), notes on article 4",
+        "url": "https://retsinformation.dk/api/pdf/239124",
+        "lang": "da",
+        "quote": "rådet øst for landegrænsen er en del af Grønland, og området vest for landegrænsen er en del af Canada.",
+        "translation": "the area east of the land border is part of Greenland, and the area west of the land border is part of Canada.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "hi-second",
+    "claim": "The border across the island is about 1.2 kilometres long. It gives Canada its first land border with any country other than the United States.",
+    "sources": [
+      {
+        "title": "Danish parliament, motion B 14 (2023)",
+        "url": "https://retsinformation.dk/api/pdf/239124",
+        "lang": "da",
+        "quote": "verdens korteste landegrænser på en ø (1,2 km)",
+        "translation": "[one of] the world's shortest land borders on an island (1.2 km)",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "The Telegraph, on Yahoo News (June 2022)",
+        "url": "https://www.yahoo.com/news/solve-international-row-canada-denmark-131509984.html",
+        "lang": "en",
+        "quote": "marking Canada's first shared land border with a country other than the US",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Our measurement on OpenStreetMap",
+        "kind": "measurement",
+        "how": "Length of the border on land 1,232 m.",
+        "url": "https://www.openstreetmap.org/copyright",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "hi-status",
+    "claim": "The agreement was signed in 2022, but we found no sign that it is in force yet.",
+    "note": "Greenland's parliament approved it in 2023. It starts to count once both sides confirm that their own procedures are complete. At the end of 2024 Canada said that rules for the border on the island were the last step. On 25 December 2026 its treaty register still showed only the signatures. Worth checking again.",
+    "sources": [
+      {
+        "title": "Government of Canada, Arctic Foreign Policy (2024)",
+        "url": "https://international.canada.ca/en/global-affairs/corporate/reports/arctic-policy-2024",
+        "lang": "en",
+        "quote": "This is the last step before the agreement can come into force, which Canada is committed to completing in the near future.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Canada Treaty Information, entry 105726",
+        "url": "https://www.treaty-accord.gc.ca/details.aspx?id=105726&lang=eng",
+        "lang": "en",
+        "quote": "Mélanie Joly - Minister of Foreign Affairs - Ottawa - 14 June 2022",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Danish parliament, motion B 14 (2023), notes on article 6",
+        "url": "https://retsinformation.dk/api/pdf/239124",
+        "lang": "da",
+        "quote": "træder aftalen i kraft, når der er udvekslet diplomatiske noter om, at de respektive interne procedurer for aftalens ikrafttrædelse er fuldført.",
+        "translation": "the agreement enters into force when diplomatic notes have been exchanged saying that each side's internal procedures for its entry into force are complete.",
+        "checked": "2026-12-25"
+      }
+    ]
+  }
+]

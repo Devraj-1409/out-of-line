@@ -1,0 +1,57 @@
+<section class="story" id="gambia" data-where="Gambia and Senegal" data-inks="#f3d35b #5cc9a7">
+  <section class="step" id="gambia-river">
+    <div class="card">
+      <h2>The Gambia</h2>
+      <p>
+        <mark class="b">The Gambia</mark> is a country wrapped around a river. <mark class="a">Senegal</mark> is on every
+        side except the sea.<a class="src" data-fact="gm-around"></a>
+      </p>
+      <p>
+        It's the smallest country on the African mainland: about 50 km wide near the sea, and half that
+        upstream.<a class="src" data-fact="gm-size"></a>
+      </p>
+    </div>
+  </section>
+
+  <section class="step play" id="gambia-boat" data-auto="gambia-sail=0 1s, gambia-sail=100 9s">
+    <div class="card">
+      <h3>Sail the border</h3>
+      <p>
+        In 1889 Britain and France agreed that upriver the border should stay 10 km from the
+        river.<a class="src" data-fact="gm-line"></a> Sail up it and see what that draws.
+      </p>
+      <label class="slide">Sail upriver<input type="range" id="gambia-sail" min="0" max="100" step="0.5" value="0" /></label>
+      <p class="result" id="gambia-sail-result" aria-live="polite"></p>
+      <p id="gambia-after" hidden>
+        The far end curves round an old landing place. Britain agreed to give that to France in 1904, in a deal over
+        fishing in Newfoundland, but the border still bends round it.<a class="src" data-fact="gm-end"></a>
+      </p>
+    </div>
+  </section>
+
+  <section class="step play" id="gambia-cannon" data-auto="gambia-fire 1s">
+    <div class="card">
+      <h3>About that cannon</h3>
+      <p>
+        People like to say a gunboat fired its cannon to both sides, and the border went where the balls landed. A
+        historian looked for that story in the French and British archives and found no trace of
+        it.<a class="src" data-fact="gm-cannon"></a>
+      </p>
+      <div class="buttons"><button type="button" class="b" id="gambia-fire">Fire</button></div>
+      <p class="result" id="gambia-fire-result" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="step" id="gambia-bridge" data-auto="gambia-race 6.7s">
+    <div class="card">
+      <h3>The long way round</h3>
+      <p>
+        The Gambia sits between the north of Senegal and its south. Lorries used to queue for a ferry, sometimes for 10
+        to 20 days, or make a detour of about 400 km. In January 2019 a bridge
+        opened.<a class="src" data-fact="gm-bridge"></a>
+      </p>
+      <div class="buttons"><button type="button" class="plain" id="gambia-race">Send two lorries</button></div>
+      <p class="result" id="gambia-race-result" aria-live="polite"></p>
+    </div>
+  </section>
+</section>

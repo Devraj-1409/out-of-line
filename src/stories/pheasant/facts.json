@@ -1,0 +1,196 @@
+[
+  {
+    "id": "ph-island",
+    "claim": "The island is just over 200 metres long and about 40 metres wide. Nobody lives on it.",
+    "sources": [
+      {
+        "title": "French Ministry of Foreign Affairs, heritage note on the island",
+        "url": "https://www.diplomatie.gouv.fr/files/files/le-ministere/lieux-emblematiques/13_notice_hendaye-faisans_complete_v2.pdf",
+        "lang": "fr",
+        "quote": "longue d’environ 200 mètres et large de 40",
+        "translation": "about 200 metres long and 40 wide",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Chris Bockman, BBC News (28 January 2018)",
+        "url": "https://www.bbc.com/news/stories-42817859",
+        "lang": "en",
+        "quote": "no-one lives there … The island is tiny - just over 200m long and 40m wide.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Our measurement of the island on OpenStreetMap",
+        "kind": "measurement",
+        "how": "The two furthest points of the outline are 218 metres apart. The area is about 6,570 m², between the official French and Basque figures.",
+        "url": "https://www.openstreetmap.org/copyright",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "ph-ducks",
+    "claim": "There are no pheasants on Pheasant Island. When Victor Hugo passed in July 1843 he saw a cow and three ducks, and joked that they had been hired to play the part.",
+    "note": "Hugo's own travel notes give the day, 29 July. The year comes from El País.",
+    "sources": [
+      {
+        "title": "Victor Hugo, En voyage, volume II (1910 edition), Alpes et Pyrénées",
+        "url": "https://fr.wikisource.org/wiki/En_voyage,_tome_II_(Hugo,_%C3%A9d._1910)/Alpes_et_Pyr%C3%A9n%C3%A9es/C/6",
+        "lang": "fr",
+        "quote": "Il n’y a pas de faisans dans l’île des Faisans, qui n’est qu’une façon de plateau vert. Une vache et trois canards représentent les faisans ; comparses loués sans doute pour faire ce rôle à la satisfaction des passants.",
+        "translation": "There are no pheasants on Pheasant Island, which is just a sort of green plateau. A cow and three ducks represent the pheasants: extras, no doubt hired to play the part for the satisfaction of passers-by.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Lorenzo Calonge, El País (July 2017)",
+        "url": "https://politica.elpais.com/politica/2017/07/06/diario_de_espana/1499348333_309059.html",
+        "lang": "es",
+        "quote": "Lo que no hay en la Isla de los Faisanes son faisanes, como lamentó el escritor francés Victor Hugo en su visita de 1843.",
+        "translation": "What Pheasant Island does not have is pheasants, as the French writer Victor Hugo lamented on his visit in 1843.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "ph-turns",
+    "claim": "Spain is in charge from 1 February to 31 July and France from 1 August to 31 January. The last handover before this was written took place on 29 July 2026, two days early, so on 25 December 2026 it was France's turn.",
+    "sources": [
+      {
+        "title": "France's National Commission on Place Names (CNIG), Countries, Territories and Cities of the World, February 2025",
+        "url": "https://cnig.gouv.fr/IMG/pdf/liste_pays_territoires_et_villes_du_monde_fev_2025.pdf",
+        "lang": "fr",
+        "quote": "Condominium franco-espagnol, sous l'autorité de l'Espagne du 1er février au 31 juillet, de la France du 1er août au 31 janvier.",
+        "translation": "Franco-Spanish condominium, under the authority of Spain from 1 February to 31 July, of France from 1 August to 31 January.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Agency report in Diario Siglo XXI, 29 July 2026",
+        "url": "https://www.diariosigloxxi.com/texto-ep/mostrar/20260729184301/espana-traspasa-francia-jurisdiccion-semestral-isla-faisanes-condominio-pequeno-mundo",
+        "lang": "es",
+        "quote": "España ha traspasado este miércoles a Francia la jurisdicción de la isla de los Faisanes … España administra del 1 de febrero al 31 de julio, y Francia del 1 de agosto al 31 de enero.",
+        "translation": "This Wednesday Spain transferred jurisdiction over Pheasant Island to France … Spain administers it from 1 February to 31 July, and France from 1 August to 31 January.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "ph-treaty",
+    "claim": "France and Spain ended 24 years of war on the island. The Treaty of the Pyrenees was negotiated there by Cardinal Mazarin and Luis de Haro and signed on 7 November 1659.",
+    "sources": [
+      {
+        "title": "French Ministry of Foreign Affairs, heritage note on the island, PDF pages 2 and 3",
+        "url": "https://www.diplomatie.gouv.fr/files/files/le-ministere/lieux-emblematiques/13_notice_hendaye-faisans_complete_v2.pdf",
+        "lang": "fr",
+        "quote": "territoire neutre situé à égale distance entre les deux rives. … Le traité, signé le 7 novembre 1659, consacre d’importants transferts territoriaux",
+        "translation": "neutral territory lying at an equal distance between the two banks. … The treaty, signed on 7 November 1659, sets out important transfers of territory",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Treaty of the Pyrenees, closing words (French text, University of Perpignan)",
+        "url": "https://mjp.univ-perp.fr/traites/1659pyrenees3.htm",
+        "lang": "fr",
+        "quote": "Faict en l'Isle dite des faisans, dans la rivière Bidassoa, entre Andaye et Irun, le septiesme novembre mil six cent cinquante-neuf.",
+        "translation": "Done on the Island called of the pheasants, in the river Bidassoa, between Andaye and Irun, the seventh of November one thousand six hundred and fifty-nine.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Frontière 64, a site about the border stones of the western Pyrenees",
+        "url": "https://frontiere-64.fr/ile-des-faisans/",
+        "lang": "fr",
+        "quote": "C’est sur cette île que le 7 novembre 1659 a été signé le traité des Pyrénées par le cardinal Mazarin et Don Luis de Haro",
+        "translation": "It was on this island that the Treaty of the Pyrenees was signed on 7 November 1659 by Cardinal Mazarin and Don Luis de Haro",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "The Connexion, English-language newspaper in France",
+        "url": "https://www.connexionfrance.com/magazine/the-tiny-basque-island-that-is-both-french-and-spanish/125386",
+        "lang": "en",
+        "quote": "an agreement between Spain and France signed on November 7, 1659 to end a war that had started in 1635",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "ph-pavilion",
+    "claim": "The two sides met in a wooden pavilion with two entrances, laid out so that neither had to cross into the other's territory. A wooden bridge led to it from each bank.",
+    "note": "The plan drawn here is a sketch. It shows the idea, not the measured building.",
+    "sources": [
+      {
+        "title": "French Ministry of Foreign Affairs, heritage note on the island",
+        "url": "https://www.diplomatie.gouv.fr/files/files/le-ministere/lieux-emblematiques/13_notice_hendaye-faisans_complete_v2.pdf",
+        "lang": "fr",
+        "quote": "pavillon en bois à double entrée, disposé de telle sorte que les représentants français et espagnols ne franchissent pas symboliquement le territoire de l’autre",
+        "translation": "wooden pavilion with two entrances, laid out in such a way that the French and Spanish representatives did not symbolically cross into each other's territory",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Chris Bockman, BBC News (28 January 2018)",
+        "url": "https://www.bbc.com/news/stories-42817859",
+        "lang": "en",
+        "quote": "Wooden bridges were extended from both sides.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Spanish Army, El Valeroso no. 12 (2019)",
+        "url": "https://ejercito.defensa.gob.es/ca/Galerias/Descarga_pdf/Unidades/Guipuzcoa/ril67/Publicaciones/El_Valeroso_nx_12_PAGINA_DOBLE.pdf",
+        "lang": "es",
+        "quote": "Había que hallar un punto neutral para el encuentro. Neutral y que no obligase a ninguno de los cortejos a cruzar la frontera.",
+        "translation": "A neutral place had to be found for the meeting. Neutral, and one that would not oblige either party to cross the border.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "ph-bride",
+    "claim": "Louis XIV of France and Maria Theresa of Spain met on the island in early June 1660, days before their wedding.",
+    "note": "The French Foreign Ministry calls it the couple's first meeting. The French history site Herodote says they met in Saint-Jean-de-Luz instead, where the wedding took place on 9 June.",
+    "sources": [
+      {
+        "title": "French Ministry of Foreign Affairs, heritage note on the island",
+        "url": "https://www.diplomatie.gouv.fr/files/files/le-ministere/lieux-emblematiques/13_notice_hendaye-faisans_complete_v2.pdf",
+        "lang": "fr",
+        "quote": "Ce mariage royal, destiné à renforcer la paix, sera scellé par une nouvelle entrevue des deux monarques sur l’île, et la première rencontre des deux époux début juin 1660.",
+        "translation": "This royal marriage, meant to strengthen the peace, will be sealed by another meeting of the two monarchs on the island, and by the first meeting of the couple at the beginning of June 1660.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Fronteras blog (21 November 2017)",
+        "url": "https://fronterasblog.com/2017/11/21/seis-meses-francesa-seis-meses-espanola-la-isla-de-los-faisanes-el-enclave-intermitente/",
+        "lang": "es",
+        "quote": "precisamente por el encuentro de los reyes español y francés en el lugar. … El 7 de junio de 1660 se produjo el encuentro entre los Reyes de España y Francia, en el que el primero le entregó en matrimonio a su hija María Teresa al segundo",
+        "translation": "precisely because the Spanish and French kings met at this place. … On 7 June 1660 the Kings of Spain and France met, and the first gave the second his daughter Maria Theresa in marriage",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "ph-joint",
+    "claim": "Pheasant Island doesn't change country. It belongs to France and Spain together, undivided, all year round. What passes back and forth every six months is only the job of policing it.",
+    "note": "The Treaty of Bayonne of 2 December 1856 made the island joint property. A second agreement, signed in Bayonne on 27 March 1901, set up the six-month turns, and it speaks of a right of \"vigilancia\" (policing or watching over), not of ownership. Many reports, and even a French Foreign Ministry leaflet, say sovereignty passes from one country to the other. The treaties don't say that.",
+    "sources": [
+      {
+        "title": "Treaty of Bayonne, 2 December 1856, article 27 (French text, published by the prefecture of Pyrénées-Atlantiques), PDF page 5",
+        "url": "https://www.pyrenees-atlantiques.gouv.fr/contenu/telechargement/39909/254931/file/18561202_Trait%C3%A9+des+limites+-++trait%C3%A9+de+Bayonne.pdf",
+        "lang": "fr",
+        "quote": "L'île des Faisans, connue aussi sous le nom d'île de la Conférence, à laquelle se rattachent tant de souvenirs historiques communs aux deux Nations, appartiendra, par indivis, à la France et à l'Espagne.",
+        "translation": "Pheasant Island, also known by the name of Conference Island, to which so many historical memories common to the two Nations are attached, shall belong, undivided, to France and to Spain.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Convention between Spain and France on jurisdiction in Pheasant Island, Bayonne, 27 March 1901, preamble and article 1 (Spanish text, copy hosted by dipublico.org)",
+        "url": "https://www.dipublico.org/109690/convenio-entre-espana-y-francia-reglamentando-la-jurisdiccion-en-la-isla-de-los-faisanes-firmado-en-bayona-el-27-de-marzo-de-1901/",
+        "lang": "es",
+        "quote": "perteneciente pro indiviso a España y Francia … El derecho de vigilancia en la isla de los Faisanes corresponderá por turno a España y Francia, durante seis meses, en el orden que determine la suerte.",
+        "translation": "belonging undivided to Spain and France … The right of policing in Pheasant Island shall fall to Spain and France in turn, for six months, in the order decided by lot.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Spanish Navy, page on its Bidasoa station (Ayudantía Naval del Bidasoa), read in December 2026",
+        "url": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosorganizacion/prefLang-en/03Flota--04FAM--06Comandancias-Ayudantias-Navales--10anbidasoa-es",
+        "lang": "es",
+        "quote": "la Isla de los Faisanes o de la Conferencia que pertenece pro indiviso a España y Francia, de acuerdo con el Tratado de Límites entre ambos países de 1856, y cuyo derecho de vigilancia es asumido por turno durante seis meses al año por los Comandantes Navales de ambas orillas",
+        "translation": "Pheasant Island or Conference Island, which belongs undivided to Spain and France, under the 1856 Treaty of Limits between the two countries, and whose right of policing is taken on in turn for six months a year by the Naval Commanders of the two banks",
+        "checked": "2026-12-25"
+      }
+    ]
+  }
+]

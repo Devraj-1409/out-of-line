@@ -1,0 +1,304 @@
+[
+  {
+    "id": "cb-swap",
+    "claim": "At midnight at the end of 31 July 2015, 162 enclaves changed country at once: 111 Indian ones inside Bangladesh (17,160.63 acres) became Bangladeshi, and 51 Bangladeshi ones inside India (7,110.02 acres) became Indian.",
+    "note": "The moment was fixed in documents the two governments exchanged on 6 June 2015. Reports from that night make it the midnight between Friday 31 July and Saturday 1 August. Indian law dates the change 31 July 2015; some writers say 1 August. Only the change of territory was instant: people who wanted to move had until 30 November 2015, and boundary marking and paperwork were planned to run until 30 June 2016. In enclave land alone, Bangladesh gained about 10,000 acres (roughly 41 square kilometres) more than it gave up, and the 2011 protocol says no compensation was due for that.",
+    "sources": [
+      {
+        "title": "Parliament of India, Election Laws (Amendment) Act, 2016 (No. 10 of 2016), section 3, PDF page 2",
+        "url": "https://prsindia.org/files/bills_acts/bills_parliament/2016/Election_Laws_(A)_Act,_2016.pdf",
+        "lang": "en",
+        "quote": "consequent upon the exchange of one hundred and eleven enclaves of India and fifty-one enclaves of Bangladesh with effect from 31st July, 2015, in pursuance of the Constitution (One Hundredth Amendment) Act, 2015",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "The Daily Star (Dhaka), \"Exchange of enclaves starts July 31 midnight\", 8 June 2015, quoting the documents the two governments exchanged on 6 June 2015",
+        "url": "https://www.thedailystar.net/country/exchange-enclaves-start-july-31-midnight-94063",
+        "lang": "en",
+        "quote": "India and Bangladesh agree that the Indian enclaves in Bangladesh and Bangladeshi enclaves in India exchanged pursuant to the 1974 agreement and 2011 protocol shall stand transferred to the other with effect from the midnight of July 31, 2015",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "India's Ministry of External Affairs, questions and answers on the Land Boundary Agreement (2015), PDF page 2",
+        "url": "https://www.mea.gov.in/Uploads/PublicationDocs/25214_faq_final.pdf",
+        "lang": "en",
+        "quote": "111 Indian enclaves with a total area of 17,160.63 acres in Bangladesh are to be transferred to Bangladesh, while 51 Bangladesh enclaves with an area of 7,110.02 acres in India are to be transferred to India.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Press Trust of India in Business Standard, \"India, Bangladesh exchange 162 enclaves\", 1 August 2015",
+        "url": "https://www.business-standard.com/article/pti-stories/india-bangladesh-exchange-162-enclaves-115080100696_1.html",
+        "lang": "en",
+        "quote": "Past midnight on Friday, 111 Indian enclaves measuring 17,160 acres became Bangladesh territory. Similarly, 51 Bangladesh enclaves measuring 7,110 acres became Indian territory.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "cb-pieces",
+    "claim": "162 was the number on the official list, but researchers counted nearly 200 separate pieces. Brendan Whyte's 2002 study found 106 Indian and 92 Bangladeshi ones, including 24 enclaves inside enclaves and one nested a level deeper still.",
+    "note": "The official list left out the enclaves inside enclaves and put some scattered pieces under one number, so the two counts don't line up. The historian Willem van Schendel gives 123 Indian and 74 Bangladeshi enclaves (197 in all) and wrote in 2002 that the basis for 111 and 51 was unclear. We could not open Whyte's study itself; his numbers are given here as two other researchers report them.",
+    "sources": [
+      {
+        "title": "Hosna J. Shewly, PhD thesis, Durham University (2012), page 16",
+        "url": "https://etheses.durham.ac.uk/id/eprint/5898/1/Shewly_PhD_corrected.pdf",
+        "lang": "en",
+        "quote": "Whyte's (2002) comprehensive research paper documents 106 Indian exclaves existing in Bangladesh and 92 Bangladeshi exclaves survive in India; these total include 3 Indian and 21 Bangladeshi counter enclaves inside the exclaves of the other country and the one Indian counter-counter enclave inside a Bangladeshi counter enclave. On the other hand, the official survey conducted by both the governments does not include the counter enclaves and counts 111 Indian exclaves located in Bangladesh and 51 Bangladeshi exclaves in India",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Evgeny Vinokurov, A Theory of Enclaves, Russian edition (2007), page 152",
+        "url": "https://mpra.ub.uni-muenchen.de/20913/1/MPRA_paper_20913.pdf",
+        "lang": "ru",
+        "quote": "В Бангладеш расположено 106 эксклавов индийского штата Куч Бехар, в том числе три анклава второго порядка и один третьего порядка. В Индии — 92 эксклава Бангладеш, в том числе 21 анклав второго порядка.",
+        "translation": "In Bangladesh there are 106 exclaves of the Indian state of Cooch Behar, including three second-order enclaves and one third-order one. In India there are 92 exclaves of Bangladesh, including 21 second-order enclaves.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Willem van Schendel, \"Stateless in South Asia\", The Journal of Asian Studies 61:1 (2002), page 117",
+        "url": "https://pure.uva.nl/ws/files/3501679/153272_201293.pdf",
+        "lang": "en",
+        "quote": "where 123 Indian enclaves are surrounded by Bangladesh and 74 Bangladeshi enclaves are located in India",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "cb-map",
+    "claim": "This map has 191 separate pieces: 100 of India and 91 of Bangladesh.",
+    "note": "The outlines come from OpenStreetMap as it was mapped in 2013 to 2015. Researchers counted slightly more pieces: 198.",
+    "sources": [
+      {
+        "title": "Our count of the outlines on this map",
+        "kind": "measurement",
+        "how": "We counted every closed outline: 96 Indian pieces directly inside Bangladesh, 70 Bangladeshi ones directly inside India (Dahagram among them), 24 enclaves inside enclaves and one nested a level deeper.",
+        "url": "https://www.openstreetmap.org/",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Hosna J. Shewly, PhD thesis, Durham University (2012), page 16",
+        "url": "https://etheses.durham.ac.uk/id/eprint/5898/1/Shewly_PhD_corrected.pdf",
+        "lang": "en",
+        "quote": "Whyte's (2002) comprehensive research paper documents 106 Indian exclaves existing in Bangladesh and 92 Bangladeshi exclaves survive in India; these total include 3 Indian and 21 Bangladeshi counter enclaves inside the exclaves of the other country and the one Indian counter-counter enclave inside a Bangladeshi counter enclave. On the other hand, the official survey conducted by both the governments does not include the counter enclaves and counts 111 Indian exclaves located in Bangladesh and 51 Bangladeshi exclaves in India",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "cb-nest",
+    "claim": "The deepest nesting was at Dahala Khagrabari: a jute field of 1.7 acres (about 0.7 hectares) belonging to India, inside a Bangladeshi enclave, inside an Indian enclave, inside Bangladesh. It was the only enclave in the world nested that deeply.",
+    "note": "The name also belonged to a far bigger neighbour: on the official list, Dahala Khagrabari is an Indian enclave of 2,650.35 acres in six pieces. Vinokurov's endnote, quoted here for the size and the jute, swaps the two countries by mistake; the sketch map he reprints from Brendan Whyte marks the innermost piece as Indian, and the other sources agree. The sizes appear to go back to Whyte's 2002 study.",
+    "sources": [
+      {
+        "title": "M. Asaduzzaman in The Daily Star (Dhaka), \"'Waiting for the Esquimo' is over\", 18 May 2015",
+        "url": "https://www.thedailystar.net/op-ed/politics/%E2%80%9Cwaiting-the-esquimo%E2%80%9D-over-83638",
+        "lang": "en",
+        "quote": "the only counter-counter-enclave in the world. The main Indian enclave of Balapar Khagrabari is/was 6415.06 acre which surrounds a Bangladesh counter enclave named Upanchowki Bhajini of 110.97 acres which then completely surrounds the counter-counter enclave of Indian Dahala Khagrabari of only 1.70 acres.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Evgeny Vinokurov, A Theory of Enclaves (2007), chapter 2, page 54, note 10",
+        "url": "https://mpra.ub.uni-muenchen.de/20936/1/MPRA_paper_20936.pdf",
+        "lang": "en",
+        "quote": "The counter-counterenclave has an area of 0.69 ha and consists of a single jute field (Whyte 2002, 168).",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Shoaib Daniyal in Scroll.in, 8 May 2015",
+        "url": "https://scroll.in/article/725804/india-bangla-land-swap-was-the-worlds-strangest-border-created-by-a-game-of-chess",
+        "lang": "en",
+        "quote": "one of these is a counter-counter-enclave, the only one of its kind in the world. Dahala Khagrabari is a piece of India within Bangladesh, which is within India which, in turn, is within Bangladesh.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "cb-people",
+    "claim": "A joint headcount in July 2011 found 51,549 people living in the enclaves, and they were allowed to choose their nationality. By 30 November 2015, 920 people had moved from the Indian enclaves in Bangladesh to India; nobody in the Bangladeshi enclaves chose to move to Bangladesh.",
+    "note": "Between 979 and 989 people are reported to have asked for India at first; some then changed their minds. A second count in July 2015 found 53,384 people. Some residents and critics said the counts missed people who were away at the time (Migration Policy Institute).",
+    "sources": [
+      {
+        "title": "India's Ministry of External Affairs, questions and answers on the Land Boundary Agreement (2015), PDF page 5",
+        "url": "https://www.mea.gov.in/Uploads/PublicationDocs/25214_faq_final.pdf",
+        "lang": "en",
+        "quote": "A headcount was conducted jointly by both countries from 14-17 July, 2011, and this revealed that the total population in the enclaves was 51,549 (37,334 in Indian enclaves within Bangladesh and 14,215 in Bangladesh enclaves within India).",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "India's Ministry of External Affairs, Annual Report 2015-16, page 3 (PDF page 35)",
+        "url": "https://www.mea.gov.in/Uploads/PublicationDocs/26525_26525_External_Affairs_English_AR_2015-16_Final_compressed.pdf",
+        "lang": "en",
+        "quote": "Of the enclave residents, 920 persons from the Indian enclaves in Bangladesh have opted to retain their Indian citizenship and have moved to India from Bangladesh by 30 November 2015. None of the residents of the Bangladeshi enclaves in India have opted to move back to Bangladeshi mainland.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Hosna J. Shewly for the Migration Policy Institute, 9 March 2016",
+        "url": "https://www.migrationpolicy.org/journal/feature/india-and-bangladesh-swap-territory-citizens-landmark-enclave-exchange",
+        "lang": "en",
+        "quote": "Under the 2011 protocol, enclave residents could choose to live in India or Bangladesh and be granted citizenship of the country of residence. … By November 30, 920 people from the Bangladeshi side had migrated to India while 61 Indian enclave residents changed their minds and remained in Bangladesh.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Associated Press in Global News, 31 July 2015, quoting the chief administrator of Kurigram district, Bangladesh",
+        "url": "https://globalnews.ca/news/2143188/india-bangladesh-swap-land-and-people-settling-old-border-dispute",
+        "lang": "en",
+        "quote": "None from Bangladeshi enclaves within India opted for Bangladesh, while 979 people from Indian enclaves living inside Bangladesh applied for Indian citizenship",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "cb-papers",
+    "claim": "From 1952, leaving an enclave legally took a passport and a visa, which people inside had no lawful way to get. Health centres, police stations and schools were not built there, and roads and power lines stopped at the edge.",
+    "note": "This was the general pattern, not every life. After 1971 some people in the Indian enclaves used an address in Bangladesh to get schooling, post and hospital care (van Schendel, page 134). Dahagram was an exception: Pakistan, which then ruled what is now Bangladesh, kept a police post there (van Schendel, page 125).",
+    "sources": [
+      {
+        "title": "Willem van Schendel, \"Stateless in South Asia\", The Journal of Asian Studies 61:1 (2002), page 124",
+        "url": "https://pure.uva.nl/ws/files/3501679/153272_201293.pdf",
+        "lang": "en",
+        "quote": "In 1952, however, the two governments agreed to introduce passport and visa controls. … They could not acquire passports without acting against the law. … Marooned in their enclaves, they could not leave without infringing the laws of both countries.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Hosna J. Shewly for the Migration Policy Institute, 9 March 2016",
+        "url": "https://www.migrationpolicy.org/journal/feature/india-and-bangladesh-swap-territory-citizens-landmark-enclave-exchange",
+        "lang": "en",
+        "quote": "Critical services such as health centers, police stations, and schools were not built within. … infrastructure projects such as roads and electrical supply would end at the boundaries of the enclaves.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Inam Ahmed in The Daily Star (Dhaka), \"Freedom in the air\", 31 July 2015, reporting from the enclave of Dasiar Chhara",
+        "url": "https://www.thedailystar.net/frontpage/news/freedom-the-air-119941",
+        "lang": "en",
+        "quote": "Dashiarchhara was beyond the reach of law because India could not police it as it was inside Bangladesh. Bangladesh police could not enter it because it belonged to India.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "India's Ministry of External Affairs, questions and answers on the Land Boundary Agreement (2015), PDF page 5",
+        "url": "https://www.mea.gov.in/Uploads/PublicationDocs/25214_faq_final.pdf",
+        "lang": "en",
+        "quote": "The inhabitants of the enclaves have not been able to enjoy full legal rights as citizens of either India or Bangladesh and proper facilities with regard to electricity, schools and health services since 1947.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "cb-councils",
+    "claim": "Some enclaves ran themselves. In Dasiar Chhara, an Indian enclave inside Bangladesh, residents had their own election commission and voted for a chairman and council; in the block of Indian enclaves that included Dahala Khagrabari, three elected citizens' committees acted as courts and organised public works.",
+    "note": "It was no idyll. Shewly writes that women were left out of the vote; van Schendel that the public works were done by compulsory unpaid labour and that a small elite tended to keep its seats; the Daily Star that the lack of law also drew drug dealers. Shewly, who spells the enclave Dashiarchora, also describes a written constitution and a security force of 120; we found those two details in no other source.",
+    "sources": [
+      {
+        "title": "Inam Ahmed in The Daily Star (Dhaka), \"Freedom in the air: Dashiarchhara waits to come under country's law\", 31 July 2015",
+        "url": "https://www.thedailystar.net/frontpage/news/freedom-the-air-119941",
+        "lang": "en",
+        "quote": "So Dashiarchhara remained beyond the territory of law. It had its own Panchayet or people's administration. \"We had our elections. We had our own election commission and held voting to elect chairman and members of Panchayet,\" said Obaidul. \"We used to police ourselves and also solve conflicts.\"",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Hosna J. Shewly, PhD thesis, Durham University (2012), pages 161 and 163",
+        "url": "https://etheses.durham.ac.uk/id/eprint/5898/1/Shewly_PhD_corrected.pdf",
+        "lang": "en",
+        "quote": "Dashiarchora provides a different pattern. It is a unique example of community cohesion and construction of the 'autonomous enclave' along with its own constitution, administration, security forces and judiciary system to run the enclave territory. … enclave community established their own population census and defined the number of voters and went for a free and fair election to elect a leader and members of the council",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Willem van Schendel, \"Stateless in South Asia\", The Journal of Asian Studies 61:1 (2002), page 133",
+        "url": "https://pure.uva.nl/ws/files/3501679/153272_201293.pdf",
+        "lang": "en",
+        "quote": "in the contiguous Indian enclaves of Dohala Khagrabari, Barapara Khagrabari, and Kotbhajni (which together form the largest Indian territory within Bangladesh), three elected Chhitmohol Nagorik Shomiti (Enclave Citizens' Committees) were formed … These councils acted as courts, organized public works",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "cb-dahagram",
+    "claim": "Not every enclave was exchanged. Under the 1974 agreement Bangladesh kept Dahagram-Angarpota and leases a strip of 178 by 85 metres from India, the Tin Bigha corridor, to reach it; in July 2026 it was still a Bangladeshi enclave inside India.",
+    "note": "In return India kept the southern half of South Berubari and the enclaves next to it. The corridor stays Indian territory. It opened in 1992 for alternate daylight hours, and India agreed to round-the-clock access in September 2011; we found no official statement of today's opening hours. The Teesta river runs along one side of Dahagram-Angarpota. Many websites call it the last enclave on this border, but we found no official source for that, so we don't say it.",
+    "sources": [
+      {
+        "title": "Bangladesh Gazette, 28 November 1974, Constitution (Third Amendment) Act, 1974, with the text of the Land Boundary Agreement, Article 1(14), PDF page 4 (copy hosted at almendron.com)",
+        "url": "https://www.almendron.com/tribuna/wp-content/uploads/2014/12/land-boundary-agreement-1974.pdf",
+        "lang": "en",
+        "quote": "in exchange Bangladesh will retain the Dahagram and Angarpota enclaves. India will lease in perpetuity to Bangladesh an area of 178 metres X 85 metres near 'Tin Bigha' to connect Dahagram with Panbari Mouza (P.S. Patgram) of Bangladesh.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "India's Ministry of External Affairs, booklet on the Land Boundary Agreement (2015), pages 10 to 13",
+        "url": "https://www.mea.gov.in/Uploads/PublicationDocs/24529_LBA_MEA_Booklet_final.pdf",
+        "lang": "en",
+        "quote": "India agreed to lease in perpetuity to Bangladesh, an area of 178 m x 85 m, or approximately 3.74 acres to connect these two enclaves with Panbari Mouza of mainland Bangladesh … The LBA 1974 agreement enabled Bangladesh to retain the Dahagram and Angarpota enclaves; India retained Berubari, which was contiguous.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "bdnews24.com, \"Dahgram-Angarpota remains in Bangladesh\", 1 August 2015",
+        "url": "https://bdnews24.com/bangladesh/dahgramangarpota-remains-in-bangladesh",
+        "lang": "en",
+        "quote": "But the status of Dahgram-Angarpota enclave remains the same—though inside India, it will remain a part of Bangladesh.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "ThePrint, report from Cooch Behar district, 3 July 2026",
+        "url": "https://theprint.in/india/a-peculiar-obstacle-stands-in-way-of-bengals-fencing-push-a-bangladeshi-enclave-surrounded-by-india/2975540/",
+        "lang": "en",
+        "quote": "The rest fall under the Bangladeshi enclave, Dahagram-Angarpota, which is surrounded by India on all sides. … The adjoining Dahagram and Angarpota are connected to Bangladesh mainland by a narrow strip of land called the Teen Bigha Corridor.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "cb-chess",
+    "claim": "Local legend says the pockets were stakes in chess games between the Maharaja of Cooch Behar and the faujdar of Rangpur, a Mughal commander. Researchers trace them instead to the wars and the peace treaties of 1711 to 1713 between Cooch Behar and the Mughal Empire, which left landholders on each side with land inside the other's territory.",
+    "note": "They became pockets of a foreign country only in 1947 to 1949, when British India was divided and Cooch Behar joined India. An official account of Cooch Behar State from 1903 already describes them, so the newer tale that a British officer spilt ink on the 1947 map can't be right either.",
+    "sources": [
+      {
+        "title": "Hosna J. Shewly for the Migration Policy Institute, 9 March 2016",
+        "url": "https://www.migrationpolicy.org/journal/feature/india-and-bangladesh-swap-territory-citizens-landmark-enclave-exchange",
+        "lang": "en",
+        "quote": "While local legend has it the enclaves derived from a chess match between the Maharaja of Cooch Behar and a Mughal commander with villages as wager, they were in fact the result of a series of peace treaties signed from 1711-13 between the feudal Kingdom of Cooch Behar and the Mughal Empire.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Lydia Polgreen in The New York Times, 9 October 2011 (copy hosted by Global Policy Forum)",
+        "url": "https://archive.globalpolicy.org/pmscs/50824-at-india-bangladesh-border-living-in-both-and-neither.html",
+        "lang": "en",
+        "quote": "Local legend holds that the patchwork of villages in the enclaves is the legacy of chess matches between the maharaja of Cooch Behar and the faujdar of Rangpur, who traded the pieces of land like poker chips. But the truth is more prosaic — the enclaves resulted from 18th-century peace treaties between the conquering Mughal emperors and the maharaja of Cooch Behar",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Jason Cons, \"Histories of Belonging(s)\", Modern Asian Studies (2011), page 534",
+        "url": "https://lbj.utexas.edu/sites/default/files/file/Cons%20Histories%20of%20Belonging(s)%20Narrating%20Territory%20Possession%20and%20Dispossession%20at%20the%20India-Bangladesh%20Border%202011.pdf",
+        "lang": "en",
+        "quote": "These lands remained officially part of the kingdom of Koch Behar while becoming enclaves within the Mughal empire. Similarly, Mughal soldiers had occupied lands inside Koch Behar, lands that became a discontinuous part of Mughal territory.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "cb-balloons",
+    "claim": "On the night of the swap people in the enclaves celebrated by candlelight. In Dasiar Chhara they lit 68 candles and released 68 balloons, one for each year it had taken to settle the border.",
+    "note": "The numbers and the balloons come from the Associated Press report only. The other two sources confirm the candles and the celebration. Associated Press spells the village Dashiarchhara.",
+    "sources": [
+      {
+        "title": "Associated Press, in Fox News, 1 August 2015",
+        "url": "https://www.foxnews.com/world/india-bangladesh-swap-land-enclaves-and-thousands-of-people-settling-old-border-dispute.amp",
+        "lang": "en",
+        "quote": "They lit 68 candles and released 68 balloons, then marched through the village of Dashiarchhara, highlighting that it took 68 years to settle the border dispute.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Catalyst Planet, \"From No-Man's Land to the Unknown\", 1 March 2017",
+        "url": "https://www.catalystplanet.com/travel-and-social-action-stories/2017/3/1/from-no-mans-land-to-the-unknown-msl49",
+        "lang": "en",
+        "quote": "As the clock struck midnight people played music, danced and sang using candles for light, and for the first time in their villages they raised a national flag.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "IDE-JETRO Research Bulletin, \"Empirical Study of Stateless Persons in India-Bangladesh Ex-enclaves\"",
+        "url": "https://www.ide.go.jp/library/English/Publish/Reports/Rb/2019/pdf/2018_2_40_018.pdf",
+        "lang": "en",
+        "quote": "The residents of the former enclaves celebrated the historical moment with candle-lights.",
+        "checked": "2026-12-25"
+      }
+    ]
+  }
+]

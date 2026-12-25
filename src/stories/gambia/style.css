@@ -1,0 +1,9 @@
+/* Line drawings: the gunboat, the lorries, and what the cannon does. */
+.gambia-body { fill: var(--paper); stroke: var(--ink); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.gambia-solid { fill: var(--ink); stroke: var(--ink); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.gambia-stroke { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.gambia-ring { fill: none; stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 5 6; }
+.gambia-road { fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; }
+/* The boat is its own handle, so the usual dot stays out of the way. */
+.gambia-boat .dot { display: none; }
+.gambia-boat:hover .gambia-body { fill: var(--b); }

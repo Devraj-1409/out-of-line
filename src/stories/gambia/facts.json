@@ -1,0 +1,185 @@
+[
+  {
+    "id": "gm-around",
+    "claim": "The Gambia has Senegal to its north, east and south, and the Atlantic Ocean to its west.",
+    "sources": [
+      {
+        "title": "Gambia Bureau of Statistics and ICF International, The Gambia Demographic and Health Survey 2013 (2014), page 1",
+        "url": "https://dhsprogram.com/pubs/pdf/FR289/FR289.pdf",
+        "lang": "en",
+        "quote": "The country is bound to the north, south, and east by the Republic of Senegal and to the west by the Atlantic Ocean.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Encyclopaedia Africana, \"The Gambia\"",
+        "url": "https://encyclopaediaafricana.com/the-gambia/",
+        "lang": "en",
+        "quote": "It is almost entirely surrounded by Senegal, except for its western coastline along the Atlantic Ocean",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "gm-line",
+    "claim": "The Anglo-French agreement signed in Paris on 10 August 1889 drew two kinds of line. Near the coast the border follows parallels of latitude, about 13° 36' north on the north side and 13° 10' north on the south side; farther inland it stays 10 kilometres from the nearest point of the river bank.",
+    "note": "So \"10 kilometres from the river\" is only true inland. On the south side the line starts by following a small river, the San Pedro, and a short stretch of meridian near Sandeng joins the parallel to the 10 km line. The surveyors of 1891 put the northern parallel at 13° 35' 36\". Later joint commissions adjusted the line, up to 1905, and the eastern end was changed slightly in 1976.",
+    "sources": [
+      {
+        "title": "Edward Hertslet, The Map of Africa by Treaty, 3rd edition, volume 2 (London, 1909), the 1889 agreement in English, pages 729 and 734",
+        "url": "https://archive.org/stream/mapofafricabytre02hert/mapofafricabytre02hert_djvu.txt",
+        "lang": "en",
+        "quote": "the line shall start from Jinnak Creek and follow the parallel which, traversing the coast at this point (about 13° 36' north), intersects the Gambia at the great bend … The frontier shall thence follow the parallel which, starting from this point, goes as far as Sandeng … the frontier line shall be drawn in such a way as always to be at an equal distance of 10 kilom. from the nearest point of the bank of the river.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Harry Alis, À la conquête du Tchad (Paris, Hachette, 1891), the 1889 agreement in French, transcribed at French Wikisource",
+        "url": "https://fr.wikisource.org/wiki/%C3%80_la_conqu%C3%AAte_du_Tchad/Texte_entier",
+        "lang": "fr",
+        "quote": "Au sud (rive gauche) le tracé partira de la rivière San Pedro, suivra la rive gauche jusqu’au 13° 10′ de latitude nord. La frontière sera établie ensuite, par le parallèle qui, partant de ce point, va jusqu’à Sandeng … la ligne frontière devra être tracée de telle sorte qu’elle se trouve toujours à une égale distance de 10 kilomètres des points les plus rapprochés du bord de la rivière.",
+        "translation": "In the south (left bank) the line will start from the San Pedro river and follow its left bank as far as 13° 10′ of north latitude. The frontier will then be formed by the parallel which, starting from this point, goes as far as Sandeng … the frontier line shall be drawn in such a way that it is always at an equal distance of 10 kilometres from the nearest points of the edge of the river.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Arnold Hughes and David Perfect, A Political History of The Gambia, 1816-1994 (University of Rochester Press), page 6",
+        "url": "https://gambia.actionaid.org/sites/gambia/files/publications/A%20Political%20History%20of%20The%20Gambia-1816-1994.pdf",
+        "lang": "en",
+        "quote": "Convention of 1889 and demarcated between 1891 and 1905 (its eastern border was slightly modified in 1976).",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "gm-cannon",
+    "claim": "The popular story says the border was set by how far a British cannon could fire. The historian Caroline Roussy, who wrote her doctoral thesis on this border, found no trace of that in the French or British archives. By her account the 10 kilometre line was drawn by one of the French negotiators, Jean Bayol, at closed talks in Paris.",
+    "note": "The story is told in several versions: one shot fired from Bathurst (now Banjul), or a gunboat firing to both sides as it steamed upriver. Roussy also says she doesn't know why Bayol chose 10 kilometres, so the reason for the number is still open. That he drew the line rests on her research alone, but he did sign the 1889 agreement for France. Henry Reeve, a British commissioner for the curved part of the border, explained the 10 kilometres in his 1912 history without mentioning a cannon.",
+    "sources": [
+      {
+        "title": "Afrique XXI, interview with the historian Caroline Roussy, 18 August 2026",
+        "url": "https://www.afriquexxi.info/Le-mythe-de-Berlin-a-fini-par-s-imposer-comme-une-forme-de-verite-absolue",
+        "lang": "fr",
+        "quote": "une réunion se tint à huis clos à Paris entre représentants français et britanniques. … Le représentant français Jean-Marie Bayol finit par tracer une frontière à 10 kilomètres de part et d’autre des deux rives du fleuve Gambie et estima que cette portion de terrain pouvait revenir aux Britanniques. Pourquoi 10 kilomètres ? Je ne le sais pas. En Gambie, une légende tenace affirme que les Britanniques auraient tiré un boulet de canon depuis Bathurst (actuelle Banjul) qui serait tombé 10 kilomètres plus loin, et aurait ainsi déterminé le périmètre de protection des Britanniques. Je n’ai pas trouvé trace de cette histoire dans les archives françaises ou britanniques.",
+        "translation": "a meeting was held behind closed doors in Paris between French and British representatives. … The French representative Jean-Marie Bayol ended up drawing a border 10 kilometres out from both banks of the Gambia River, and took the view that this strip of land could go to the British. Why 10 kilometres? I don't know. In The Gambia, a stubborn legend claims that the British fired a cannonball from Bathurst (now Banjul) which landed 10 kilometres farther on, and that this set the limits of British protection. I have found no trace of this story in the French or British archives.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Sarah Laskow in Atlas Obscura, \"The True Origin of The Gambia's Bizarre Borders\", 20 January 2017",
+        "url": "https://www.atlasobscura.com/articles/the-true-history-of-the-gambias-bizarre-origin-story",
+        "lang": "en",
+        "quote": "There’s no evidence that the British ever fired cannonballs off the sides of their ships to establish The Gambia in the middle of French territory.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Edward Hertslet, The Map of Africa by Treaty, 3rd edition, volume 2 (London, 1909), signatures of the 1889 agreement, page 733",
+        "url": "https://archive.org/stream/mapofafricabytre02hert/mapofafricabytre02hert_djvu.txt",
+        "lang": "en",
+        "quote": "Done at Paris, in duplicate, the 10th day of August, 1889. EDWIN H. EGERTON. AUGUSTUS W. L. HEMMING. A. NISARD. JEAN BAYOL.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Cherno Omar Barry, a Gambian writer, in an essay of 22 August 2026",
+        "url": "https://cobarry.substack.com/p/the-world-will-not-wait-for-us",
+        "lang": "en",
+        "quote": "There is a story Gambians enjoy telling, that our borders were fixed by the range of a cannon fired from a British gunboat on the river. It is folklore rather than fact — the boundary was negotiated in European capitals and demarcated on the ground by commissions in the 1890s, roughly ten kilometres from each bank.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "gm-size",
+    "claim": "The Gambia is the smallest country on the African mainland, with a land area of 10,689 square kilometres. It reaches more than 400 kilometres inland but is only about 50 kilometres wide near the river mouth and about 24 kilometres wide upstream.",
+    "note": "The United Nations lists 11,295 square kilometres for the whole surface. By that same UN table the next smallest mainland country, Eswatini, is half as big again (17,363). Some African island states, such as Seychelles, are smaller than The Gambia.",
+    "sources": [
+      {
+        "title": "Gambia Bureau of Statistics and ICF International, The Gambia Demographic and Health Survey 2013 (2014), page 1",
+        "url": "https://dhsprogram.com/pubs/pdf/FR289/FR289.pdf",
+        "lang": "en",
+        "quote": "stretches over 400 kilometres inland from west to east on either side of the River Gambia, varying in width from about 50 km near the mouth of the river to about 24 km upstream. … divides the country’s land area of 10,689 square kilometres almost equally into two halves",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "World Bank, country overview of The Gambia, read on 25 December 2026",
+        "url": "https://www.worldbank.org/en/country/gambia/overview",
+        "lang": "en",
+        "quote": "The Gambia is the smallest country on mainland Africa. … Covering just 10,700 square kilometers, The Gambia is one of Africa’s most densely populated countries",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "United Nations, Demographic Yearbook 2023, table 3 (population and surface area by country)",
+        "url": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2023/table03.pdf",
+        "lang": "en",
+        "quote": "Gambia - Gambie … 11 295",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "gm-bridge",
+    "claim": "The Senegambia Bridge opened on 21 January 2019 on the main road between northern Senegal and its southern region, Casamance. Before that, vehicles had to take a ferry across the Gambia River, where lorries could wait 10 to 20 days, or make a detour of about 400 kilometres.",
+    "note": "The African Development Bank, which financed the bridge, gives its length as 942 metres; news agencies wrote \"more than a kilometre\" (AFP) and 1.9 kilometres (AP). It opened to light vehicles first.",
+    "sources": [
+      {
+        "title": "African Development Bank, \"The Bridge That Took more than Fifty Years to Build\", 18 May 2026",
+        "url": "https://blogs.afdb.org/economic-growth/the-bridge-that-took-more-than-fifty-years-to-build-430",
+        "lang": "en",
+        "quote": "Drivers routinely faced 10 – 20 days delays while travellers spent a week on the banks. The alternative was a 400-kilometre detour eastward. For the people of southern Senegal's Casamance province, geographically cut off from the rest of their country by The Gambia's narrow strip of territory, this was a permanent barrier to development … When the Senegambia Bridge finally opened to light vehicles on 21 January 2019",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Agence France-Presse in Modern Ghana, \"Long-awaited bridge over River Gambia inaugurated\", 21 January 2019",
+        "url": "https://www.modernghana.com/news/910548/long-awaited-bridge-over-river-gambia-inaugurated.html",
+        "lang": "en",
+        "quote": "It will enable those who want to travel from the north of Senegal to its southern region of Casamance -- whose development has been hampered by its geographic isolation from the rest of the country -- to avoid having to take a detour of some 400 kilometres. … Previously vehicles had to take a ferry to get across the river.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "gm-end",
+    "claim": "At the inland end, the 1889 agreement rounded the border off as part of a circle: a radius of 10 kilometres from the centre of Yarbatenda, a trading place on the river. In 1904 Britain agreed to give Yarbatenda to France, as part of a deal over French fishing rights in Newfoundland, but today's border still bends round the same spot.",
+    "note": "Sources disagree about what happened after 1904. A British handbook of 1920 says Yarbatenda \"was ceded to the French\", while a book of 1912 says the change had not been marked out. Koina, which the 1912 book puts five miles farther up the river, is a village in The Gambia today, so it looks as if the handover never took place. That is our reading; we found no document that says so. The place is also spelled Yarbutenda. In 1904 it was described in Parliament as a landing stage with a few huts, its name meaning \"The Strangers' Wharf\".",
+    "sources": [
+      {
+        "title": "Edward Hertslet, The Map of Africa by Treaty, 3rd edition, volume 2 (London, 1909), pages 734 and 817",
+        "url": "https://archive.org/stream/mapofafricabytre02hert/mapofafricabytre02hert_djvu.txt",
+        "lang": "en",
+        "quote": "shall be taken to mean that the frontier line shall be drawn round and beyond Yarbatenda, at a radius of 10 kilom. from the centre of the town … shall be modified so as to give to France Yarbutenda and the lands and landing-places belonging to that locality.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "US State Department, Foreign Relations of the United States 1904, document 306, the Anglo-French convention of 8 April 1904, articles IV and V",
+        "url": "https://history.state.gov/historicaldocuments/frus1904/d306",
+        "lang": "en",
+        "quote": "some territorial compensation is due to France in return for the surrender of her privilege in that part of the island of Newfoundland … The present frontier between Senegambia and the English Colony of the Gambia shall be modified so as to give to France Yarbutenda and the lands and landing places belonging to that locality.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Henry Fenwick Reeve, The Gambia: Its History, Ancient, Medieval, and Modern (London, John Murray, 1912), pages 103, 107 and 130",
+        "url": "https://archive.org/stream/in.ernet.dli.2015.499290/2015.499290.gambia-its_djvu.txt",
+        "lang": "en",
+        "quote": "by a circle of the same radius struck from the centre of the village of that name … France was given another slice of the already attenuated territory by cutting off Yarbu-Tenda … This has not been deliminated, however, as the agreement had the alternative of another port suitable for ocean-going vessels … Yarbu-Tenda, five miles below Koina",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "UK House of Commons, debate on the Anglo-French Convention Bill, 1 June 1904",
+        "url": "https://api.parliament.uk/historic-hansard/commons/1904/jun/01/the-anglo-french-convention-bill",
+        "lang": "en",
+        "quote": "Yarbutenda or \"The Strangers' Wharf,\" which is merely a landing stage containing no population but a few huts that are removed in the rainy season.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "National Human Rights Commission of The Gambia, report of a visit to three villages in October 2019",
+        "url": "https://gm-nhrc.org/download-file/5691dfcc-e222-11ea-94db-022a5fa1767e",
+        "lang": "en",
+        "quote": "undertook a two-day fact finding mission to Daibugu, Koina and Garawol villages in the Upper River Region.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Our measurement on OpenStreetMap",
+        "kind": "measurement",
+        "how": "The far end of today's border fits a circle with a radius of 10.0 km, to within about 1 km. The centre of that circle lies on the river, 7.7 km (4.8 miles) below Koina.",
+        "url": "https://www.openstreetmap.org/copyright",
+        "checked": "2026-12-25"
+      }
+    ]
+  }
+]

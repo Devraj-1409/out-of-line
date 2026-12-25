@@ -1,0 +1,184 @@
+[
+  {
+    "id": "jh-point",
+    "claim": "Jungholz touches the rest of Austria at one single point, the summit of the Sorgschrofen. Four stretches of the Austrian-German border meet there at boundary mark 110, so the line crosses itself.",
+    "note": "The treaties say so themselves: in 1844 and 1850 Austria and Bavaria described Jungholz as joined to Tyrol \"only on the highest peak\" and otherwise enclosed by Bavaria. Today's official description of the border has the same meeting point and the same number, and its sketch shows four border lines running into mark 110. The municipality gives the summit as 1,638 m; the official border map says 1,636 m.",
+    "sources": [
+      {
+        "title": "Austria and Bavaria, supplementary treaty of 16 December 1850 to the border treaty of 30 January 1844, Article V, in The Consolidated Treaty Series, volume 96, page 48",
+        "url": "https://archive.org/details/consolidated-treaty-series_1843-1844_96",
+        "lang": "de",
+        "quote": "Die Landesgränze längs des nur auf dem höchsten Zinken des Steinberges mit Tirol zusammenhängenden und sonst überall vom baierischen Gebiete umschlossenen, zu Tirol, k. k. Landgerichtes Ehrenberg, gehörigen Bezirkes der Gemeinde Jungholz beginnt bei dem Mark im Felsen Nr. 110",
+        "translation": "The border along the district of the municipality of Jungholz, which is connected to Tyrol only on the highest peak of the Steinberg, is otherwise enclosed on all sides by Bavarian territory and belongs to Tyrol, Imperial-Royal District Court of Ehrenberg, begins at the mark in the rock No. 110",
+        "checked": "2026-12-25",
+        "scan": "src/jungholz/enclaves_org/cts48.jpg, page 48"
+      },
+      {
+        "title": "Official description of the Austrian-German border (Beschreibung der Staatsgrenze), section Scheibelberg-Bodensee, Sektion III, page 24, with a sketch of the four lines (facsimile on an archived border website)",
+        "url": "https://web.archive.org/web/20191229100955/http://jungholz.enclaves.org/images/Grenzbeschreibung,%20Jungholz%20110.jpg",
+        "lang": "de",
+        "quote": "110 … Felsmarke … Auf dem Sorgschrofen",
+        "translation": "110 … rock mark … On the Sorgschrofen",
+        "checked": "2026-12-25",
+        "scan": "src/jungholz/enclaves_org/grenzbeschreibung110.jpg, page 24"
+      },
+      {
+        "title": "Municipality of Jungholz, short chronicle (Kurzchronik)",
+        "url": "https://www.jungholz.gv.at/Leben_in_Jungholz/Wissenswertes/Kurzchronik",
+        "lang": "de",
+        "quote": "das Gemeindegebiet umfasst 7,06 km² und berührt nur an einem geometrischen Punkt auf dem 1.638 m hohen Sorgschrofen das Land Tirol",
+        "translation": "the municipal territory covers 7.06 km² and touches the state of Tyrol only at one geometric point, on the 1,638 m high Sorgschrofen",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Evgeny Vinokurov, A Theory of Enclaves (2007), chapter 2, page 11",
+        "url": "https://mpra.ub.uni-muenchen.de/20936/1/MPRA_paper_20936.pdf",
+        "lang": "en",
+        "quote": "It is almost completely surrounded by German territory. The only exception is a single point on top of Mount Sorgschrofens, 1,636 m, by which Jungholz is connected to the mainland.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "jh-road",
+    "claim": "By road, Jungholz can be reached only through Germany.",
+    "note": "In 1948 Austria's trade ministry looked into a direct road and called it impossible because of the mountains.",
+    "sources": [
+      {
+        "title": "AEIOU, Austria's online encyclopedia, in Austria-Forum, \"Jungholz\"",
+        "url": "https://austria-forum.org/af/AEIOU/Jungholz/Jungholz_english",
+        "lang": "en",
+        "quote": "accessible from the rest of Austria only by way of German territory",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Schwäbische Zeitung, report on Jungholz, 22 May 2026",
+        "url": "https://www.schwaebische.de/panorama/dorf-im-allgaeu-gehoert-gar-nicht-zu-deutschland-obwohl-es-davon-umzingelt-ist-4592045",
+        "lang": "de",
+        "quote": "Nur über zwei Straßen, die bei Wertach ins Tal führen, ist der Ort erreichbar.",
+        "translation": "The village can be reached only by two roads, which lead into the valley near Wertach.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Ulrich Nachbaur, Vorarlberger Territorialfragen 1945 bis 1948, published by the Vorarlberg State Archive (2007), page 138",
+        "url": "https://apps.vorarlberg.at/vorarlberg/pdf/fnf08nachbaurterritorialf.pdf",
+        "lang": "de",
+        "quote": "Eine unmittelbare Straßenverbindung nach Jungholz ohne Benützung bayerischen Gebiets sei dagegen wegen des gebirgigen Landschaftscharakters nicht möglich.",
+        "translation": "A direct road connection to Jungholz without using Bavarian territory, on the other hand, was said to be impossible because of the mountainous landscape.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "jh-customs",
+    "claim": "Under a treaty signed on 3 May 1868, Jungholz joined Bavaria's customs system while staying Austrian. That special zone ended when Austria joined the European Union in 1995.",
+    "note": "The treaty covered customs and indirect taxes, not sovereignty. It has never been struck off: the 1994 customs act keeps the old treaty rules as far as EU membership hasn't overtaken them.",
+    "sources": [
+      {
+        "title": "Treaty between Bavaria and Austria, Vienna, 3 May 1868, Article 1, in the official collection of Zollverein treaties, volume 5 (Berlin 1871), page 478",
+        "url": "https://archive.org/details/10983589bsb",
+        "lang": "de",
+        "quote": "Die zur Grafschaft Tirol gehörige Gemeinde Jungholz wird, unbeschadet der landesherrlichen Hoheitsrechte Seiner Kaiserlich Königlichen Apostolischen Majestät, an das Zollsystem Bayerns",
+        "translation": "The municipality of Jungholz, belonging to the County of Tyrol, is, without prejudice to the sovereign rights of His Imperial and Royal Apostolic Majesty, [joined] to the customs system of Bavaria",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Austrian Parliament, report of the Committee for Labour and Social Affairs, 1003 der Beilagen XX. GP (1997)",
+        "url": "https://www.parlament.gv.at/PAKT/VHG/XX/I/I_01003/fnameorig_139892.html",
+        "lang": "de",
+        "quote": "Auf Grund des EU-Beitritts Österreichs bestehen die Zollausschlußgebiete Jungholz und Mittelberg nicht mehr.",
+        "translation": "Because of Austria's accession to the EU, the customs exclusion areas of Jungholz and Mittelberg no longer exist.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "AEIOU, Austria's online encyclopedia, in Austria-Forum, \"Jungholz\"",
+        "url": "https://austria-forum.org/af/AEIOU/Jungholz/Jungholz_english",
+        "lang": "en",
+        "quote": "tariff and currency agreement with Bavaria since 1868, customs exclave until 1994",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "jh-money",
+    "claim": "Before the euro, everyday money in Jungholz was the German mark, not the Austrian schilling.",
+    "note": "The Austrian parliament's report calls the mark the currency that was in circulation in fact; we found no law that made it official.",
+    "sources": [
+      {
+        "title": "Austrian Parliament, report of the Finance Committee, 281 der Beilagen XX. GP, 3 July 1996",
+        "url": "https://www.parlament.gv.at/dokument/XX/I/281/fnameorig_139160.html",
+        "lang": "de",
+        "quote": "Eine Änderung der Tatsache, daß die DEM im Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg) die faktische Umlaufwährung ist, wird mit der Änderung dieser Bestimmung nicht angestrebt.",
+        "translation": "Changing this provision is not meant to change the fact that the German mark is the de facto currency in circulation in the municipalities of Jungholz (Tyrol) and Mittelberg (Vorarlberg).",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Nicky Gardner, \"Divided loyalties: Jungholz\", hidden europe 43",
+        "url": "https://www.hiddeneurope.co.uk/divided-loyalties-jungholz",
+        "lang": "en",
+        "quote": "Prior to both Germany and Austria adopting the euro in January 2002, Jungholz did most of its business in German marks rather than using the Austrian schilling",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Florian Skrabal in the Austrian magazine DATUM, issue 04/08, 1 April 2008 (archived copy)",
+        "url": "https://web.archive.org/web/20140102192120/http://www.datum.at/artikel/das-schweigen-der-berglaemmer/",
+        "lang": "de",
+        "quote": "So zahlten die Jungholzer bis zur Euro-Einführung mit der Deutschen Mark",
+        "translation": "So the people of Jungholz paid with the German mark until the euro was introduced",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "jh-1342",
+    "claim": "On 24 June 1342 Hermann Häselin of Wertach sold Jungholz to Heinz Lochpyler, who belonged to the community of Tannheim and paid his taxes there.",
+    "note": "Wertach is in today's Germany, Tannheim in Austria. The buyer's name is also spelled Lochpühler. The border itself was settled by treaties in 1844 and 1850.",
+    "sources": [
+      {
+        "title": "Municipality of Jungholz, short chronicle",
+        "url": "https://www.jungholz.gv.at/Leben_in_Jungholz/Wissenswertes/Kurzchronik",
+        "lang": "de",
+        "quote": "Am 24. Juni 1342 ging das \"Guet Junckholtz\" von dem Wertacher Hermann Häselin durch Kauf an Heinz Lochpyler über, welcher der Marktgenossenschaft Tannheim angehörte und dorthin steuerpflichtig war.",
+        "translation": "On 24 June 1342 the \"Guet Junckholtz\" passed by sale from Hermann Häselin of Wertach to Heinz Lochpyler, who belonged to the community of Tannheim and owed his taxes there.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Tannheimer Tal tourist board",
+        "url": "https://www.tannheimertal.com/en/schnitzerweg---alpe-stubental---panorama-high-trail-t3763",
+        "lang": "en",
+        "quote": "In 1342, Jungholz became part of the German-speaking region of Tyrol as an enclave following its sale by Hermann Häselin of Wertach to Heinz Lochpühler from the Tannheim Valley.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "jh-post",
+    "claim": "Jungholz has had two postcodes, a German one (87491) and an Austrian one (6691).",
+    "note": "The municipality gives its address with the Austrian code. We couldn't confirm that the German one still works today.",
+    "sources": [
+      {
+        "title": "Datum magazine (April 2008)",
+        "url": "https://web.archive.org/web/20140102192120/http://www.datum.at/artikel/das-schweigen-der-berglaemmer/",
+        "lang": "de",
+        "quote": "noch heute hat der Ort eine deutsche und eine österreichischen Postleitzahl",
+        "translation": "to this day the village has a German and an Austrian postcode",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Hidden Europe magazine",
+        "url": "https://www.hiddeneurope.co.uk/divided-loyalties-jungholz",
+        "lang": "en",
+        "quote": "In the matter of postal services, it hedges its bets, enjoying both German and Austrian postal codes.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "jungholz.net",
+        "url": "https://jungholz.net/ueber-jungholz.html",
+        "lang": "de",
+        "quote": "mit einer deutschen (87491) und einer österreichischen Postleitzahl (6691)",
+        "translation": "with a German (87491) and an Austrian postcode (6691)",
+        "checked": "2026-12-25"
+      }
+    ]
+  }
+]

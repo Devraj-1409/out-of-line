@@ -1,0 +1,11 @@
+.jungholz-thing * { vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
+.jungholz-thing .p { fill: var(--paper); stroke: var(--ink); }
+.jungholz-thing .i { fill: var(--ink); stroke: var(--ink); }
+.jungholz-thing .l { fill: none; stroke: var(--ink); }
+.jungholz-thing .a { fill: var(--a); stroke: var(--ink); }
+.jungholz-thing .b { fill: var(--b); stroke: var(--ink); }
+.jungholz-thing text { stroke: none; }
+.jungholz-start { text-anchor: start; }
+.jungholz-start text { text-anchor: start; }
+.jungholz-wide { display: flex; justify-content: space-between; gap: 1rem; font-weight: 650; }
+.jungholz-wide output { font-variant-numeric: tabular-nums; }

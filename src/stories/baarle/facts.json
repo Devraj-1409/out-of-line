@@ -1,0 +1,267 @@
+[
+  {
+    "id": "ba-count",
+    "claim": "Belgium has 22 enclaves here inside the Netherlands. Seven Dutch enclaves lie inside those, six of them in the biggest one, and an eighth Dutch enclave lies inside Belgium itself.",
+    "note": "This is how the different numbers fit together: 22 Belgian enclaves, 7 Dutch ones inside them, 8 Dutch ones altogether, 30 enclaves in all. The Belgian municipality, Baarle-Hertog, is more than its enclaves: it also has land joined to the rest of Belgium around the village of Zondereigen, in four separate pieces according to the Flemish heritage agency. Older texts that say 21 Belgian enclaves leave out H22, which only became Belgian in 1995.",
+    "sources": [
+      {
+        "title": "Act of 31 October 1995 fixing the enclave borders, printed in the Belgian Official Gazette of 26 June 1996, p. 17567 (PDF page 3)",
+        "url": "https://www.grenspalen.nl/archief/Baarle-treaties-PV1995.pdf",
+        "lang": "nl",
+        "quote": "De 22 enclaves van Baarle-Hertog in de gemeente Baarle-Nassau … De 8 enclaves van Baarle-Nassau in de gemeente Baarle-Hertog … De enclaves N1, N2, N3, N4, N5 en N6 zijn gelegen binnen de enclave H1. De enclave N7 ligt binnen de enclave H8. De enclave N8 ligt ten zuiden van de Nederlandse rijksgrens.",
+        "translation": "The 22 enclaves of Baarle-Hertog in the municipality of Baarle-Nassau … The 8 enclaves of Baarle-Nassau in the municipality of Baarle-Hertog … The enclaves N1, N2, N3, N4, N5 and N6 are situated within enclave H1. Enclave N7 lies within enclave H8. Enclave N8 lies to the south of the Dutch national border.",
+        "checked": "2026-12-25",
+        "scan": "src/baarle/pv1995/png200/p003.png, page 3"
+      },
+      {
+        "title": "Marine Dale, Andy Jousten and Marie Servais, University of Liège, \"Aperçu de certains enjeux constitutionnels des enclaves belges\" (2019)",
+        "url": "https://orbi.uliege.be/bitstream/2268/241879/1/20191126%20Statut%20constitutionnel%20des%20enclaves.pdf",
+        "lang": "fr",
+        "quote": "22 enclaves belges et 7 contre-enclaves (c'est-à-dire des enclaves néerlandaises à l'intérieur des enclaves belges)",
+        "translation": "22 Belgian enclaves and 7 counter-enclaves (that is, Dutch enclaves inside the Belgian enclaves)",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Evgeny Vinokurov, A Theory of Enclaves (2007), p. 123",
+        "url": "https://uniset.ca/microstates2/enclaves_123-136.pdf",
+        "lang": "en",
+        "quote": "22 Belgian enclaves in the Netherlands … seven Dutch counterenclaves. There is also one Dutch enclave in Belgium … These 30 enclaves are described as the Baarle enclave complex.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "ba-door",
+    "claim": "In Baarle, the front door decides which country a house on the border is registered in. Belgium's official instructions to its municipalities do go by the main entrance, but in the Netherlands, a 2007 study found, the front-door rule rests on no law at all.",
+    "note": "So it is part rule and part custom. Both of those texts are about houses on any municipal boundary, not about Baarle in particular. The Dutch building register has yet another rule on paper: the municipality with the largest part of the building, though it says practice doesn't always follow that. The door settles where people are registered. It doesn't move the border, which stays where the 1995 survey put it. We found no old treaty that lays the rule down, although some websites say there is one.",
+    "sources": [
+      {
+        "title": "Belgian Interior Ministry, general instructions on keeping the population registers, version of 30 April 2026, point 116, p. 141 (PDF page 142)",
+        "url": "https://www.rijksregister.fgov.be/sites/default/files/documents/nl/bevolking/onderrichtingen/onderrichtingen-bevolking_30042026.pdf",
+        "lang": "nl",
+        "quote": "Als een huis op het grondgebied van twee of meer gemeenten gelegen is, worden de bewoners ingeschreven in de registers van de gemeente op het grondgebied waarvan de hoofdingang van dat huis zich bevindt.",
+        "translation": "If a house is situated on the territory of two or more municipalities, the residents are entered in the registers of the municipality on whose territory the main entrance of that house is located.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "A.J. van der Meer, Gemeentegrenzen in Nederland, doctoral thesis, TU Delft (2007), p. 252 and note 434 (PDF page 270)",
+        "url": "https://repository.tudelft.nl/file/File_cd8e0501-928e-428f-a833-5c6655399b9f",
+        "lang": "nl",
+        "quote": "wordt een woning die door een gemeentegrens wordt doorsneden, praktisch gezien tot die gemeente gerekend waar de voordeur ligt … Deze regel, die in gemeentelijke kringen vrij algemeen bekend blijkt te zijn, berust merkwaardigerwijs niet op enig wettelijk voorschrift.",
+        "translation": "a home that is cut by a municipal boundary is, in practice, counted as belonging to the municipality where the front door lies … This rule, which turns out to be fairly widely known in municipal circles, curiously does not rest on any legal provision.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "VRT NWS, Belgian public broadcaster, on the border running through the wedding room of Baarle-Hertog's town hall (updated 8 June 2026)",
+        "url": "https://www.vrt.be/vrtnws/nl/2026/05/26/baarle-hertog-grens-door-trouwzaal/",
+        "lang": "nl",
+        "quote": "De voordeur van een huis bepaalt bovendien de 'nationaliteit' van een huis, en in welk gemeentehuis je moet huwen.",
+        "translation": "The front door of a house, moreover, decides the 'nationality' of a house, and in which town hall you have to marry.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Visit Baarle, the local tourist office, page on enclave H7",
+        "url": "https://www.visitbaarle.com/locaties/enclave-h7-5f85a80764f477263a4b19a9",
+        "lang": "nl",
+        "quote": "In Baarle is de 'voordeurregel' van kracht. Die houdt in dat de voordeur bepaalt in welke gemeente (en dus in welk land) de bewoners in het bevolkingsregister zijn ingeschreven.",
+        "translation": "In Baarle the 'front-door rule' applies. It means that the front door decides in which municipality (and so in which country) the residents are entered in the population register.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Dutch Kadaster, practical guide to the national register of addresses and buildings (12 July 2019)",
+        "url": "https://imbag.github.io/praktijkhandleiding/artikelen/als-een-pand-of-verblijfsobject-in-twee-of-meer-gemeenten-gelegen-is-welke-gemeente-moet-dit-dan-in-de-bag-opnemen-en-voor-welke-gemeente(n)-is-het-zichtbaar",
+        "lang": "nl",
+        "quote": "wordt het betreffende pand of verblijfsobject geregistreerd in die gemeente op wier grondgebied het grootste gedeelte van het pand is gelegen. … Echter, in de praktijk is deze regel niet altijd sluitend.",
+        "translation": "the building or unit in question is registered in the municipality on whose territory the largest part of the building lies. … In practice, however, this rule is not always watertight.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "ba-swap",
+    "claim": "When the borders were measured exactly, in 1995, the front door of Chaamseweg 10 turned out to be in the Netherlands. The elderly woman who lived there stayed in Belgium by having the door and the window beside it swap places.",
+    "note": "This is the only moved door we found with an address, and it was moved to avoid changing country, not to change it. The sources are the tourist office, newspapers and a book on enclaves; we found no official paper about it. They don't agree on her age (84 or 92), so we leave it out. The tourist office's English page once calls the house number 11, but its Dutch page and the newspaper say 10.",
+    "sources": [
+      {
+        "title": "Visit Baarle, the local tourist office, \"Voordeurwissel\" (Front door swap)",
+        "url": "https://www.visitbaarle.com/beleven/bezienswaardigheden/voordeurwissel-5b4da43c2a5ab0ec70d4a7b9",
+        "lang": "nl",
+        "quote": "Het schijnbaar Belgische huishouden op nummer 10 vond eensklaps haar voordeur in Nederland! … De dame in kwestie kon Belgisch ingezetene blijven doordat de voordeur en het venster ernaast simpelweg van plaats wisselden.",
+        "translation": "The seemingly Belgian household at number 10 all of a sudden found its front door in the Netherlands! … The lady in question was able to remain a Belgian resident because the front door and the window next to it simply swapped places.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Reformatorisch Dagblad, Dutch daily, \"Een dorp, twee landen en dertig enclaves\", 19 June 2026",
+        "url": "https://www.rd.nl/artikel/1153286-een-dorp-twee-landen-en-dertig-enclaves",
+        "lang": "nl",
+        "quote": "De eigenaresse van nummer 10 kwam er, na metingen in 1995, achter dat de grens net iets anders lag dan ze altijd had gedacht. … de voordeur en een raamkozijn wisselden van plek. Wie nu langsloopt, ziet dat de grens dwars door het raam loopt.",
+        "translation": "The owner of number 10 found out, after measurements in 1995, that the border lay slightly differently from what she had always thought. … the front door and a window frame changed places. Anyone walking past now sees that the border runs right through the window.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Omroep Brabant, Dutch regional broadcaster, 18 September 2025",
+        "url": "https://www.omroepbrabant.nl/nieuws/4751369/Middeleeuwse-afspraken-verklaren-waarom-Dre-in-twee-landen-tegelijk-woont",
+        "lang": "nl",
+        "quote": "De voordeur van een Belgisch huishouden stond hierdoor bijvoorbeeld ineens in Nederland. De voordeur werd verplaatst, waardoor het huis tóch op Belgische grond kwam te staan.",
+        "translation": "Because of this, the front door of one Belgian household, for example, was suddenly in the Netherlands. The front door was moved, so that the house came to stand on Belgian soil after all.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Evgeny Vinokurov, A Theory of Enclaves (2007), p. 130",
+        "url": "https://uniset.ca/microstates2/enclaves_123-136.pdf",
+        "lang": "en",
+        "quote": "the solution was simple: they moved the front door of their house",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "ba-1843",
+    "claim": "The boundary treaty of 8 August 1843 says that on reaching Baarle the border \"is interrupted\", because a continuous line was impossible. Instead it copied in the two villages' own list, which goes through their 5,732 numbered parcels and says, for all but two, which village they belong to.",
+    "note": "The words are in article 14, paragraph 5 of the convention. The list is article 90 of the descriptive record attached to it, and was signed in Baarle on 22 March 1841. It works in ranges and splits some parcels between the villages. The two it left undecided, numbers 302 and 303, are where the last enclave was settled in 1995. The highest parcel numbers of its ten sections add up to exactly 5,732, which is our own sum and matches the figure the Flemish heritage agency gives.",
+    "sources": [
+      {
+        "title": "International Court of Justice, Case concerning Sovereignty over Certain Frontier Land, judgment of 20 June 1959, Reports p. 215 (PDF page 9), quoting the convention in translation",
+        "url": "https://www.centruminternationaalrecht.nl/documents/1304248/1469143/67-DC-Sovereignty+over+Certain+Frontier+Land+-+Uitspraak.pdf/72ad8a74-5077-e07d-6a1e-34e4bca18f3c?version=1.0&t=1575031473793&download=true",
+        "lang": "en",
+        "quote": "the boundary is interrupted in consequence of the impossibility of drawing a continuous line between these two communes",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Belgian Chamber of Representatives, paper no. 197 of 24 May 1893, p. 2, quoting article 14, paragraph 5 in the original French",
+        "url": "https://www.dekamer.be/FLWB/Pdf/digidoc/DPS/K2326/K23260238/K23260238.pdf",
+        "lang": "fr",
+        "quote": "Arrivée aux dites communes de Baarle-Duc et Baarle-Nassau, la limite est interrompue par suite de l'impossibilité de l'établir entre ces deux communes, sans solution de continuité, en présence de l'article 14 du Traité du 5 novembre 1842. Le partage de ces communes entre les deux royaumes fait l'objet d'un travail spécial (art. 90 du procès-verbal descriptif.)",
+        "translation": "On reaching the said communes of Baarle-Duc and Baarle-Nassau, the boundary is interrupted owing to the impossibility of establishing it between these two communes without a break in continuity, in view of article 14 of the Treaty of 5 November 1842. The division of these communes between the two kingdoms is the subject of a special piece of work (art. 90 of the descriptive record).",
+        "checked": "2026-12-25",
+        "scan": "src/baarle/dekamer_k2326/png/p002.png, page 2"
+      },
+      {
+        "title": "Descriptive record of the border attached to the 1843 convention, article 90 (typed copy, PDF page 1)",
+        "url": "https://www.grenspalen.nl/archief/Baarle-treaties-PV1843-article-90.pdf",
+        "lang": "fr",
+        "quote": "Le dit procès-verbal, constatant les parcelles dont se composent les communes de Baarle-Duc et de Baarle-Nassau, est transcrit, mot à mot, dans le présent article.",
+        "translation": "The said record, setting out the parcels of which the communes of Baarle-Duc and Baarle-Nassau are made up, is copied, word for word, into the present article.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Flemish heritage agency, Baarle-Hertog",
+        "url": "https://inventaris.onroerenderfgoed.be/themas/14404",
+        "lang": "nl",
+        "quote": "In de praktijk betekende dit dat voor elk van de 5.732 kadastrale percelen, dit is het grondgebied van beide gemeenten, de nationaliteit werd bepaald.",
+        "translation": "In practice this meant that the nationality was determined for each of the 5,732 land-registry parcels, that is, the territory of both municipalities.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "ba-1995",
+    "claim": "The borders of the enclaves were only fixed exactly on 31 October 1995, when commissioners from both countries signed a record that gives every corner its own coordinates. A disputed meadow of 2,632 square metres, left undecided in the old list, went to Belgium and became its 22nd enclave.",
+    "note": "The main border line around Baarle had been closed earlier, on 26 April 1974, in an agreement that left the enclaves out. The 1995 act was printed in Belgium's official gazette on 26 June 1996. In the old list Baarle-Hertog had claimed 80 local rods of land here, saying it had always paid the taxes on them, but the claim wasn't fully proven. Local people called the meadow Niemandsland, no-man's-land. No border posts were placed: too expensive, the commissioners wrote, and often impossible because a building stands on the line.",
+    "sources": [
+      {
+        "title": "Act of 31 October 1995 fixing the enclave borders, printed in the Belgian Official Gazette of 26 June 1996, p. 17567 (PDF page 3)",
+        "url": "https://www.grenspalen.nl/archief/Baarle-treaties-PV1995.pdf",
+        "lang": "nl",
+        "quote": "De 80 roeden betwist gebied gelegen in \"De Withagen\", in het Nederlandse kadaster thans bekend als het gehele perceel Baarle-Nassau A 3789 ter grootte van 26 a 32 ca, vallen onder de soevereiniteit van het Koninkrijk België en worden in het proces-verbaal verder beschreven als enclave H22.",
+        "translation": "The 80 rods of disputed territory situated in \"De Withagen\", now known in the Dutch land registry as the entire parcel Baarle-Nassau A 3789, 2,632 square metres in size (26 a 32 ca), fall under the sovereignty of the Kingdom of Belgium and are described further in this record as enclave H22.",
+        "checked": "2026-12-25",
+        "scan": "src/baarle/pv1995/png200/p003.png, page 3"
+      },
+      {
+        "title": "The same act, title and point 3 d, pp. 17565 and 17566 (PDF pages 1 and 2)",
+        "url": "https://www.grenspalen.nl/archief/Baarle-treaties-PV1995.pdf",
+        "lang": "nl",
+        "quote": "Proces-verbaal van afbakening van de grenzen van de enclaves van Baarle-Hertog in de gemeente Baarle-Nassau en van de enclaves van Baarle-Nassau in de gemeente Baarle-Hertog, getekend te Baarle op 31 oktober 1995 … Bij elk genummerd knikpunt behoort een uniek stel coördinaten.",
+        "translation": "Record of the marking out of the borders of the enclaves of Baarle-Hertog in the municipality of Baarle-Nassau and of the enclaves of Baarle-Nassau in the municipality of Baarle-Hertog, signed at Baarle on 31 October 1995 … To each numbered turning point belongs a unique set of coordinates.",
+        "checked": "2026-12-25",
+        "scan": "src/baarle/pv1995/png200/p002.png, page 2 (title on page 1)"
+      },
+      {
+        "title": "The old list, signed 22 March 1841 and copied into article 90 of the 1843 descriptive record (typed copy, PDF page 3)",
+        "url": "https://www.grenspalen.nl/archief/Baarle-treaties-PV1843-article-90.pdf",
+        "lang": "nl",
+        "quote": "80 roeden plaatselijke maat, behoorende aan de gemeente Baarle-Hertog, begrepen is en waarvan aan hunne zijde altijd de lasten zijn betaald; deze voordragt tot nog toe niet volkomen bewezen zijnde, zoo worden deze perceelen … tot nadere justificatie voor onafgedaan gehouden.",
+        "translation": "80 rods, local measure, belonging to the municipality of Baarle-Hertog, are included [in these parcels], on which the charges have always been paid on their side; this claim not yet having been fully proven, these parcels are … held to be unsettled until further proof.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Omroep Brabant, Dutch regional broadcaster, 29 March 2025",
+        "url": "https://www.omroepbrabant.nl/nieuws/4660791/dit-stukje-brabant-behoorde-150-jaar-lang-toe-aan-geen-enkel-land",
+        "lang": "nl",
+        "quote": "Dit stukje grasland ligt vlak bij Ulicoten … Want in 1995 werd Niemandsland Belgisch grondgebied, ondanks dat het in zijn geheel is omgeven door Nederlands grondgebied.",
+        "translation": "This patch of grassland lies right by Ulicoten … For in 1995 Niemandsland became Belgian territory, even though it is entirely surrounded by Dutch territory.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "ba-1198",
+    "claim": "The pattern is usually traced to a deal of about 1198. Duke Henry I of Brabant made Godfrey of Schoten, lord of Breda, his vassal and granted him his rights in the area, but not those over the duke's own men and the land they held.",
+    "note": "The parts the duke kept back are the usual explanation for today's Belgian enclaves. The year is an estimate: the original charters are lost, the oldest copy is from about 1325, and the modern edition dates them to about 1198, somewhere between about 1196 and 1200. Neither of the two charters mentions Baarle by name. The split became a border between two states in 1648, when the Low Countries were divided.",
+    "sources": [
+      {
+        "title": "Digital charter book of North Brabant (Huygens Institute), charter no. 925, about 1198, in the original Latin",
+        "url": "https://donb.nl/database/vertalingen/weergave/vertaling/ONBIInr925vertaling2012",
+        "lang": "la",
+        "quote": "et insuper quicquid iuris in terra predicta habere debemus, exceptis ministerialibus nostris et feodo ministerialium et hominum nostrorum, ei et heredibus suis in feodo concessimus",
+        "translation": "and besides, whatever right we ought to have in the aforesaid land, except our serving men and the fief of our serving men and of our vassals, we have granted in fief to him and his heirs",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "W.A. van Ham in Jaarboek De Oranjeboom 42 (1989), yearbook of the regional history society of Breda, p. 3",
+        "url": "https://www.deoranjeboom.nl/wp-content/uploads/2015/02/Jb-42-1989-01.pdf",
+        "lang": "nl",
+        "quote": "De in genoemde oorkonden van het leen uitgezonderde rechten, namelijk die over hertogelijke dienstlieden en hun goederen in dit gebied, zijn enige malen aangehaald als verklaring voor het bestaan van de thans Belgische enclaves in de gemeente Baarle-Nassau",
+        "translation": "The rights excepted from the fief in the charters mentioned, namely those over the duke's serving men and their goods in this area, have been cited several times as an explanation for the existence of what are now the Belgian enclaves in the municipality of Baarle-Nassau",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Flemish heritage agency, Baarle-Hertog",
+        "url": "https://inventaris.onroerenderfgoed.be/themas/14404",
+        "lang": "nl",
+        "quote": "schonk hij hem nog andere leengronden bovenop, onder meer te Baarle. De hertog behield echter uitdrukkelijk de reeds aan zijn trouwe dienaren toevertrouwde cijnsgoederen en alle bewoonde of belastbare percelen, dus ook het dorp Baarle.",
+        "translation": "he granted him still other lands in fief on top, among them at Baarle. The duke, however, expressly kept the rent-paying estates already entrusted to his loyal servants and all inhabited or taxable parcels, and so also the village of Baarle.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "ba-zeeman",
+    "claim": "In March 2020 the Zeeman clothes shop, which lies across the border, was taped in two. Belgium had closed all shops it called non-essential and the Netherlands had not, so the Belgian side was shut while the Dutch side stayed open.",
+    "note": "The shop wasn't forced to: the company said it falls under Dutch law. It closed the Belgian part after a request from Belgium and talks with the Dutch municipality, to show solidarity. Reports differ on how much stayed open: half (Omroep Brabant) or a third (VRT). By 2 April the whole shop had shut, because there were too few customers (La Libre).",
+    "sources": [
+      {
+        "title": "Omroep Brabant, Dutch regional broadcaster, 24 March 2020",
+        "url": "https://www.omroepbrabant.nl/nieuws/3177572/belgische-grens-dwars-door-zeeman-in-baarle-nassau-ik-kon-geen-herenshirts-meer-kopen",
+        "lang": "nl",
+        "quote": "In de plaatselijke Zeeman is de zaak met linten in tweeën gesplitst, omdat de grens tussen België en Nederland pal door de winkel loopt. En in België zijn alle 'niet-essentiële winkels' dicht vanwege het coronavirus.",
+        "translation": "In the local Zeeman the shop has been split in two with tape, because the border between Belgium and the Netherlands runs right through it. And in Belgium all 'non-essential shops' are closed because of the coronavirus.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "VRT NWS, Belgian public broadcaster, 25 March 2020",
+        "url": "https://www.vrt.be/vrtnws/nl/2020/03/25/zeeman-die-gesplitst-wordt-door-grens-voor-1-3-open/",
+        "lang": "nl",
+        "quote": "is het Zeemanfiliaal in de Stationsstraat nog voor één derde open. De winkel ligt op de Nederlandse-Belgische grens en het Belgische deel wordt gesloten. … In Nederland wordt een ander beleid rond het coronavirus gevoerd en mogen winkels wel open blijven.",
+        "translation": "the Zeeman branch in Stationsstraat is still one-third open. The shop lies on the Dutch-Belgian border and the Belgian part is being closed. … In the Netherlands a different coronavirus policy is followed and shops are allowed to stay open.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "The Irish Times, report from The Hague, 25 March 2020",
+        "url": "https://www.irishtimes.com/news/world/europe/coronavirus-how-necessary-red-tape-divides-dutch-shop-in-two-1.4212056",
+        "lang": "en",
+        "quote": "a village shop straddling the Dutch-Belgian border has been split in two by coronavirus – with police tape dividing the interior where the Belgian side is closed and the Dutch side remains open.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "La Libre, Belgian daily, 2 April 2020",
+        "url": "https://www.lalibre.be/international/europe/2020/04/02/coronavirus-le-casse-tete-de-baarle-commune-belge-qui-compte-vingt-deux-enclaves-aux-pays-bas-QA24HHZ5ORBVHI7HQ4SQQJPIAI/",
+        "lang": "fr",
+        "quote": "La partie néerlandaise était ouverte, pas la partie belge. … Nous avons décidé de fermer le magasin il y a quelques jours car, de toute façon, il n'y avait pas assez de clients.",
+        "translation": "The Dutch part was open, not the Belgian part. … We decided to close the shop a few days ago because, in any case, there weren't enough customers.",
+        "checked": "2026-12-25"
+      }
+    ]
+  }
+]

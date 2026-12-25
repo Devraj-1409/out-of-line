@@ -1,0 +1,15 @@
+.carter-river { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.carter-water { stroke: var(--paper); }
+.carter-bank { stroke: var(--ink); }
+.carter-ghost { fill: none; stroke: var(--ink); stroke-dasharray: 6 7; stroke-linejoin: round; }
+.carter-stream { fill: none; stroke: var(--ink); stroke-dasharray: 26 64 12 48; stroke-linejoin: round; stroke-opacity: 0.5; }
+/* Inside a mask, white stays and black goes. */
+.carter-keep { fill: white; }
+.carter-cut { stroke: black; }
+.carter-cut-out { fill: black; }
+.carter-draw { fill: var(--paper); stroke: var(--ink); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.carter-ink { fill: var(--ink); stroke: none; }
+.carter-edge { fill: none; stroke: var(--ink); stroke-linejoin: round; stroke-linecap: round; }
+.carter-top { fill: none; stroke: var(--paper); stroke-linejoin: round; stroke-linecap: round; }
+.carter-dash { fill: none; stroke: var(--ink); stroke-width: 1.4; stroke-dasharray: 9 8; }
+.carter-tools button:disabled { opacity: 0.4; cursor: default; box-shadow: none; }

@@ -1,0 +1,20 @@
+.pheasant-pen { fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.pheasant-pen.paper { fill: var(--paper); }
+.pheasant-pen.solid { fill: var(--ink); stroke: none; }
+.pheasant-pen.wall { stroke-width: 4; stroke-linecap: butt; stroke-linejoin: miter; }
+.pheasant-pen.ghost { stroke-width: 2.6; stroke-dasharray: 5 5.5; }
+.pheasant-pen.flag-a { fill: var(--a); }
+.pheasant-pen.flag-b { fill: var(--b); }
+svg .pheasant-date { font-size: 4.25rem; font-weight: 800; font-stretch: 80%; }
+/* The year in the two inks, lined up with the middle of the slider's handle. */
+.pheasant-months { position: relative; height: 1.75rem; margin: 0 8px; }
+.pheasant-months i { position: absolute; top: 0; height: 0.5rem; }
+.pheasant-months i.a { background: var(--a); }
+.pheasant-months i.b { background: var(--b); }
+.pheasant-months span { position: absolute; top: 0.6rem; translate: -50%; font-size: 0.8125rem; line-height: 1; color: var(--soft); }
+
+@media (max-width: 899px) {
+  svg .pheasant-date { font-size: 2.25rem; }
+  .pheasant-pen { stroke-width: 1.8; }
+  .pheasant-pen.wall { stroke-width: 3; }
+}

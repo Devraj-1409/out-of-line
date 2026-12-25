@@ -1,0 +1,21 @@
+.baarle-loop { stroke: var(--ink); stroke-linejoin: round; }
+.baarle-draw { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.baarle-draw * { vector-effect: non-scaling-stroke; }
+.baarle-paper { fill: var(--paper); }
+.baarle-ink { fill: var(--ink); }
+.baarle-fine { stroke-width: 1.5; }
+.baarle-none { stroke: none; }
+.baarle-chalk { fill: none; stroke: var(--paper); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.baarle-cross { fill: none; stroke: var(--paper); stroke-width: 6; }
+.baarle-border { stroke-width: 5; }
+.baarle-draw text { stroke: none; font-weight: 800; }
+.baarle-door .hit, .baarle-door .dot { display: none; }
+.baarle-door .baarle-focus { fill: transparent; stroke: none; }
+.baarle-door:focus-visible .baarle-focus { stroke: var(--ink); stroke-width: 3; }
+@media (max-width: 899px) {
+  .baarle-draw { stroke-width: 1.8; }
+  .baarle-fine { stroke-width: 1; }
+  .baarle-chalk { stroke-width: 1.8; }
+  .baarle-cross { stroke-width: 5; }
+  .baarle-border { stroke-width: 4; }
+}

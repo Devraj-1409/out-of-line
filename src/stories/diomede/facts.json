@@ -1,0 +1,223 @@
+[
+  {
+    "id": "di-treaty",
+    "claim": "The border between the islands was fixed by the 1867 treaty that sold Alaska to the United States. It follows the meridian that passes midway between \"Krusenstern, or Ignalook\" and \"Ratmanoff, or Noonarbook\", today's Little and Big Diomede, and runs \"due north, without limitation\", into the Arctic.",
+    "note": "The treaty was signed on 30 March 1867 and describes a border, not a date line: it doesn't mention dates or clocks. In 1990 the two governments agreed to use the same line as their sea border, at 168° 58' 37\" W. Russia's parliament has never ratified that agreement, but in February 2024 its foreign minister said it was in force and fully applied.",
+    "sources": [
+      {
+        "title": "U.S. National Archives, transcript of the Treaty of Cession, 30 March 1867, Article I",
+        "url": "https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska",
+        "lang": "en",
+        "quote": "passes through a point in Behring's straits on the parallel of sixty-five degrees thirty minutes north latitude, at its intersection by the meridian which passes midway between the islands of Krusenstern, or Ignalook, and the island of Ratmanoff, or Noonarbook, and proceeds due north, without limitation, into the same Frozen ocean.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "U.S. Statutes at Large, volume 15 (treaty concluded 30 March 1867), page 541, PDF page 3",
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-15/pdf/STATUTE-15-Pg539.pdf",
+        "lang": "en",
+        "quote": "at its intersection by the meridian which passes midway between the islands of Krusenstern, or Ignalook, and the island of … and proceeds due north, without limitation, into the same Frozen ocean.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "U.S. State Department, Office of the Geographer, International Boundary Study No. 14 (revised 1965), PDF page 4 (copy at Florida State University)",
+        "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs014.pdf",
+        "lang": "en",
+        "quote": "The modern names for selected places mentioned in the Convention are as follows: … Krusenstern or Ignalook Little Diomede Island Ratmanoff or Noonarbook Big Diomede Island or Ostrov Ratmanova",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Agreement between the United States and the Soviet Union on the maritime boundary, 1 June 1990, Articles 1 and 2 (United Nations copy)",
+        "url": "https://static.un.org/depts/los/LEGISLATIONANDTREATIES/PDFFILES/TREATIES/USA-RUS1990MB.PDF",
+        "lang": "en",
+        "quote": "The Parties agree that the line described as the \"western limit\" in article 1 of the 1867 Convention, as defined in article 2 of this Agreement, is the maritime boundary … the maritime boundary extends north along the 168° 58' 37\" W. meridian through the Bering Strait",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "di-gap",
+    "claim": "The two islands are about 3.8 kilometres (2.4 miles) apart at their closest, with the border running between them. In winter sea ice can bridge the gap: in April 1986 a man walked across it, from America to the Soviet Union.",
+    "note": "Published distances range from 3 km to 2.7 miles (4.3 km); NASA's newer page, Russia's border guards and the U.S. Coast Pilot agree to within about 150 metres. The ice is less dependable now. Diomede's tribal coordinator told Voice of America in December 2023 that the village had last had an ice runway in 2014.",
+    "sources": [
+      {
+        "title": "NASA Earth Observatory, \"Yesterday and Tomorrow Islands\", 27 January 2018",
+        "url": "https://science.nasa.gov/earth/earth-observatory/yesterday-and-tomorrow-islands-91638/",
+        "lang": "en",
+        "quote": "Just 3.8 kilometers (2.4 miles) separate Big Diomede Island (Russia) and Little Diomede Island (U.S.). … The water between the two islands is bisected by the maritime border of the two countries.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Interfax (Moscow), report from Ratmanov Island, 8 September 2016",
+        "url": "https://www.interfax.ru/russia/527245",
+        "lang": "ru",
+        "quote": "От этой крайней восточной точки РФ всего 3 км 750 метров до острова Крузенштерна (Малый Диомид) - территории США.",
+        "translation": "From this easternmost point of the Russian Federation it is only 3 km 750 metres to Kruzenshtern Island (Little Diomede), the territory of the USA.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "NOAA, United States Coast Pilot 9, chapter 9 (edition of 20 December 2026), paragraphs 50 and 52. Its miles are nautical, so 2.1 miles is 3.9 km",
+        "url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_C09_WEB.pdf",
+        "lang": "en",
+        "quote": "The U.S.-Russia boundary passes between the two islands. … Big Diomede Island (Russia), 2.1 miles northwest of Little Diomede Island",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "U.S. National Park Service, Alaska Public Lands, \"How Close is Alaska to Russia?\" (updated January 2025)",
+        "url": "https://www.nps.gov/anch/learn/historyculture/how-close-is-alaska-to-russia.htm",
+        "lang": "en",
+        "quote": "The stretch of water between these two islands is only about 2.5 miles wide and actually freezes over during the winter",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "TIME, \"Alaska: Wandering into Trouble\", 28 April 1986",
+        "url": "https://time.com/archive/6706091/alaska-wandering-into-trouble/",
+        "lang": "en",
+        "quote": "Early this month the Wanderer took a 2 1/2- mile stroll across the frozen Bering Strait, from America’s Little Diomede Island to Big Diomede in the U.S.S.R.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "di-dateline",
+    "claim": "The International Date Line is drawn between the islands, but no law or treaty puts it there. It is a convention: the date changes here because each country chooses its own time.",
+    "note": "So the 1867 treaty fixed the border, and maps make the date line follow it.",
+    "sources": [
+      {
+        "title": "NASA Earth Observatory, \"Yesterday and Tomorrow Islands\", 27 January 2018",
+        "url": "https://science.nasa.gov/earth/earth-observatory/yesterday-and-tomorrow-islands-91638/",
+        "lang": "en",
+        "quote": "Big Diomede and Little Diomede sit on opposite sides of the International Date Line.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "NOAA National Ocean Service, \"What is the international date line?\" (updated 23 September 2026)",
+        "url": "https://oceanservice.noaa.gov/facts/international-date-line.html",
+        "lang": "en",
+        "quote": "Despite its name, the international date line has no legal international status and countries are free to choose the dates that they observe.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "U.S. Naval Observatory, \"The International Date Line\"",
+        "url": "https://aa.usno.navy.mil/faq/international_date",
+        "lang": "en",
+        "quote": "It has been recognized as a matter of convenience and has no force in international law.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "R.H. van Gent, Utrecht University, \"A History of the International Date Line\"",
+        "url": "https://webspace.science.uu.nl/~gent0113/idl/idl_imc_1884.htm",
+        "lang": "en",
+        "quote": "Its exact course was never defined by any international treaty, law or agreement.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "di-clocks",
+    "claim": "By law, Big Diomede's clocks are 21 hours ahead of Little Diomede's in winter and 20 hours ahead from March to November, when Alaska moves its clocks forward an hour. Russia doesn't change its clocks.",
+    "note": "Alaska is 9 hours behind Coordinated Universal Time, or 8 from the second Sunday in March to the first Sunday in November. Chukotka, the Russian region that Big Diomede belongs to, is 12 hours ahead all year. This could change: in October 2026 the U.S. House had passed a bill for permanent daylight saving time, but the Senate was not expected to act on it that year.",
+    "sources": [
+      {
+        "title": "United States Code, title 15, section 261 (Alaska is the sixth zone), Cornell Legal Information Institute",
+        "url": "https://www.law.cornell.edu/uscode/text/15/261",
+        "lang": "en",
+        "quote": "that of the sixth zone retarded by 9 hours",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "United States Code, title 15, section 260a, Cornell Legal Information Institute",
+        "url": "https://www.law.cornell.edu/uscode/text/15/260a",
+        "lang": "en",
+        "quote": "During the period commencing at 2 o’clock antemeridian on the second Sunday of March of each year and ending at 2 o’clock antemeridian on the first Sunday of November of each year, the standard time of each zone … shall be advanced one hour",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Russian Federal Law No. 107-FZ of 3 June 2011, \"On the calculation of time\" (text as amended to 14 April 2023), articles 4 and 5",
+        "url": "https://rulaws.ru/laws/Federalnyy-zakon-ot-03.06.2011-N-107-FZ/",
+        "lang": "ru",
+        "quote": "Сезонный перевод времени не осуществляется. … 11-я часовая зона (МСК+9, московское время плюс 9 часов, UTC+12): Камчатский край и Чукотский автономный округ.",
+        "translation": "Seasonal changing of the clocks is not carried out. … 11th time zone (MSK+9, Moscow time plus 9 hours, UTC+12): Kamchatka Territory and Chukotka Autonomous Area.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Snopes, fact check of 28 March 2022",
+        "url": "https://www.snopes.com/fact-check/russia-alaska-diomedes/",
+        "lang": "en",
+        "quote": "The Diomedes islands located between Russia and Alaska are less than 4 kilometers (2.5 miles) apart, with a 21-hour time difference. … Because of Daylight Saving Time, the time zone difference is 20 hours for a part of the year.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Associated Press on ABC7 San Francisco, 29 October 2026",
+        "url": "https://abc7news.com/story/senate-is-skeptical-making-daylight-saving-time-permanent-despite-trumps-pressure/19995902/",
+        "lang": "en",
+        "quote": "The Senate is unlikely to act before the end of the year on a House-passed bill that would make daylight saving time permanent",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "di-families",
+    "claim": "Iñupiat families lived on both islands and moved freely between them. In the 1940s the Soviet authorities moved the last 25 to 30 people off Big Diomede, or Imaqłiq, to the Siberian mainland, and in 1948 the border closed. Relatives were cut off from each other for decades.",
+    "note": "Most accounts date the removal to 1948; a Soviet study of 1979, which drew on one of the last people born on the island, says the village was closed in 1946. Most families had already moved to Little Diomede after the Soviets took control in the 1920s. In July 2017 relatives from Russia were able to visit Little Diomede.",
+    "sources": [
+      {
+        "title": "Associated Press in CBC News, 18 August 2015",
+        "url": "https://www.cbc.ca/news/canada/north/alaskan-inupiat-village-seeks-reunion-with-relatives-from-russian-island-1.3194997",
+        "lang": "en",
+        "quote": "Before the Second World War, indigenous people from both sides travelled freely between the two rocky islands for hundreds of years. … Soviet authorities ordered the 25 to 30 remaining inhabitants to move to the Yup'ik village of Naukan in Chukotka in 1948, when the so-called political ice curtain was put in place.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Igor Krupnik (Smithsonian Institution) and Elena Mikhailova, Alaska Journal of Anthropology 4 (2006)",
+        "url": "https://www.alaskaanthropology.org/wp-content/uploads/2017/08/Vol_4_1-2-Article-7-Krupnik-Mikhailova.pdf",
+        "lang": "en",
+        "quote": "of most of the villages featured in his photographs, Ungaziq, Naukan, Imaqliq, Siqluk, Avan, were forcibly removed from their homes",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "I.I. Krupnik and M.A. Chlenov, Sovetskaya Etnografiya no. 2 (1979), page 27, PDF page 9",
+        "url": "https://eo.iea.ras.ru/wp-content/uploads/1979/02/eoarchive_1979_2_019_krupnik_chlenov.pdf",
+        "lang": "ru",
+        "quote": "после закрытия в 1946 г. поселка Имаклик на о. Ратманова и переселения последних нескольких семей в Наукан",
+        "translation": "after the closing in 1946 of the settlement of Imaklik on Ratmanov Island and the moving of the last few families to Naukan",
+        "checked": "2026-12-25",
+        "scan": "src/diomede/krupnik_chlenov1979/page09-zoom.png, page 27 (PDF page 9)"
+      },
+      {
+        "title": "Anchorage Daily News, \"Mission to Chukotka\", 30 October 2016",
+        "url": "https://www.adn.com/features/alaska-life/we-alaskans/2016/10/30/mission-to-chukotka/",
+        "lang": "en",
+        "quote": "the border was closed. It remained sealed for decades. People from Big Diomede were relocated to Naukan, a village on the Chukotka coast. Big Diomede became a military base. Family ties were severed.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "di-swim",
+    "claim": "On 7 August 1987 the American swimmer Lynne Cox swam from Little Diomede to Big Diomede in just over two hours, in a swimsuit, cap and goggles. The water was about 3 to 6 °C (38 to 42 °F).",
+    "note": "A news agency report filed from the island that day gives about 2 hours 5 minutes and 42 °F; later accounts give 2 hours 6 minutes and 38 °F, and one says 2 hours 16. Her route was usually put at 2.7 miles (4.3 km), more than the shortest gap, because she crossed at a slant.",
+    "sources": [
+      {
+        "title": "United Press International, report from Little Diomede, 7 August 1987",
+        "url": "https://www.upi.com/Archives/1987/08/07/Endurance-athlete-Lynne-Cox-survived-an-unprecedented-swim-across/5155555307200/",
+        "lang": "en",
+        "quote": "Wearing only a bathing suit and cap, Cox, 30, became the first person to swim across the 2.7-mile stretch of water, completing the trip between Alaska's LIttle Diomede Island and Soviet-owned Big Diomede Island in about 2 hours and 5 minutes. … survived the swim in 42-degree waters",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "U.S. National Park Service, \"Lynne Cox: The Swim That Lifted the Iron Curtain\"",
+        "url": "https://www.nps.gov/people/lynne-cox.htm",
+        "lang": "en",
+        "quote": "When the thirty-year-old swimmer finally stepped into the Strait on the foggy morning of August 7, 1987, the 38° F water took her breath away. … When after two hours and five minutes in the water Cox came to shore, she could not pull herself up.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "International Swimming Hall of Fame, \"How an American Swimmer Melted the Ice of the Cold War\"",
+        "url": "https://ishof.org/how-american-swimmer-melted-ice-of-cold/",
+        "lang": "en",
+        "quote": "On August 7, 1987, thirty-year-old Lynne jumped into the icy water off Alaska’s Little Diomede wearing swimsuit, cap, and goggles, and swam toward the Soviet border. … Lynne had to swim over five miles for two hours and six minutes to reach the Soviet Union.",
+        "checked": "2026-12-25"
+      }
+    ]
+  }
+]

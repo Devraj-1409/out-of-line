@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Out of Line</title>
+    <meta name="description" content="Follow one line through ten strange borders, and bend it yourself." />
+    <meta name="theme-color" content="#f4f6f1" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffc93d'/%3E%3Cpath d='M0 20h9l4 6 7-3 3-11 9-5' fill='none' stroke='%231a2150' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <nav id="menu" aria-label="Main">
+      <a href="./" data-go="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5.5v-6h-5v6H4z" /></svg>Home</a>
+      <button type="button" id="bookmark-button" popovertarget="bookmark-list">
+        <b id="bookmark-number"></b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7Q8.5 4.2 2.5 4.5v13.2Q8.5 17.4 12 20.2q3.5-2.8 9.5-2.5V4.5Q15.5 4.2 12 7zM12 7v13" /></svg>Stories
+      </button>
+      <a href="#sources" data-go="sources"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 3h9l4 4v14h-13zM9 11.5h6M9 15.5h6" /></svg>Sources</a>
+      <a href="#about" data-go="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6.6" cy="10" r="4" /><circle cx="17.4" cy="10" r="4" /><path d="M10.6 9.4q1.4-1.2 2.8 0M8 18.5q4 2.6 8 0" /></svg>About</a>
+      <button type="button" id="play" data-play><svg viewBox="0 0 24 24" aria-hidden="true"><path class="go" d="M7 4l13 8-13 8z" /><path class="halt" d="M8 5v14M16 5v14" /></svg><span>Play</span></button>
+    </nav>
+    <nav id="bookmarks" aria-label="Stories"><ol id="bookmark-list" popover></ol></nav>
+
+    <main id="home">
+      <div class="stage">
+        <svg id="map" role="group" aria-label="Map"></svg>
+        <div class="instrument" aria-hidden="true">
+          <span id="coords"></span>
+          <span class="scale"><span id="scale-label"></span><i id="scale-bar"></i></span>
+        </div>
+      </div>
+
+      <div class="steps" id="steps">
+        <section class="step hero" id="start">
+          <h1><span class="on">Out of</span> <span class="off">Line</span></h1>
+          <div class="dek">
+            <p>Every border was drawn by somebody. Some of them came out strange.</p>
+            <p class="hint">Scroll to follow the line, or <button type="button" popovertarget="bookmark-list">pick a story</button>.</p>
+            <button type="button" class="start" data-play><svg viewBox="0 0 24 24" aria-hidden="true"><path class="go" d="M7 4l13 8-13 8z" /></svg>Play story</button>
+          </div>
+        </section>
+
+        <!-- stories -->
+
+        <section class="step last" id="end">
+          <div class="card">
+            <h2>One line, ten borders</h2>
+            <p>
+              Here they are, joined up. A river moved one. A lighthouse bent another. One changes guard twice a year, and one
+              mostly vanished at midnight. Every bend had a reason.
+            </p>
+            <p>Pick a name to go back to it. The line runs off the page because it isn't finished.</p>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <section class="receipts" id="sources">
+      <h2>Where every fact comes from</h2>
+      <p>Each one has at least two sources. The quotes are there so you can check them yourself.</p>
+      <div id="receipt-list"></div>
+      <h3>The shapes</h3>
+      <p>
+        The maps are real. Märket's border uses the official survey coordinates from 2006. All the other borders, islands and
+        rivers are © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, measured against
+        official lengths and areas before they were drawn. Cooch Behar's enclaves are as they were mapped before 2015. The
+        Red Sea coast further out is from <a href="https://www.naturalearthdata.com/">Natural Earth</a>. Houses, boats and
+        other small drawings are only sketches.
+      </p>
+    </section>
+
+    <section class="about" id="about">
+      <h2><span class="on">Hi, I'm</span> <span class="off">Devraj</span></h2>
+      <svg viewBox="-70 -65 280 130" aria-hidden="true">
+        <g id="glass">
+          <circle class="lens" r="52" />
+          <path class="grid" d="M-43-29H43M-52 0H52M-43 29H43" />
+          <path class="grid spin" style="animation-delay: -1.75s" d="M0-52a52 52 0 0 1 0 104" />
+          <path class="grid spin" style="animation-delay: -5.25s" d="M0-52a52 52 0 0 1 0 104" />
+          <path class="grid spin" style="animation-delay: -8.75s" d="M0-52a52 52 0 0 1 0 104" />
+          <path class="grid spin" style="animation-delay: -12.25s" d="M0-52a52 52 0 0 1 0 104" />
+        </g>
+        <use href="#glass" x="140" />
+        <path class="fill-b" d="M52 0q18-22 36 0z" />
+        <path class="line" d="M-4070 0H-52a52 52 0 1 1 104 0a52 52 0 1 1-104 0a52 52 0 1 1 104 0q18-22 36 0a52 52 0 1 1 104 0a52 52 0 1 1-104 0a52 52 0 1 1 104 0H4070" />
+      </svg>
+      <div class="words">
+        <div>
+          <p class="lead">Devraj Valmiki, to be exact. I'm a geography nerd, and I made this site.</p>
+          <p>
+            I like reading about geography, and I like having fun with it even more. So here are ten odd borders you can
+            pull, push and sail along.
+          </p>
+        </div>
+        <div>
+          <h3>How it works</h3>
+          <p>The whole site is one line. Scroll or press Play, and it bends from one border into the next.</p>
+        </div>
+        <div>
+          <h3>Is it all true?</h3>
+          <p>
+            Don't take my word for it. Every fact has at least two sources, and you can read their exact words in
+            <a href="#sources" data-go="sources">Sources</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div id="receipt" popover="auto" role="dialog" aria-label="Sources"></div>
+  </body>
+</html>

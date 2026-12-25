@@ -1,0 +1,161 @@
+[
+  {
+    "id": "bt-1899",
+    "claim": "In January 1899 Britain and Egypt signed an agreement that made the 22nd parallel the northern edge of Sudan.",
+    "sources": [
+      {
+        "title": "US State Department, International Boundary Study No. 18 (1962), page 2",
+        "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs018.pdf",
+        "lang": "en",
+        "quote": "Article 1 of that agreement stated that \"The word 'Soudan' in this Agreement means all the territories south of the 22nd parallel of latitude …\".",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Jack Shenker, The Guardian (2016)",
+        "url": "https://www.theguardian.com/world/2016/mar/03/welcome-to-the-land-that-no-country-wants-bir-tawil",
+        "lang": "en",
+        "quote": "Its northern border with Egypt was to run along the 22nd parallel, cutting a straight line through the Nubian desert right out to the ocean.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "bt-1902",
+    "claim": "In 1902 Egypt's interior ministry set a second, administrative line so that nomadic tribes and their wells stayed under one government.",
+    "note": "Articles often say \"the British drew it\". The papers were issued by Egypt's interior minister, at a time when Britain occupied Egypt, so both versions have a point. The State Department study adds that the line first ran on to Korosko, by the Nile, and was cut back to the 22nd parallel in 1907. The map here shows the later version.",
+    "sources": [
+      {
+        "title": "US State Department, International Boundary Study No. 18 (1962), page 3",
+        "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs018.pdf",
+        "lang": "en",
+        "quote": "The administrative boundary was first created by an arrete on July 25, 1902, and activated by a decree on November 4, 1902, both by the Egyptian Minister of the Interior. The boundary was to facilitate the administration of nomadic tribes along the international boundary and to retain the continuity of certain tribal areas. … Both the arrete and decree established boundaries and enumerated the tribes and water wells to be administered by each state.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Jack Shenker, The Guardian (2016)",
+        "url": "https://www.theguardian.com/world/2016/mar/03/welcome-to-the-land-that-no-country-wants-bir-tawil",
+        "lang": "en",
+        "quote": "This one noted that a mountain named Bartazuga, just south of the 22nd parallel, was home to the nomadic Ababda tribe, which was considered to have stronger links with Egypt than Sudan.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "bt-claims",
+    "claim": "Egypt relies on the 1899 line. Sudan relies on the 1902 line.",
+    "note": "This one could change. In 2025 a French news site reported that Sudan's leaders had ordered a new map placing Hala'ib in Egypt, which goes against the army's public position. In September 2026 Sudan was still being described as claiming it.",
+    "sources": [
+      {
+        "title": "Prime Minister of Sudan, letter circulated to the UN Security Council, S/3963 (20 February 1958), page 2",
+        "url": "https://digitallibrary.un.org/record/543681/files/S_3963-EN.pdf",
+        "lang": "en",
+        "quote": "Egypt alleges that the said two territories belong to Egypt under the 1899 Agreement concluded between Great Britain and Egypt. These two territories belong to the Sudan by virtue of agreements and treaties concluded between the Egyptian Government and the Sudan Government in 1902 and 1907.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "The Standard, Kenya (24 September 2026)",
+        "url": "https://www.standardmedia.co.ke/africa/article/2001558616/red-sea-sovereign-stake-sudan-in-delimitation-talks-with-saudi-arabia-amid-egyptian-concerns",
+        "lang": "en",
+        "quote": "waters linked to Halayeb, which Khartoum claims. Egypt rejected the claim as baseless in a December 2017 declaration to the UN, asserting sovereignty over the land north of the 22nd parallel and the adjacent sea.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "The Standard, Kenya (15 September 2025)",
+        "url": "https://www.standardmedia.co.ke/africa/article/2001529511/french-site-reports-sudan-map-order-on-disputed-red-sea-area",
+        "lang": "en",
+        "quote": "A French news website has reported that Sudan's Sovereignty Council directed officials to adopt a new map placing the Hala'ib Triangle within Egypt's borders, a claim that challenges the army's public position on the decadeslong dispute.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "bt-neither",
+    "claim": "Neither Egypt nor Sudan claims Bir Tawil.",
+    "sources": [
+      {
+        "title": "Dean Karalekas, Global Journal of Economics and Finance 4:2 (2020), abstract",
+        "url": "https://clok.uclan.ac.uk/id/eprint/36919/1/36919.pdf",
+        "lang": "en",
+        "quote": "the result of which is that neither country claims it",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Jack Shenker, The Guardian (2016)",
+        "url": "https://www.theguardian.com/world/2016/mar/03/welcome-to-the-land-that-no-country-wants-bir-tawil",
+        "lang": "en",
+        "quote": "On Egyptian maps, Bir Tawil is shown as belonging to Sudan. On Sudanese maps, it appears as part of Egypt.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "bt-size",
+    "claim": "Bir Tawil covers about 2,000 km². Hala'ib is nearly nine times bigger, has a coast, and has been run by Egypt since the 1990s.",
+    "note": "The sizes are our own measurements, and they differ from the figures usually quoted: 2,060 km² for Bir Tawil and 20,580 km² for Hala'ib. One academic paper gives 1,290 km² for Bir Tawil, which looks like square miles converted as if they were miles.",
+    "sources": [
+      {
+        "title": "Our measurement of the boundary lines and coast",
+        "kind": "measurement",
+        "how": "Area on the Earth's ellipsoid: Bir Tawil 2,015 km², Hala'ib 17,970 km² of land. The same lines match the segment lengths in the 1962 State Department study to within 1%.",
+        "url": "https://www.openstreetmap.org/way/284530551",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Jack Shenker, The Guardian (2016)",
+        "url": "https://www.theguardian.com/world/2016/mar/03/welcome-to-the-land-that-no-country-wants-bir-tawil",
+        "lang": "en",
+        "quote": "Egypt sent military forces to \"reclaim\" Hala'ib from Sudan, and despite fierce protests from Khartoum … it has remained under Cairo's control ever since.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "The Sudan Times (11 August 2025)",
+        "url": "https://thesudantimes.com/sudan/report-burhan-cedes-halayeb-triangle-to-egypt/",
+        "lang": "en",
+        "quote": "Egypt has maintained full military and administrative control over the triangle since the mid-1990s",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "bt-people",
+    "claim": "Ababda and Bisharin people use Bir Tawil, and Ababda miners dig for gold there.",
+    "note": "Both writers went there in person. Many articles say it is simply uninhabited.",
+    "sources": [
+      {
+        "title": "Jack Shenker, The Guardian (2016)",
+        "url": "https://www.theguardian.com/world/2016/mar/03/welcome-to-the-land-that-no-country-wants-bir-tawil",
+        "lang": "en",
+        "quote": "Although it lacks any permanent dwellings today, this section of desert is still used by members of the Ababda and Bisharin tribes who carry goods, graze crops and make camp within the sands.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Dean Karalekas, Global Journal of Economics and Finance 4:2 (2020), page 44",
+        "url": "https://clok.uclan.ac.uk/id/eprint/36919/1/36919.pdf",
+        "lang": "en",
+        "quote": "the scene encountered by the author in Bir Tawil, in an Ababda-run gold-extraction operation that appeared as extensive as it is precarious",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "bt-1958",
+    "claim": "In 1958 Egypt asked for Hala'ib back and offered Bir Tawil in return. Sudan said Hala'ib was its own and went to the UN Security Council.",
+    "note": "Both sources confirm Egypt's demand, which also covered some land near Wadi Halfa. The offer in return appears only in the State Department study, which doesn't use the name Bir Tawil: it calls it the Egyptian administered territory south of the 22nd parallel.",
+    "sources": [
+      {
+        "title": "US State Department, International Boundary Study No. 18 (1962), page 5",
+        "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs018.pdf",
+        "lang": "en",
+        "quote": "In return Egypt would reciprocate by turning over the Egyptian administered territory south of the 22nd parallel to Sudanese administration.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Prime Minister of Sudan, letter circulated to the UN Security Council, S/3963 (20 February 1958), pages 2 and 3",
+        "url": "https://digitallibrary.un.org/record/543681/files/S_3963-EN.pdf",
+        "lang": "en",
+        "quote": "The Egyptian note demanded the handing over of these two territories to Egypt. … These two territories belong to the Sudan … the Sudan requests the Secretary-General of the United Nations to ask the Security Council to meet immediately",
+        "checked": "2026-12-25"
+      }
+    ]
+  }
+]

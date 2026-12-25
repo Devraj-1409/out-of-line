@@ -1,0 +1,240 @@
+[
+  {
+    "id": "cl-only",
+    "claim": "Carter Lake is the only Iowa city west of the Missouri River. Omaha, Nebraska, borders it on three sides, and by road you can only reach it through Nebraska. 3,791 people lived there at the 2020 census.",
+    "note": "It isn't completely cut off, though. The river is its southern edge, and there the state line runs out to the middle of the channel. On the Census Bureau's map Carter Lake touches Council Bluffs, Iowa, for about 970 metres in the middle of the Missouri. There is just no road across at that spot.",
+    "sources": [
+      {
+        "title": "City of Carter Lake, Comprehensive Plan 2024, page 5",
+        "url": "https://cityofcarterlake.com/wp-content/uploads/2025/01/Carter-Lake-Comp-Plan-2024-REDUCED.pdf",
+        "lang": "en",
+        "quote": "Carter Lake is a city in Pottawattamie County, Iowa, and is Iowa’s only community located west of the Missouri River (Figure 1). The city is bordered by Omaha, Nebraska, on the western, northern, and eastern sides; its southern border is the Missouri River.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Associated Press on abcnews4.com, 3 March 2019, quoting the State of Nebraska's lawsuit",
+        "url": "https://abcnews4.com/news/nation-world/ponca-tribe-fighting-2-states-and-a-city-to-keep-new-casino",
+        "lang": "en",
+        "quote": "Carter Lake, the only Iowa city on the western side of the Missouri River … \"The practical result,\" Nebraska's lawsuit states, \"is that Carter Lake is accessible only by traveling through Nebraska, and more specially, through Omaha",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Iowa Legislature, Iowa Official Register, chapter 6, city population figures from the 2020 census, pages 287 and 288",
+        "url": "https://www.legis.iowa.gov/docs/publications/RDBKI/1597051.pdf",
+        "lang": "en",
+        "quote": "CITY POPULATION FIGURES 2020/2010 CENSUS … Carter Lake … Pottawattamie 3,791",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "US Census Bureau, TIGER/Line maps of Iowa's cities and of the Missouri River (2025)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/PLACE/tl_2025_19_place.zip",
+        "kind": "measurement",
+        "how": "We drew the Missouri from the Census Bureau's water maps and checked on which side of it each Iowa town near the river lies, 100 in all: only Carter Lake is on the Nebraska side. Of its 10.1 km outline, 9.1 km is shared with Omaha and 972 metres, in the middle of the river, with Council Bluffs.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "US Supreme Court, decree in Nebraska v. Iowa, 145 U.S. 519 (16 May 1892), page 521, on where Carter Lake's border meets the river",
+        "url": "https://www.govinfo.gov/content/pkg/USREPORTS-145/pdf/USREPORTS-145-519.pdf",
+        "lang": "en",
+        "quote": "said line produced to the centre of the channel of the Missouri River.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "cl-rule",
+    "claim": "When a river shifts slowly, the border moves with it (accretion). When it suddenly jumps to a new bed, the border stays in the middle of the old one (avulsion). On 29 February 1892 the US Supreme Court ruled that the jump of 1877 was the second kind, so the state line stayed put and the land is still in Iowa.",
+    "note": "The February ruling set out the rule and left the two states to agree on the exact line. The decree that wrote the line down followed on 16 May 1892. The Court didn't invent the rule: it quoted writers on the law of nations and traced it back to Roman law.",
+    "sources": [
+      {
+        "title": "US Supreme Court, Nebraska v. Iowa, 143 U.S. 359 (decided 29 February 1892), pages 361 and 370",
+        "url": "https://www.govinfo.gov/content/pkg/USREPORTS-143/pdf/USREPORTS-143-359.pdf",
+        "lang": "en",
+        "quote": "Accretion, no matter to which side it adds ground, leaves the boundary still the centre of the channel. Avulsion has no effect on boundary, but leaves it in the centre of the old channel. … This does not come within the law of accretion, but of that of avulsion. By this selection of a new channel the boundary was not changed, and it remained as it was prior to the avulsion, the centre line of the old channel",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "US Supreme Court, decree in Nebraska v. Iowa, 145 U.S. 519 (16 May 1892), page 521",
+        "url": "https://www.govinfo.gov/content/pkg/USREPORTS-145/pdf/USREPORTS-145-519.pdf",
+        "lang": "en",
+        "quote": "the lands included between and within the above-described line are in the State of Iowa.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Attorney General of Nebraska, Opinion 94-048, 24 June 1994, page 2",
+        "url": "https://ago.nebraska.gov/sites/default/files/docs/opinions/AG%20Opinion%201994-048.pdf",
+        "lang": "en",
+        "quote": "within the \"law of avulsion\", the Court found that the boundary between the states remained the center line of the old channel.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "cl-cutoff",
+    "claim": "On 8 July 1877 the Missouri River broke through the narrow neck of a big bend just upstream of Omaha and took a shorter course. About 1,300 acres of Iowa (roughly 5 square kilometres) that had lain inside the bend were suddenly on the Nebraska side.",
+    "note": "Some accounts, including the city's own website, put this in March 1877. A local history written in 1977 says an ice jam on 16 March started the cutting, but it too has the river break through in July (it says \"Sunday, July 9\"; that Sunday was the 8th). The Army engineers who surveyed the bend in late May found it not yet cut off, with water already running over the neck in several places. The Supreme Court says only \"in 1877\". Other estimates of the land cut off run from 1,200 to 2,000 acres.",
+    "sources": [
+      {
+        "title": "US Army Corps of Engineers, reports of Major Charles R. Suter and assistant engineer Max Boehmer, December 1877, printed in Senate Executive Document 30, 45th Congress (1878), pages 3 and 4",
+        "url": "https://www.govinfo.gov/content/pkg/SERIALSET-01780_00_00-034-0030-0000/pdf/SERIALSET-01780_00_00-034-0030-0000.pdf",
+        "lang": "en",
+        "quote": "At the time this survey was made the water was already flowing over the neck in several places … Shortly after, on the 8th of July, 1877, the cut-off happened, and the river broke through the Iowa point with tremendous force. … the distance between these points has been reduced by the cut-off from 18 to 14 miles.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "US Supreme Court, Nebraska v. Iowa, 143 U.S. 359 (1892), page 370",
+        "url": "https://www.govinfo.gov/content/pkg/USREPORTS-143/pdf/USREPORTS-143-359.pdf",
+        "lang": "en",
+        "quote": "in 1877 the river above Omaha, which had pursued a course in the nature of an ox-bow, suddenly cut through the neck of the bow and made for itself a new channel.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Lawrence Carroll Allin in Nebraska History 66 (Nebraska State Historical Society, 1985), page 351",
+        "url": "https://history.nebraska.gov/wp-content/uploads/2021/05/doc_publications_NH1985Missouri.pdf",
+        "lang": "en",
+        "quote": "on July 8, 1877, the Missouri broke through the neck of Saratoga Bend with violent erosive action. … It formed \"Cutoff Lake,\" now Carter Lake in Iowa",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Iowa Legislature, Pieces of Iowa's Past, November 2023, page 3",
+        "url": "https://www.legis.iowa.gov/docs/publications/TB/1387194.pdf",
+        "lang": "en",
+        "quote": "In 1877, during a great flood, the Missouri River cut across a bend in its former course, placing approximately 1300 acres of Iowa on the river’s westerly side.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "H. W. Becker, \"The Forming of Carter Lake\", July 1977, on the city's old website (archived copy), for the ice jam story",
+        "url": "https://web.archive.org/web/20070923053311/http://www.cityofcarterlake.com/history_forming.html",
+        "lang": "en",
+        "quote": "On March 16, 1877, an ice gorge choked the entrance to what was then known as Saratoga Bend. So the current started to cut a new channel at right angles to the bend. … Then came an unprecedented July rise, which on Sunday, July 9, finished eating its way across the bend.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "cl-fixed",
+    "claim": "The rest of the line between Iowa and Nebraska no longer moves with the river either. In 1943 the two states agreed to fix it for good along the middle of a channel the Army's engineers had planned. At Carter Lake they kept the Supreme Court's line of 1892.",
+    "note": "By then the river had shifted so often that the old line could hardly be found. Congress approved the agreement on 12 July 1943. In 1994 Nebraska's attorney general noted that the fixed line and the real channel don't match everywhere. We found no official explanation of why Carter Lake wasn't handed over in the same deal.",
+    "sources": [
+      {
+        "title": "US Supreme Court, Nebraska v. Iowa, 406 U.S. 117 (1972), pages 118 and 119",
+        "url": "https://www.govinfo.gov/content/pkg/USREPORTS-406/pdf/USREPORTS-406-117.pdf",
+        "lang": "en",
+        "quote": "The Compact adopts this line at Carter Lake, and for the rest of the boundary fixes the line in \"the middle of the main channel of the Missouri river\" … The \"proposed stabilized channel\" refers to a project begun in the early 1930's by the United States Army Corps of Engineers to tame the river along its entire length by containing it within a designed channel. … The States determined in 1943 to agree by compact upon a permanent location of the boundary line",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Iowa Legislature, Pieces of Iowa's Past, November 2023, page 5",
+        "url": "https://www.legis.iowa.gov/docs/publications/TB/1387194.pdf",
+        "lang": "en",
+        "quote": "the boundary of the two states was fixed as the center of the Missouri River channel at all points except Carter Lake, where the boundary remained unaltered.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Attorney General of Nebraska, Opinion 94-048, 24 June 1994, page 2 and its footnote 1",
+        "url": "https://ago.nebraska.gov/sites/default/files/docs/opinions/AG%20Opinion%201994-048.pdf",
+        "lang": "en",
+        "quote": "the boundary line is generally the middle of the main channel of the Missouri River, except the boundary line does extend west of the current river channel into Carter Lake, Iowa. … does not equate, at all points on the river, to the actual stabilized channel.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "US Congress, Act of 12 July 1943, 57 Stat. 494, consenting to the Iowa-Nebraska boundary compact",
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-57/pdf/STATUTE-57-Pg494.pdf",
+        "lang": "en",
+        "quote": "the approval and consent of the Congress is hereby given to the compact … Approved July 12, 1943.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "cl-airport",
+    "claim": "Omaha's airport is in Nebraska, but Abbott Drive, the direct road to it from downtown Omaha, runs through Iowa for just under half a mile (about 750 metres) on the way.",
+    "note": "This stretch is Iowa's Highway 165. It is the direct way, not the only one: the Storz Expressway reaches the airport through North Omaha without touching Iowa. The length comes from a federal court's list of undisputed facts in 1980, and our measurement on the Census Bureau's 2025 map agrees with it.",
+    "sources": [
+      {
+        "title": "US District Court, Southern District of Iowa, Ginn Iowa Oil Co. v. Iowa Department of Transportation, 506 F. Supp. 967 (1980), undisputed facts, pages 969 and 970",
+        "url": "https://static.case.law/f-supp/506/html/0967-01.html",
+        "lang": "en",
+        "quote": "Abbott Drive is a prime arterial route which connects Eppley Airfield in Nebraska, and Omaha, Nebraska and surrounding communities, and said Abbott Drive passes through Carter Lake, Iowa on the way to Eppley Airfield. … The portion of Abbott Drive being improved crosses through Nebraska and Iowa, commencing at the intersections of 8th Street and Capitol Avenue and 10th Street and Capitol Avenue in Omaha, Nebraska, on the south and extending north to the Nebraska-Iowa line at Avenue “G”. … The project has an approximate length of 1.019 miles (0.558 miles in Nebraska, and 0.461 miles in Iowa).",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Omaha Airport Authority, driving directions to Eppley Airfield (2026)",
+        "url": "https://www.flyoma.com/passenger-services/driving-directions/",
+        "lang": "en",
+        "quote": "4501 Abbott Drive Omaha, NE 68110 (Four Miles Northeast of Downtown Omaha)",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Jeremy Turley in the Flatwater Free Press (Omaha), 21 August 2025",
+        "url": "https://flatwaterfreepress.org/flatwater-explains-why-is-carter-lake-in-iowa/",
+        "lang": "en",
+        "quote": "You’re driving to the airport, and all of a sudden, you’re in Iowa. A half-mile later, you’re back in Nebraska.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "The Iowa Highways Page, a road enthusiast's history of Iowa Highway 165",
+        "url": "https://www.iowahighways.org/highways/iowa160-179.html",
+        "lang": "en",
+        "quote": "This is the most direct route from downtown Omaha to Eppley Airfield, even though it runs through another state along the way.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "US Census Bureau, TIGER/Line road map of Pottawattamie County, Iowa (2025)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/ROADS/tl_2025_19155_roads.zip",
+        "kind": "measurement",
+        "how": "We measured the airport-bound side of Abbott Drive from the point where it enters Iowa to the point where it meets the state line again: 747 metres. From there the line runs along the road for about as far again. The Storz Expressway, which joins Abbott Drive north of Carter Lake, appears only in the file for the Nebraska side.",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "cl-daily",
+    "claim": "Daily life runs through two states. Carter Lake's tap water comes from Omaha's public utility and its waste water goes to an Omaha treatment plant, but its schools belong to Council Bluffs, Iowa, so from sixth grade on pupils go to school across the river.",
+    "note": "As late as 1979 the town had a Nebraska ZIP code and wasn't listed in Iowa phone books, and a resident who grew up there in the 1960s remembers calls to Council Bluffs being charged as long distance. City hall's address today has the ZIP code 51510, Iowa.",
+    "sources": [
+      {
+        "title": "Metropolitan Utilities District (Omaha), Water Fact Sheet 2026",
+        "url": "https://www.mudomaha.com/wp-content/uploads/2026/05/MUD_Water_Fact_Sheet_2026.pdf",
+        "lang": "en",
+        "quote": "We provide drinking water to a population of approximately 600,000, comprising more than 231,000 customer-owners in the metro Omaha area, including Bellevue, Bennington, Carter Lake",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "City of Carter Lake, Comprehensive Plan 2024, page 11",
+        "url": "https://cityofcarterlake.com/wp-content/uploads/2025/01/Carter-Lake-Comp-Plan-2024-REDUCED.pdf",
+        "lang": "en",
+        "quote": "Carter Lake’s water supply and storage systems are handled by the Metropolitan Utilities District (MUD) … Carter Lake’s sanitary sewer system connects to the City of Omaha’s sanitary system which conveys flows to Omaha’s Missouri River Waste Water Treatment Plant.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Council Bluffs Community School District, Carter Lake Elementary home page (2026)",
+        "url": "https://www.cb-schools.org/schools1/carter-lake-elementary/home",
+        "lang": "en",
+        "quote": "Students from Carter Lake will attend Woodrow Wilson Middle School for grades 6-8 and Thomas Jefferson High School for grades 9-12.",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Wilson Middle School, home page with its address (2026)",
+        "url": "https://wilson.cb-schools.org/",
+        "lang": "en",
+        "quote": "Wilson Middle School 715 N. 21st Street Council Bluffs IA 51501",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Iowa PBS, \"Iowa's Western Boundary\", from the history magazine The Goldfinch 4:3 (1983)",
+        "url": "https://www.iowapbs.org/node/2675",
+        "lang": "en",
+        "quote": "As late as 1979 Carter Lake residents had a Nebraska zip code. They also picked up their mail at a nearby Omaha post office, and they were not even listed in Iowa phone books!",
+        "checked": "2026-12-25"
+      },
+      {
+        "title": "Jeremy Turley in the Flatwater Free Press (Omaha), 21 August 2025",
+        "url": "https://flatwaterfreepress.org/flatwater-explains-why-is-carter-lake-in-iowa/",
+        "lang": "en",
+        "quote": "Growing up in the 1960s, Keebie Kessler remembers Carter Lake having an Omaha ZIP code despite being part of Iowa. The phone company charged long-distance rates for calls to Council Bluffs, where locals attended high school.",
+        "checked": "2026-12-25"
+      }
+    ]
+  }
+]
