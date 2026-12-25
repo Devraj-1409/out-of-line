@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Out of Line</title>
+    <meta name="description" content="Follow one line through ten strange borders, and bend it yourself." />
+    <meta name="theme-color" content="#f4f6f1" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffc93d'/%3E%3Cpath d='M0 20h9l4 6 7-3 3-11 9-5' fill='none' stroke='%231a2150' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+    <script type="module" crossorigin src="./assets/index-CltOBxI6.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D9lMqvlA.css">
+  </head>
+  <body>
+    <nav id="menu" aria-label="Main">
+      <a href="./" data-go="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5.5v-6h-5v6H4z" /></svg>Home</a>
+      <button type="button" id="bookmark-button" popovertarget="bookmark-list">
+        <b id="bookmark-number"></b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7Q8.5 4.2 2.5 4.5v13.2Q8.5 17.4 12 20.2q3.5-2.8 9.5-2.5V4.5Q15.5 4.2 12 7zM12 7v13" /></svg>Stories
+      </button>
+      <a href="#sources" data-go="sources"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 3h9l4 4v14h-13zM9 11.5h6M9 15.5h6" /></svg>Sources</a>
+      <a href="#about" data-go="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6.6" cy="10" r="4" /><circle cx="17.4" cy="10" r="4" /><path d="M10.6 9.4q1.4-1.2 2.8 0M8 18.5q4 2.6 8 0" /></svg>About</a>
+      <button type="button" id="play" data-play><svg viewBox="0 0 24 24" aria-hidden="true"><path class="go" d="M7 4l13 8-13 8z" /><path class="halt" d="M8 5v14M16 5v14" /></svg><span>Play</span></button>
+    </nav>
+    <nav id="bookmarks" aria-label="Stories"><ol id="bookmark-list" popover></ol></nav>
+
+    <main id="home">
+      <div class="stage">
+        <svg id="map" role="group" aria-label="Map"></svg>
+        <div class="instrument" aria-hidden="true">
+          <span id="coords"></span>
+          <span class="scale"><span id="scale-label"></span><i id="scale-bar"></i></span>
+        </div>
+      </div>
+
+      <div class="steps" id="steps">
+        <section class="step hero" id="start">
+          <h1><span class="on">Out of</span> <span class="off">Line</span></h1>
+          <div class="dek">
+            <p>Every border was drawn by somebody. Some of them came out strange.</p>
+            <p class="hint">Scroll to follow the line, or <button type="button" popovertarget="bookmark-list">pick a story</button>.</p>
+            <button type="button" class="start" data-play><svg viewBox="0 0 24 24" aria-hidden="true"><path class="go" d="M7 4l13 8-13 8z" /></svg>Play story</button>
+          </div>
+        </section>
+
+        <section class="story" id="bir-tawil" data-where="Egypt and Sudan" data-inks="#ffc93d #62bce8">
+  <section class="step" id="bir-tawil-line">
+    <div class="card">
+      <h2>Bir Tawil</h2>
+      <p>
+        This line is real. It's the 22nd parallel, and in 1899 Britain and Egypt made it the northern edge of
+        Sudan.<a class="src" data-fact="bt-1899"></a>
+      </p>
+      <p><mark class="a">Egypt</mark> above, <mark class="b">Sudan</mark> below, and a ruler-straight border through the desert.</p>
+    </div>
+  </section>
+
+  <section class="step" id="bir-tawil-bend">
+    <div class="card">
+      <h3>Then they bent it</h3>
+      <p>
+        Nomadic tribes lived across that line. So in 1902 Egypt, then under British occupation, set a second one
+        that kept each tribe and its wells under one government.<a class="src" data-fact="bt-1902"></a>
+      </p>
+      <p>Near the sea it swings north and gives Sudan a corner called Hala'ib. Inland it dips south and gives Egypt a patch called Bir Tawil.</p>
+    </div>
+  </section>
+
+  <section class="step play" id="bir-tawil-maps" data-auto="stack=0 1s, stack=100 3s">
+    <div class="card">
+      <h3>Two lines, two maps</h3>
+      <p>
+        Egypt says the 1899 line is the border. Sudan says it's the 1902 one.<a class="src" data-fact="bt-claims"></a>
+        Stack their maps and see what happens.
+      </p>
+      <label class="slide">Slide the maps together <input id="stack" type="range" min="0" max="100" value="0" /></label>
+      <p class="result" id="stack-result" aria-live="polite"></p>
+      <p class="after" id="stack-after" hidden>Bir Tawil is on neither map.<a class="src" data-fact="bt-neither"></a></p>
+    </div>
+  </section>
+
+  <section class="step play" id="bir-tawil-claim" data-auto="claim-egypt 0.8s, claim-sudan 0.8s">
+    <div class="card">
+      <h3>Go on, claim it</h3>
+      <p>That's about 2,000 km² that no country wants. Who should have it?</p>
+      <div class="buttons">
+        <button type="button" class="a" id="claim-egypt" data-claim="egypt" aria-pressed="false">Give it to Egypt</button>
+        <button type="button" class="b" id="claim-sudan" data-claim="sudan" aria-pressed="false">Give it to Sudan</button>
+      </div>
+      <p class="result" id="claim-result" aria-live="polite"></p>
+      <p>
+        Hala'ib is nearly nine times bigger, has a coast, and has been run by Egypt since the
+        1990s.<a class="src" data-fact="bt-size"></a> So each country says Bir Tawil belongs to the other.
+      </p>
+    </div>
+  </section>
+
+  <section class="step" id="bir-tawil-people">
+    <div class="card">
+      <h3>Unclaimed doesn't mean empty</h3>
+      <p>
+        Ababda and Bisharin people cross Bir Tawil, graze animals and camp there, and Ababda miners dig for
+        gold.<a class="src" data-fact="bt-people"></a>
+      </p>
+      <p>
+        In 1958 Egypt asked for Hala'ib back and offered Bir Tawil in return. Sudan said Hala'ib was its own, and took
+        the quarrel to the UN Security Council.<a class="src" data-fact="bt-1958"></a>
+      </p>
+    </div>
+  </section>
+</section>
+
+<section class="story" id="market" data-where="Sweden and Finland" data-inks="#ff9d8c #8fd3e8">
+  <section class="step" id="market-rock">
+    <div class="card">
+      <h2>Märket</h2>
+      <p>
+        The line flies 4,400 km north to a bare rock in the sea between <mark class="a">Sweden</mark> and
+        <mark class="b">Finland</mark>, just over 300 metres long. In 1811 the border here was described in words:
+        it "cuts in two the rock Märket".<a class="src" data-fact="mk-rock"></a>
+      </p>
+      <p>Nobody marked it on the rock itself until 1982.<a class="src" data-fact="mk-unmarked"></a></p>
+    </div>
+  </section>
+
+  <section class="step" id="market-lighthouse">
+    <div class="card">
+      <h3>The lighthouse</h3>
+      <p>
+        In 1885 Finland sent builders. A storm in May washed everything into the sea, and the crew survived by
+        tying their boat to the top of a sea marker. By November the lamp was lit.<a class="src" data-fact="mk-storm"></a>
+      </p>
+      <p>
+        There was one problem: it stood about 45 metres inside Sweden. The official papers never say
+        why.<a class="src" data-fact="mk-side"></a>
+      </p>
+    </div>
+  </section>
+
+  <section class="step play" id="market-fix" data-auto="market-fix 4.6s">
+    <div class="card">
+      <h3>Now you fix it</h3>
+      <p>Drag the points to redraw the border. Put the lighthouse in Finland without costing either country any land.</p>
+      <ul class="rules" aria-live="polite">
+        <li id="rule-light"></li>
+        <li id="rule-land"></li>
+        <li id="rule-tangle" hidden></li>
+      </ul>
+      <div class="gauge" aria-hidden="true"><span>Sweden gains</span><div><i id="needle"></i></div><span>Finland gains</span></div>
+      <p class="result" id="fix-result" aria-live="polite"></p>
+      <div class="buttons"><button type="button" class="plain" id="fix-reset">Start over</button></div>
+    </div>
+  </section>
+
+  <section class="step" id="market-answer">
+    <div class="card">
+      <h3>What they really drew</h3>
+      <p>
+        The surveyors swerved round the lighthouse, then swerved the other way by exactly as much: 3,913 m² each
+        way.<a class="src" data-fact="mk-swap"></a>
+      </p>
+      <p>
+        They had to work from the rock as it was in 1810, and it had risen about a metre out of the sea since
+        then.<a class="src" data-fact="mk-1810"></a>
+      </p>
+      <p>
+        Three brass bolts and eight drill holes hold the line in place, official since 1 August
+        1985.<a class="src" data-fact="mk-official"></a> People from both countries can still land wherever they
+        like.<a class="src" data-fact="mk-landing"></a>
+      </p>
+    </div>
+  </section>
+</section>
+
+<section class="story" id="baarle" data-where="Belgium and the Netherlands" data-inks="#ff9d5c #b7a4f4">
+  <section class="step" id="baarle-line">
+    <div class="card">
+      <h2>Baarle</h2>
+      <p>
+        Most of the border between the <mark class="a">Netherlands</mark> and <mark class="b">Belgium</mark> is an
+        ordinary wiggly line. Then there's the village of Baarle, a few kilometres north of it.
+      </p>
+    </div>
+  </section>
+
+  <section class="step" id="baarle-pieces">
+    <div class="card">
+      <h3>Thirty pieces</h3>
+      <p>
+        22 bits of Belgium lie scattered inside the Netherlands. Seven bits of the Netherlands sit inside those, and
+        one more lies just inside Belgium.<a class="src" data-fact="ba-count"></a>
+      </p>
+      <p>
+        It's usually traced to about 1198, when the Duke of Brabant granted land here to the lord of Breda, but not
+        the parts his own people held.<a class="src" data-fact="ba-1198"></a>
+      </p>
+    </div>
+  </section>
+
+  <section class="step play" id="baarle-door" data-auto="baarle-door 1.2s, baarle-door 1.2s">
+    <div class="card">
+      <h3>Move the front door</h3>
+      <p>The border runs straight through some houses here. Your front door decides which country you
+        live in.<a class="src" data-fact="ba-door"></a></p>
+      <p>When the border was measured in 1995, one woman kept her house in Belgium by swapping her door with the window
+        beside it.<a class="src" data-fact="ba-swap"></a>
+        Drag this one and see.</p>
+      <p class="result" id="baarle-result" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="step" id="baarle-list">
+    <div class="card">
+      <h3>They gave up on a line</h3>
+      <p>
+        In 1843 the two countries stopped trying to draw a line here and used a list of 5,732 plots of land
+        instead.<a class="src" data-fact="ba-1843"></a> The last piece was settled in 1995.<a class="src" data-fact="ba-1995"></a>
+      </p>
+      <p>
+        In March 2020 a clothes shop here taped off its Belgian side, because Belgium had shut such shops and the
+        Netherlands hadn't.<a class="src" data-fact="ba-zeeman"></a>
+      </p>
+    </div>
+  </section>
+</section>
+
+<section class="story" id="pheasant" data-where="France and Spain" data-inks="#86b6ff #ff8577">
+  <section class="step" id="pheasant-island">
+    <div class="card">
+      <h2>Pheasant Island</h2>
+      <p>
+        This island in the river Bidasoa, between <mark class="a">France</mark> and <mark class="b">Spain</mark>, is
+        just over 200 metres long. Nobody lives on it.<a class="src" data-fact="ph-island"></a>
+      </p>
+      <p>
+        There aren't any pheasants either. When Victor Hugo passed in 1843, a cow and three ducks were standing in for
+        them.<a class="src" data-fact="ph-ducks"></a>
+      </p>
+    </div>
+  </section>
+
+  <section class="step play" id="pheasant-year" data-auto="pheasant-day=0 2s, pheasant-day=364 9s">
+    <div class="card">
+      <h3>Twice a year, it jumps</h3>
+      <p>
+        Spain is in charge from February to July, France from August to January.<a class="src" data-fact="ph-turns"></a>
+        Drag through the year and watch the border.
+      </p>
+      <div class="slide">
+        <label for="pheasant-day">Day of the year</label>
+        <input type="range" id="pheasant-day" min="0" max="364" step="1" value="0" />
+        <div class="pheasant-months" id="pheasant-months" aria-hidden="true"></div>
+      </div>
+      <p class="result" id="pheasant-result" aria-live="polite"></p>
+      <div class="buttons"><button type="button" class="plain" id="pheasant-today">Today</button></div>
+    </div>
+  </section>
+
+  <section class="step" id="pheasant-kings">
+    <div class="card">
+      <h3>Neutral ground</h3>
+      <p>
+        In 1659 Cardinal Mazarin and Luis de Haro met here to end 24 years of war.<a class="src" data-fact="ph-treaty"></a>
+        Their wooden pavilion had two entrances, so that neither side had to set foot on the other's
+        ground.<a class="src" data-fact="ph-pavilion"></a> The plan here is only a sketch.
+      </p>
+      <p>
+        The next year Louis XIV came to the island to meet his Spanish bride.<a class="src" data-fact="ph-bride"></a>
+      </p>
+    </div>
+  </section>
+
+  <section class="step" id="pheasant-both">
+    <div class="card">
+      <h3>Whose is it, really?</h3>
+      <p>
+        Both countries', all year round. An 1856 treaty says the island belongs to them together, undivided. All that
+        changes hands every six months is the job of policing it.<a class="src" data-fact="ph-joint"></a>
+      </p>
+    </div>
+  </section>
+</section>
+
+<section class="story" id="gambia" data-where="Gambia and Senegal" data-inks="#f3d35b #5cc9a7">
+  <section class="step" id="gambia-river">
+    <div class="card">
+      <h2>The Gambia</h2>
+      <p>
+        <mark class="b">The Gambia</mark> is a country wrapped around a river. <mark class="a">Senegal</mark> is on every
+        side except the sea.<a class="src" data-fact="gm-around"></a>
+      </p>
+      <p>
+        It's the smallest country on the African mainland: about 50 km wide near the sea, and half that
+        upstream.<a class="src" data-fact="gm-size"></a>
+      </p>
+    </div>
+  </section>
+
+  <section class="step play" id="gambia-boat" data-auto="gambia-sail=0 1s, gambia-sail=100 9s">
+    <div class="card">
+      <h3>Sail the border</h3>
+      <p>
+        In 1889 Britain and France agreed that upriver the border should stay 10 km from the
+        river.<a class="src" data-fact="gm-line"></a> Sail up it and see what that draws.
+      </p>
+      <label class="slide">Sail upriver<input type="range" id="gambia-sail" min="0" max="100" step="0.5" value="0" /></label>
+      <p class="result" id="gambia-sail-result" aria-live="polite"></p>
+      <p id="gambia-after" hidden>
+        The far end curves round an old landing place. Britain agreed to give that to France in 1904, in a deal over
+        fishing in Newfoundland, but the border still bends round it.<a class="src" data-fact="gm-end"></a>
+      </p>
+    </div>
+  </section>
+
+  <section class="step play" id="gambia-cannon" data-auto="gambia-fire 1s">
+    <div class="card">
+      <h3>About that cannon</h3>
+      <p>
+        People like to say a gunboat fired its cannon to both sides, and the border went where the balls landed. A
+        historian looked for that story in the French and British archives and found no trace of
+        it.<a class="src" data-fact="gm-cannon"></a>
+      </p>
+      <div class="buttons"><button type="button" class="b" id="gambia-fire">Fire</button></div>
+      <p class="result" id="gambia-fire-result" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="step" id="gambia-bridge" data-auto="gambia-race 6.7s">
+    <div class="card">
+      <h3>The long way round</h3>
+      <p>
+        The Gambia sits between the north of Senegal and its south. Lorries used to queue for a ferry, sometimes for 10
+        to 20 days, or make a detour of about 400 km. In January 2019 a bridge
+        opened.<a class="src" data-fact="gm-bridge"></a>
+      </p>
+      <div class="buttons"><button type="button" class="plain" id="gambia-race">Send two lorries</button></div>
+      <p class="result" id="gambia-race-result" aria-live="polite"></p>
+    </div>
+  </section>
+</section>
+
+<section class="story" id="carter" data-where="Iowa and Nebraska" data-inks="#e7a6f0 #a9d86e">
+  <section class="step" id="carter-town">
+    <div class="card">
+      <h2>Carter Lake</h2>
+      <p>
+        <mark class="b">Iowa</mark> ends at the Missouri River. Except here, where a town of 3,791 people on the
+        <mark class="a">Nebraska</mark> side belongs to Iowa.<a class="src" data-fact="cl-only"></a>
+      </p>
+      <p>It's the river's fault.</p>
+    </div>
+  </section>
+
+  <section class="step play" id="carter-river" data-auto="carter-river 0.6s, carter-nudge 2s, carter-nudge 2s, carter-flood 1.5s">
+    <div class="card">
+      <h3>Be the river</h3>
+      <p>
+        When a river creeps sideways, the border creeps with it. When it jumps, the border stays
+        behind.<a class="src" data-fact="cl-rule"></a>
+      </p>
+      <p>Drag the bend gently. Then yank it.</p>
+      <div class="buttons carter-tools">
+        <button type="button" class="plain" id="carter-nudge">Nudge it</button>
+        <button type="button" class="plain" id="carter-flood">Flood</button>
+        <button type="button" class="plain" id="carter-reset">Start over</button>
+      </div>
+      <p class="result" id="carter-result" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="step" id="carter-court">
+    <div class="card">
+      <h3>The river jumps</h3>
+      <p>
+        On 8 July 1877 the Missouri broke through the neck of this bend. About 5 km² of Iowa were suddenly on the
+        Nebraska side.<a class="src" data-fact="cl-cutoff"></a>
+      </p>
+      <p>
+        The two states took it to the Supreme Court. On leap day 1892 it ruled that the border stays in the middle of the old
+        river bed.<a class="src" data-fact="cl-rule"></a> Since 1943 the rest of this border hasn't followed the
+        river either.<a class="src" data-fact="cl-fixed"></a>
+      </p>
+    </div>
+  </section>
+
+  <section class="step" id="carter-drive">
+    <div class="card">
+      <h3>Iowa in the way</h3>
+      <p>
+        Take the direct road from downtown Omaha, Nebraska, to Omaha's own airport, and you pass through about 750
+        metres of Iowa.<a class="src" data-fact="cl-airport"></a>
+      </p>
+      <p>
+        Carter Lake's tap water comes from Omaha. From sixth grade on, its pupils go to school across the river, in
+        Council Bluffs, Iowa.<a class="src" data-fact="cl-daily"></a>
+      </p>
+      <div class="buttons"><button type="button" class="plain" id="carter-again">Drive back</button></div>
+    </div>
+  </section>
+</section>
+
+<section class="story" id="diomede" data-where="Russia and the US" data-inks="#ff97a8 #7c9be8">
+  <section class="step" id="diomede-islands">
+    <div class="card">
+      <h2>The Diomedes</h2>
+      <p>
+        Big Diomede is in <mark class="a">Russia</mark>. Little Diomede is in the <mark class="b">United States</mark>.
+        Between them lie less than 4 km of sea, and the border.<a class="src" data-fact="di-gap"></a>
+      </p>
+      <p>The International Date Line runs between them too, though no treaty ever put it there.<a class="src" data-fact="di-dateline"></a></p>
+    </div>
+  </section>
+
+  <section class="step play" id="diomede-walk" data-auto="diomede-go 3s">
+    <div class="card">
+      <h3>Walk into tomorrow</h3>
+      <p>In winter the sea here can freeze over.<a class="src" data-fact="di-gap"></a> Drag the walker across the line and watch the calendar.</p>
+      <p>
+        Clocks on the far side are 21 hours ahead, or 20 while Alaska is on summer
+        time.<a class="src" data-fact="di-clocks"></a>
+      </p>
+      <p class="result" id="diomede-result" aria-live="polite"></p>
+      <div class="buttons"><button type="button" class="plain" id="diomede-go">Walk across</button></div>
+    </div>
+  </section>
+
+  <section class="step" id="diomede-treaty">
+    <div class="card">
+      <h3>A line with no end</h3>
+      <p>
+        When Russia sold Alaska in 1867, the treaty put the border midway between the two islands and sent it "due
+        north, without limitation".<a class="src" data-fact="di-treaty"></a>
+      </p>
+    </div>
+  </section>
+
+  <section class="step" id="diomede-families">
+    <div class="card">
+      <h3>Closed in 1948</h3>
+      <p>Iñupiat families lived on both islands and went back and forth freely. In the 1940s the Soviet Union moved
+        everyone off Big Diomede, and in 1948 the border closed.<a class="src" data-fact="di-families"></a></p>
+      <p>In August 1987 the American Lynne Cox swam across, in water of 3 to 6 °C.<a class="src" data-fact="di-swim"></a></p>
+    </div>
+  </section>
+</section>
+
+<section class="story" id="cooch" data-where="India and Bangladesh" data-inks="#ffb054 #4fc7b5">
+  <section class="step" id="cooch-line">
+    <div class="card">
+      <h2>Cooch Behar</h2>
+      <p>
+        This is the border between <mark class="a">India</mark> and <mark class="b">Bangladesh</mark>. Until 2015 it
+        was only half the story.
+      </p>
+    </div>
+  </section>
+
+  <section class="step" id="cooch-pieces">
+    <div class="card">
+      <h3>Pieces of each other</h3>
+      <p>
+        111 pieces of India lay inside Bangladesh, and 51 pieces of Bangladesh inside India. That was the official
+        list. Researchers counted nearly 200.<a class="src" data-fact="cb-pieces"></a> This map has
+        191.<a class="src" data-fact="cb-map"></a>
+      </p>
+      <p>
+        Legend says they were stakes in chess games. Researchers point to peace treaties of 1711 to 1713, between
+        Cooch Behar and the Mughal Empire.<a class="src" data-fact="cb-chess"></a>
+      </p>
+    </div>
+  </section>
+
+  <section class="step play" id="cooch-nest" data-auto="cooch-nest 0.6s, cooch-step 1.8s, cooch-step 1.8s, cooch-step 1.8s">
+    <div class="card">
+      <h3>Four deep</h3>
+      <p>
+        You start in a field of jute, in India. No other spot in the world was nested as deep as this
+        one.<a class="src" data-fact="cb-nest"></a> Now step outside.
+      </p>
+      <p class="result cooch-trail" id="cooch-trail" aria-live="polite"></p>
+      <div class="buttons"><button type="button" class="plain" id="cooch-step">Step outside</button></div>
+    </div>
+  </section>
+
+  <section class="step" id="cooch-papers">
+    <div class="card">
+      <h3>Life inside</h3>
+      <p>
+        From 1952, leaving an enclave legally took a passport and a visa, and people inside had no lawful way to get
+        one. Schools, health centres and police stations weren't built there. Roads and power lines stopped at the
+        edge.<a class="src" data-fact="cb-papers"></a>
+      </p>
+      <p>
+        Some enclaves ran themselves. In Dasiar Chhara people voted for a chairman and a
+        council.<a class="src" data-fact="cb-councils"></a>
+      </p>
+    </div>
+  </section>
+
+  <section class="step play" id="cooch-midnight" data-auto="cooch-strike 3.6s">
+    <div class="card">
+      <h3>One midnight</h3>
+      <p>
+        At midnight at the end of 31 July 2015, all 162 enclaves on the list changed
+        country.<a class="src" data-fact="cb-swap"></a> 920 people moved to India to stay
+        Indian.<a class="src" data-fact="cb-people"></a>
+      </p>
+      <div class="buttons"><button type="button" class="plain" id="cooch-strike">Strike midnight</button></div>
+      <p id="cooch-after" aria-live="polite" hidden>
+        Dasiar Chhara let go 68 balloons, one for each year it had taken.<a class="src" data-fact="cb-balloons"></a>
+        Bangladesh kept Dahagram, and reaches it through a strip of land leased from
+        India.<a class="src" data-fact="cb-dahagram"></a>
+      </p>
+    </div>
+  </section>
+</section>
+
+<section class="story" id="jungholz" data-where="Austria and Germany" data-inks="#f7d774 #ff8f7d">
+  <section class="step" id="jungholz-village">
+    <div class="card">
+      <h2>Jungholz</h2>
+      <p>
+        Jungholz is a village in <mark class="b">Austria</mark>. Every road into it comes from
+        <mark class="a">Germany</mark>.<a class="src" data-fact="jh-road"></a>
+      </p>
+      <p>It touches the rest of Austria at one single point, on top of a mountain.<a class="src" data-fact="jh-point"></a></p>
+    </div>
+  </section>
+
+  <section class="step play" id="jungholz-zoom" data-auto="jungholz-slider=0 1s, jungholz-slider=1000 13s">
+    <div class="card">
+      <h3>How wide is the join?</h3>
+      <p>Zoom in on that point and find out.</p>
+      <div class="slide">
+        <label class="jungholz-wide" for="jungholz-slider"><span>Width of the view</span><output id="jungholz-width" for="jungholz-slider" aria-live="off"></output></label>
+        <input type="range" id="jungholz-slider" min="0" max="1000" value="0" />
+      </div>
+      <div class="buttons"><button type="button" class="plain" id="jungholz-go">Take me in</button></div>
+      <p class="result" id="jungholz-result" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="step" id="jungholz-stone">
+    <div class="card">
+      <h3>Why it's Austrian</h3>
+      <p>
+        In 1342 a man from Wertach sold the land to a man who belonged to Tannheim, now in Austria, and paid his taxes there.<a class="src" data-fact="jh-1342"></a>
+      </p>
+      <p>Later treaties admitted that the village was joined to the rest "only on the highest peak". That spot is
+        boundary mark 110.<a class="src" data-fact="jh-point"></a></p>
+    </div>
+  </section>
+
+  <section class="step" id="jungholz-life">
+    <div class="card">
+      <h3>Two of everything</h3>
+      <p>
+        From 1868 until 1995 Jungholz was inside the German customs area.<a class="src" data-fact="jh-customs"></a>
+        Before the euro, people paid in German marks.<a class="src" data-fact="jh-money"></a>
+      </p>
+      <p>It even had two postcodes, one from each country.<a class="src" data-fact="jh-post"></a></p>
+    </div>
+  </section>
+</section>
+
+<section class="story" id="hans" data-where="Canada and Denmark" data-inks="#b69cff #8fe3c8">
+  <section class="step" id="hans-strait">
+    <div class="card">
+      <h2>Hans Island</h2>
+      <p>
+        A bare rock of 1.2 km², about halfway between <mark class="a">Canada</mark> and
+        <mark class="b">Greenland</mark>. Greenland is part of the Kingdom of Denmark.<a class="src" data-fact="hi-rock"></a>
+      </p>
+      <p>
+        In 1973 the two countries drew a border up the strait. They couldn't agree about the island, so they left it
+        out.<a class="src" data-fact="hi-1973"></a>
+      </p>
+    </div>
+  </section>
+
+  <section class="step play" id="hans-bottles" data-auto="hans-turn 2.4s, hans-turn 2.8s">
+    <div class="card">
+      <h3>The Whisky War</h3>
+      <p>
+        In 1984 a Danish minister flew in, raised a flag and left a bottle. Canada did the same. Then they took
+        turns.<a class="src" data-fact="hi-bottles"></a>
+      </p>
+      <div class="buttons"><button type="button" class="b" id="hans-turn">Denmark's turn</button></div>
+      <p class="result" id="hans-result" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="step" id="hans-split">
+    <div class="card">
+      <h3>Half each</h3>
+      <p>
+        On 14 June 2022 they agreed to split the island along a natural ravine.<a class="src" data-fact="hi-split"></a>
+        That gives Canada its first land border with anyone but the United States, all 1.2 km of
+        it.<a class="src" data-fact="hi-second"></a>
+      </p>
+      <p>It has been signed, but as far as we can tell it isn't in force yet.<a class="src" data-fact="hi-status"></a></p>
+    </div>
+  </section>
+</section>
+
+
+        <section class="step last" id="end">
+          <div class="card">
+            <h2>One line, ten borders</h2>
+            <p>
+              Here they are, joined up. A river moved one. A lighthouse bent another. One changes guard twice a year, and one
+              mostly vanished at midnight. Every bend had a reason.
+            </p>
+            <p>Pick a name to go back to it. The line runs off the page because it isn't finished.</p>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <section class="receipts" id="sources">
+      <h2>Where every fact comes from</h2>
+      <p>Each one has at least two sources. The quotes are there so you can check them yourself.</p>
+      <div id="receipt-list"></div>
+      <h3>The shapes</h3>
+      <p>
+        The maps are real. Märket's border uses the official survey coordinates from 2006. All the other borders, islands and
+        rivers are © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, measured against
+        official lengths and areas before they were drawn. Cooch Behar's enclaves are as they were mapped before 2015. The
+        Red Sea coast further out is from <a href="https://www.naturalearthdata.com/">Natural Earth</a>. Houses, boats and
+        other small drawings are only sketches.
+      </p>
+    </section>
+
+    <section class="about" id="about">
+      <h2><span class="on">Hi, I'm</span> <span class="off">Devraj</span></h2>
+      <svg viewBox="-70 -65 280 130" aria-hidden="true">
+        <g id="glass">
+          <circle class="lens" r="52" />
+          <path class="grid" d="M-43-29H43M-52 0H52M-43 29H43" />
+          <path class="grid spin" style="animation-delay: -1.75s" d="M0-52a52 52 0 0 1 0 104" />
+          <path class="grid spin" style="animation-delay: -5.25s" d="M0-52a52 52 0 0 1 0 104" />
+          <path class="grid spin" style="animation-delay: -8.75s" d="M0-52a52 52 0 0 1 0 104" />
+          <path class="grid spin" style="animation-delay: -12.25s" d="M0-52a52 52 0 0 1 0 104" />
+        </g>
+        <use href="#glass" x="140" />
+        <path class="fill-b" d="M52 0q18-22 36 0z" />
+        <path class="line" d="M-4070 0H-52a52 52 0 1 1 104 0a52 52 0 1 1-104 0a52 52 0 1 1 104 0q18-22 36 0a52 52 0 1 1 104 0a52 52 0 1 1-104 0a52 52 0 1 1 104 0H4070" />
+      </svg>
+      <div class="words">
+        <div>
+          <p class="lead">Devraj Valmiki, to be exact. I'm a geography nerd, and I made this site.</p>
+          <p>
+            I like reading about geography, and I like having fun with it even more. So here are ten odd borders you can
+            pull, push and sail along.
+          </p>
+        </div>
+        <div>
+          <h3>How it works</h3>
+          <p>The whole site is one line. Scroll or press Play, and it bends from one border into the next.</p>
+        </div>
+        <div>
+          <h3>Is it all true?</h3>
+          <p>
+            Don't take my word for it. Every fact has at least two sources, and you can read their exact words in
+            <a href="#sources" data-go="sources">Sources</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div id="receipt" popover="auto" role="dialog" aria-label="Sources"></div>
+  </body>
+</html>

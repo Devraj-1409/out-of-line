@@ -20,5 +20,5 @@ const storyText = (): Plugin => ({
   },
 });
 
-// Relative paths, so the built site works from any folder, including GitHub Pages.
-export default defineConfig({ base: './', plugins: [storyText()] });
+// GitHub Pages serves the docs folder as it is, so run the build before you push. Relative paths make it work from any address.
+export default defineConfig({ base: './', build: { outDir: 'docs' }, plugins: [storyText()] });
