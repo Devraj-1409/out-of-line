@@ -161,7 +161,7 @@ export const create: CreateStory = ({ under, over, redraw }) => {
       return lerp(pull[i].at, pull[i + 1].at, k * SPRINGS - i);
     });
   function leap(time: number) {
-    const steps = clamp(Math.ceil((time - last) / 4), 1, 16);
+    const steps = Math.max(1, Math.ceil((time - last) / 4));
     let busy = false;
     pull.forEach((spring, i) => {
       let goal = 0;

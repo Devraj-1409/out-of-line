@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { setPace, siteTime } from '../src/clock.ts';
+import { onFrame, setPace, siteTime } from '../src/clock.ts';
 
 const stories = new URL('../src/stories/', import.meta.url);
 const texts = readdirSync(stories, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => [d.name, readFileSync(new URL(`${d.name}/text.html`, stories), 'utf8')] as const);
@@ -22,14 +22,26 @@ test('Play only presses and slides things on its own card, as far as they go', (
       }
 });
 
-test('at double speed the clock runs twice as fast, and changing speed never makes it jump', () => {
-  const before = siteTime();
+test('at double speed the clock runs twice as fast, for everything at once, and never takes a big jump', () => {
+  let real = 5000;
+  const waiting: ((now: number) => void)[] = [];
+  performance.now = () => real;
+  globalThis.requestAnimationFrame = (step) => waiting.push(step);
+  /** How far two animations get if they ask for a frame, and it comes after so many milliseconds. */
+  const after = (ms: number) => {
+    const [before, seen] = [siteTime(), [] as number[]];
+    for (let i = 0; i < 2; i++) onFrame((time) => seen.push(time - before));
+    real += ms;
+    waiting.splice(0).forEach((step) => step(real));
+    return seen;
+  };
+  assert.deepEqual(after(16), [16, 16]);
   setPace(2);
-  const later = performance.now() + 1000;
-  assert.ok(Math.abs(siteTime() - before) < 50);
-  assert.ok(Math.abs(siteTime(later + 100) - siteTime(later) - 200) < 1e-6);
+  assert.deepEqual(after(16), [32, 32]);
+  assert.deepEqual(after(3000), [100, 100]);
   setPace(1);
-  assert.ok(Math.abs(siteTime(later + 1100) - siteTime(later + 1000) - 100) < 1e-6);
+  real += 60_000;
+  assert.deepEqual(after(16), [16, 16], 'after a rest it starts as gently as ever');
 });
 
 test('everything that moves in a story goes by that clock, so it speeds up with Play', () => {

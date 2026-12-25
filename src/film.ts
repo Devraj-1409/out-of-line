@@ -91,7 +91,7 @@ export function setupFilm(steps: HTMLElement[], page: Page) {
   let rolling = false;
   let playing = false;
   let speed = 1;
-  let [spent, before, seat, frame] = [0, 0, 0, 0];
+  let [spent, before, seat, frame, stopped] = [0, 0, 0, 0, 0];
   /** The card the page is at and since when, so nobody waits for what they have already read. */
   let [card, since] = [-1, 0];
 
@@ -173,7 +173,7 @@ export function setupFilm(steps: HTMLElement[], page: Page) {
   function tick(now: number) {
     // The page isn't where the film left it, so somebody would rather look around.
     if (Math.abs(scrollY - seat) > 3) return pause();
-    const dt = clamp(now - before, 0, 200) / 1000;
+    const dt = (now - before) / 1000;
     before = now;
     spent += dt;
     const k = shot.seconds ? clamp(spent / shot.seconds) : 1;
@@ -198,7 +198,7 @@ export function setupFilm(steps: HTMLElement[], page: Page) {
     if (rolling) pause();
     if (reel && Math.abs(scrollY - seat) <= 3) {
       // It goes on where it stopped. If that was for reading, some of the waiting is done.
-      if (shot.reading) spent += (siteTime() - before) / 1000;
+      if (shot.reading) spent += (performance.now() - stopped) / 1000;
     } else {
       if (page.at() > steps.length - 1.5) page.rewind();
       const p = page.at();
@@ -215,6 +215,7 @@ export function setupFilm(steps: HTMLElement[], page: Page) {
     if (!rolling) return;
     if (!playing) reel = null;
     rolling = playing = false;
+    stopped = performance.now();
     cancelAnimationFrame(frame);
     hand.follow(null, false, 0);
     dress();

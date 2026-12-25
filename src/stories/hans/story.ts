@@ -107,7 +107,7 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
   }
   function fly(then: number) {
     onFrame((time) => {
-      const passed = Math.min(50, time - then);
+      const passed = time - then;
       const gone = Math.abs(now - 1) > 0.7 || over.style.display === 'none';
       if (gone) waiting = 0;
       // With another visitor waiting, they hurry up.

@@ -120,7 +120,7 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
     moving = onFrame((time) => {
       moving = 0;
       const goal = goals(sideOf(door));
-      const pull = calm.matches || !onScreen ? 1 : 1 - Math.exp(-Math.min(50, time - before) / 90);
+      const pull = calm.matches || !onScreen ? 1 : 1 - Math.exp((before - time) / 90);
       now = now.map((v, i) => (Math.abs(goal[i] - v) < (i ? 0.004 : 0.4) ? goal[i] : lerp(v, goal[i], pull)));
       if (now.some((v, i) => v !== goal[i])) animate(time);
       redraw();

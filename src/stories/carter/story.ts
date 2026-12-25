@@ -164,7 +164,7 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
     let last = siteTime();
     const tick = (time: number) => {
       if (bend.broken) return void (running = false);
-      let dt = Math.min(0.05, Math.max(0, time - last) / 1000);
+      let dt = (time - last) / 1000;
       last = time;
       if (slow) {
         const k = clamp((time - slow.start) / 1100);
@@ -262,7 +262,7 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
     driving = true;
     let last = siteTime();
     const tick = (time: number) => {
-      const dt = Math.min(50, Math.max(0, time - last));
+      const dt = time - last;
       last = time;
       if (now < 2.5) return void (driving = false);
       const left = heading > 0 ? 1 - along : along;

@@ -157,7 +157,7 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
     onFrame(frame);
   }
   function frame(now: number) {
-    const dt = Math.min(0.05, (now - before) / 1000);
+    const dt = (now - before) / 1000;
     before = now;
     if (route) {
       const left = dist(target, route);
@@ -212,7 +212,7 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
     onFrame((now) => {
       sailing = over.style.display !== 'none' && Math.abs(last.t - 2) < 0.4;
       if (!sailing) return;
-      sailed += Math.min(50, now - then) / 1000;
+      sailed += (now - then) / 1000;
       drift();
       sail(now);
     });
