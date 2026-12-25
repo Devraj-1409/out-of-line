@@ -1,3 +1,4 @@
+import { onFrame, siteTime } from './clock.ts';
 import { clamp } from './geo.ts';
 
 /** The screen, the part of it the map should fill (the rest is for the text), and how far down the cards stop. */
@@ -40,15 +41,16 @@ export const fade = (p: number, a: number, b: number, c = 98, d = 99) => Math.mi
 
 export const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
-export function tween(from: number, to: number, ms: number, step: (v: number) => void) {
+/** Runs from one number to another, slowing down towards the end unless told to go `evenly`. */
+export function tween(from: number, to: number, ms: number, step: (v: number) => void, evenly = false) {
   if (calm.matches) return step(to);
-  const start = performance.now();
+  const start = siteTime();
   const tick = (now: number) => {
     const t = clamp((now - start) / ms);
-    step(from + (to - from) * (1 - (1 - t) ** 3));
-    if (t < 1) requestAnimationFrame(tick);
+    step(from + (to - from) * (evenly ? t : 1 - (1 - t) ** 3));
+    if (t < 1) onFrame(tick);
   };
-  requestAnimationFrame(tick);
+  onFrame(tick);
 }
 
 export const byId = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;

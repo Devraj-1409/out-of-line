@@ -1,4 +1,5 @@
 import './style.css';
+import { onFrame, siteTime } from '../../clock.ts';
 import { clamp, dist, joinParts, lerp, ringArea, toPath, type Pt } from '../../geo.ts';
 import { makeGrip } from '../../grip.ts';
 import { byId, calm, el, fade, set, show, water, type View } from '../../svg.ts';
@@ -152,8 +153,8 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
   function run() {
     if (running) return;
     running = true;
-    before = performance.now();
-    requestAnimationFrame(frame);
+    before = siteTime();
+    onFrame(frame);
   }
   function frame(now: number) {
     const dt = Math.min(0.05, (now - before) / 1000);
@@ -187,7 +188,7 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
     const lively = walker.move(at, went, speed, dt);
     const away = over.style.display === 'none' || Math.abs(last.t - 1) > 0.6;
     running = !away && (lively || route !== null || dist(at, target) > 0.3);
-    if (running) requestAnimationFrame(frame);
+    if (running) onFrame(frame);
     else {
       at = target;
       walker.pose(at, 0);
@@ -208,7 +209,7 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
   let sailing = false;
   let sailed = 0;
   function sail(then: number) {
-    requestAnimationFrame((now) => {
+    onFrame((now) => {
       sailing = over.style.display !== 'none' && Math.abs(last.t - 2) < 0.4;
       if (!sailing) return;
       sailed += Math.min(50, now - then) / 1000;
@@ -351,7 +352,7 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
       set(swim, { d: toPath([from, [lerp(from[0], to[0], swam), lerp(from[1], to[1], swam)]]) });
       if (Math.abs(t - 2) < 0.4 && !sailing && !calm.matches) {
         sailing = true;
-        sail(performance.now());
+        sail(siteTime());
       }
     },
   };

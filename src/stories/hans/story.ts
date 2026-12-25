@@ -1,4 +1,5 @@
 import './style.css';
+import { onFrame } from '../../clock.ts';
 import { clamp, dist, joinParts, lerp, POINTS, toPath, type Pt } from '../../geo.ts';
 import { byId, calm, el, fade, set, show, water, type View } from '../../svg.ts';
 import { presence, type CreateStory } from '../story.ts';
@@ -100,12 +101,12 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
     p = calm.matches ? 1 : 0;
     said = false;
     if (p) say();
-    else requestAnimationFrame((time) => fly(time));
+    else onFrame((time) => fly(time));
     offer();
     redraw();
   }
   function fly(then: number) {
-    requestAnimationFrame((time) => {
+    onFrame((time) => {
       const passed = Math.min(50, time - then);
       const gone = Math.abs(now - 1) > 0.7 || over.style.display === 'none';
       if (gone) waiting = 0;

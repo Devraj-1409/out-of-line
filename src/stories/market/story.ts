@@ -68,7 +68,7 @@ export const create: CreateStory = ({ under, over, redraw }) => {
     ruleTangle.hidden = !v.tangled;
     write(ruleTangle, 'The border crosses itself');
     needle.style.left = `${50 + 50 * Math.max(-1, Math.min(1, v.delta / 6000))}%`;
-    write(result, v.solved ? "Solved. Both countries would sign that. Scroll on to see the surveyors' answer." : '');
+    write(result, v.solved ? 'Solved. Both countries would sign that.' : '');
     redraw();
   }
   byId('fix-reset').addEventListener('click', () => {
@@ -77,20 +77,20 @@ export const create: CreateStory = ({ under, over, redraw }) => {
     solving++;
     update();
   });
-  // One point after the other, the way you'd drag them.
+  // One point after the other, the way you'd drag them. The hand needs a moment to get to each.
   byId('market-fix').addEventListener('auto', () => {
     const mine = ++solving;
     const start = rules.startHandles();
     moved = true;
-    tween(0, 1, 4400, (v) => {
+    tween(0, HANDLES, 1200 * HANDLES, (t) => {
+      gripNodes.forEach((grip, i) => grip.node.classList.toggle('held', mine === solving && i === Math.floor(t)));
       if (mine !== solving) return;
-      const t = 1 - Math.cbrt(1 - v);
       handles = start.map((p, i) => {
-        const k = smooth(clamp(t * 3 - i / 2));
+        const k = smooth(clamp((t - i - 0.4) / 0.55));
         return [lerp(p[0], ANSWER[i][0], k), lerp(p[1], ANSWER[i][1], k)];
       });
       update();
-    });
+    }, true);
   });
 
   return {

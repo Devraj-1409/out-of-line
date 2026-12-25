@@ -1,4 +1,5 @@
 import './style.css';
+import { onFrame, siteTime } from '../../clock.ts';
 import { clamp, dist, joinParts, lerp, lineLength, resample, toPath, type Pt } from '../../geo.ts';
 import { makeGrip } from '../../grip.ts';
 import { fitMap, type Box } from '../../map.ts';
@@ -160,7 +161,7 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
   function run() {
     if (running) return;
     running = true;
-    let last = performance.now();
+    let last = siteTime();
     const tick = (time: number) => {
       if (bend.broken) return void (running = false);
       let dt = Math.min(0.05, Math.max(0, time - last) / 1000);
@@ -190,9 +191,9 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
         if (Math.hypot(...bend.border) > 0.15 || nudges) say('The border came with you. Lawyers call it accretion.');
         return;
       }
-      requestAnimationFrame(tick);
+      onFrame(tick);
     };
-    requestAnimationFrame(tick);
+    onFrame(tick);
   }
 
   const wide = () => maps[1].size * WIDE;
@@ -212,7 +213,7 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
   );
   nudge.addEventListener('click', () => {
     if (bend.broken) return;
-    slow = { from: pulled, to: NUDGES[nudges++ % NUDGES.length], start: performance.now() };
+    slow = { from: pulled, to: NUDGES[nudges++ % NUDGES.length], start: siteTime() };
     if (calm.matches) {
       pulled = slow.to;
       bend = { ...atRest(), river: pulled, border: pulled };
@@ -259,7 +260,7 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
     }
     if (driving) return;
     driving = true;
-    let last = performance.now();
+    let last = siteTime();
     const tick = (time: number) => {
       const dt = Math.min(50, Math.max(0, time - last));
       last = time;
@@ -273,9 +274,9 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
       if (heading < 0 && along < 0.6) takeOff = 0;
       redraw();
       if ((heading > 0 && along >= 1 && takeOff >= 1) || (heading < 0 && along <= 0)) driving = false;
-      else requestAnimationFrame(tick);
+      else onFrame(tick);
     };
-    requestAnimationFrame(tick);
+    onFrame(tick);
   }
   again.addEventListener('click', () => drive(heading > 0 ? -1 : 1));
 

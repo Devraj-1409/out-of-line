@@ -1,4 +1,5 @@
 import './style.css';
+import { onFrame, siteTime } from '../../clock.ts';
 import { clamp, dist, joinParts, lerp, mix, POINTS, resample, smooth, toPath, type Pt } from '../../geo.ts';
 import { makeGrip } from '../../grip.ts';
 import { boxAround, fitMap } from '../../map.ts';
@@ -116,7 +117,7 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
   let onScreen = false;
 
   function animate(before: number) {
-    moving = requestAnimationFrame((time) => {
+    moving = onFrame((time) => {
       moving = 0;
       const goal = goals(sideOf(door));
       const pull = calm.matches || !onScreen ? 1 : 1 - Math.exp(-Math.min(50, time - before) / 90);
@@ -128,17 +129,19 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
   function update() {
     const say = RESULTS[sideOf(door)];
     if (result.textContent !== say) result.textContent = say;
-    if (!moving) animate(performance.now());
+    if (!moving) animate(siteTime());
     redraw();
   }
-  // Play moves the door one place along: onto the border first, then into Belgium.
+  // Play moves the door one place along: onto the border first, then into Belgium. The hand needs a moment to get there.
   byId('baarle-door').addEventListener('auto', () => {
     const mine = ++pushing;
-    tween(door, { nl: 0, both: 80, be: -80 }[sideOf(door)], 1000, (v) => {
+    const [from, to] = [door, { nl: 0, both: 80, be: -80 }[sideOf(door)]];
+    tween(0, 1, 1700, (t) => {
+      grip.node.classList.toggle('held', mine === pushing && t < 1);
       if (mine !== pushing) return;
-      door = v;
+      door = lerp(from, to, smooth(clamp((t - 0.35) / 0.6)));
       update();
-    });
+    }, true);
   });
   // Let go of the door on the border, and it settles exactly on the line. The arrow keys don't, or they'd get stuck there.
   grip.node.addEventListener('pointerup', () => {
@@ -146,7 +149,7 @@ export const create: CreateStory = ({ under, over, defs, redraw }) => {
     const settle = () => {
       door = calm.matches || Math.abs(door) < 0.5 ? 0 : door * 0.8;
       update();
-      if (door) requestAnimationFrame(settle);
+      if (door) onFrame(settle);
     };
     settle();
   });

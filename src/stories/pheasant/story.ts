@@ -1,4 +1,5 @@
 import './style.css';
+import { onFrame, siteTime } from '../../clock.ts';
 import { clamp, joinParts, lerp, resample, toPath, type Pt } from '../../geo.ts';
 import { byId, calm, el, fade, set, show, tween, water, type View } from '../../svg.ts';
 import { presence, type CreateStory } from '../story.ts';
@@ -175,13 +176,13 @@ export const create: CreateStory = ({ under, over, redraw }) => {
     });
     last = time;
     running = busy;
-    if (busy) requestAnimationFrame(leap);
+    if (busy) onFrame(leap);
     else orders = orders.slice(-1);
     redraw();
   }
   function send(side: number) {
     if (orders.at(-1)!.side === side) return false;
-    const time = performance.now();
+    const time = siteTime();
     orders.push({ time, side });
     if (calm.matches) {
       for (const spring of pull) Object.assign(spring, { at: side, speed: 0 });
@@ -189,7 +190,7 @@ export const create: CreateStory = ({ under, over, redraw }) => {
     } else if (!running) {
       running = true;
       last = time;
-      requestAnimationFrame(leap);
+      onFrame(leap);
     }
     return true;
   }

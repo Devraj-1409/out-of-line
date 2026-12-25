@@ -1,4 +1,5 @@
 import './style.css';
+import { onFrame, siteTime } from '../../clock.ts';
 import { clamp, lerp, resample, smooth, type Pt } from '../../geo.ts';
 import { byId, calm, el, fade, set, show, type View } from '../../svg.ts';
 import { presence, type CreateStory } from '../story.ts';
@@ -111,17 +112,17 @@ export const create: CreateStory = ({ under, over, redraw }) => {
     if (calm.matches) return setZoom(to);
     // Slow enough on the way in to meet everything, quick on the way out.
     const time = Math.abs(to - from) * (to ? 13_000 : 4500);
-    const start = performance.now();
+    const start = siteTime();
     const tick = (at: number) => {
       if (Math.abs(now - 1) > 0.45) return stop();
       const k = clamp((at - start) / time);
       // Off gently, then steady, then gently to a stop.
       setZoom(lerp(from, to, lerp(k, smooth(k), 0.5)));
-      if (k < 1) trip = requestAnimationFrame(tick);
+      if (k < 1) trip = onFrame(tick);
       else stop();
     };
     button.textContent = 'Stop';
-    trip = requestAnimationFrame(tick);
+    trip = onFrame(tick);
   });
 
   const sized = (node: Element, [x, y]: Pt, size: number, turn = 0) => set(node, { transform: `translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${turn}) scale(${size.toFixed(5)})` });

@@ -39,8 +39,8 @@ main { position: relative; }
 .stage svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .steps { position: relative; margin-top: calc(var(--bar) - 100lvh); pointer-events: none; }
 /* The bottom padding lets each card leave the screen before the next one arrives. */
-.step { min-height: 165svh; padding: 0 0 26svh var(--edge); }
-.step.play { min-height: 185svh; }
+.step { min-height: 122svh; padding: 0 0 26svh var(--edge); }
+.step.play { min-height: 136svh; }
 /* A bookmark lands with the story's first card exactly in place. */
 .story { scroll-margin-top: var(--dock); }
 .step.last { min-height: 125svh; }
@@ -90,6 +90,18 @@ body.playing #play .go, body:not(.playing) .halt { display: none; }
 #menu #play svg { display: block; width: 0.8rem; height: 0.8rem; }
 .tapped { animation: tap 0.5s; }
 @keyframes tap { 35% { background: var(--ink); color: var(--paper); transform: scale(0.94); } }
+/* How fast it plays. Only there while it does. */
+body:not(.playing) #speed { display: none; }
+#menu #speed { align-self: center; min-width: 3rem; margin-right: -0.5rem; padding: 0.5rem 0.4rem; border: 1.5px solid var(--ink); border-radius: 0.3rem; }
+#menu #speed:hover { background: var(--ink); color: var(--paper); text-decoration: none; }
+#speed b { font-weight: 700; }
+#speed span { display: none; }
+/* The hand that shows what Play is doing. Its fingertip is at 0 0. */
+#hand { position: fixed; left: 0; top: 0; z-index: 2; width: 2.75rem; height: 2.75rem; overflow: visible; fill: var(--paper); stroke: var(--ink); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; opacity: 0; pointer-events: none; transition: opacity 0.2s; }
+#hand.on { opacity: 1; }
+#hand circle { fill: none; opacity: 0; }
+#hand path { transition: transform 0.12s; }
+#hand.down path { transform: scale(0.88); }
 
 /* Bookmarks: a thin line down the edge with a dot per story. Reach for it and the names come out.
    On phones the Stories button opens them as a list. */
@@ -154,6 +166,18 @@ body:not([data-at='home']) #bookmark-list:not(:popover-open) { display: none; }
   background: var(--paper);
   box-shadow: 0 0 0 1.25rem var(--paper);
 }
+/* The last line on every card: there's more, further down. */
+.next { position: relative; display: flex; align-items: center; gap: 0.5rem; min-height: 1.5rem; padding: 0.3rem 0 0; border: 0; border-radius: 0; background: none; color: inherit; font-size: 0.9375rem; line-height: 1.25; text-align: left; }
+.next:hover { box-shadow: none; }
+.next:hover span { text-decoration: underline; text-underline-offset: 0.25em; }
+/* Easier to hit than it looks. */
+.next::after { content: ''; position: absolute; inset: -0.4rem 0 -0.6rem; }
+.next svg { flex: none; width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.here .next svg { animation: nudge 4.5s 1s ease-in-out infinite; }
+.next small { margin-left: auto; padding-left: 0.5rem; color: var(--soft); font-size: 0.8125rem; font-weight: 500; white-space: nowrap; }
+body.playing .by-hand, body:not(.playing) .by-film { display: none; }
+/* Twice down, then a rest. */
+@keyframes nudge { 0%, 14%, 28% { transform: none; } 7%, 21% { transform: translateY(0.3rem); } }
 mark { color: inherit; padding: 0 0.25em; border-radius: 0.2em; }
 mark.a, button.a { background: var(--a); }
 mark.b, button.b { background: var(--b); }
@@ -328,8 +352,8 @@ svg .sheet-name { font-size: 0.9375rem; font-weight: 700; text-anchor: start; }
 @media (max-width: 899px) {
   :root { --bar: calc(3.25rem + env(safe-area-inset-bottom)); --dock: calc(54svh - 3.25rem); }
   body { font-size: 1rem; }
-  .step { min-height: 172svh; padding: 0 var(--edge) 62svh; }
-  .step.play { min-height: 200svh; }
+  .step { min-height: 135svh; padding: 0 var(--edge) 62svh; }
+  .step.play { min-height: 148svh; }
   /* The last card stays below the finished line until the whole page moves on. */
   .step.last { padding-bottom: 1rem; }
   .hero { min-height: calc(100svh + 2rem); padding-bottom: 0; }
@@ -354,7 +378,14 @@ svg .sheet-name { font-size: 0.9375rem; font-weight: 700; text-anchor: start; }
   #menu svg { display: block; width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
   #menu [aria-current] svg { fill: var(--a); }
   /* A round button in the middle of the bar, with the waiting time running round it. */
-  #menu a[href='#sources'], #menu a[href='#about'] { order: 2; }
+  #menu a[href='#sources'], #menu #speed { order: 2; }
+  #menu a[href='#about'] { order: 3; }
+  /* While it plays, the speed takes the place next to the button. */
+  body.playing #menu a[href='#sources'] { display: none; }
+  #menu #speed { align-self: stretch; min-width: 0; margin: 0; padding: 0; border: 0; }
+  #menu #speed:hover { background: none; color: inherit; }
+  #speed b { display: grid; place-items: center; height: 1.5rem; font-size: 1.125rem; line-height: 1; }
+  #speed span { display: block; }
   #menu #play { order: 1; place-self: center; min-width: 0; width: 2.75rem; height: 2.75rem; margin: 0; padding: 0; border-radius: 50%; background: var(--ink); }
   body.playing #menu #play { background: radial-gradient(var(--ink) 1.05rem, transparent 1.1rem), conic-gradient(var(--a) calc(var(--k, 0) * 1turn), var(--hair) 0); }
   #menu #play svg { width: 1.1rem; height: 1.1rem; fill: none; stroke-width: 3; }
@@ -392,4 +423,5 @@ svg .sheet-name { font-size: 0.9375rem; font-weight: 700; text-anchor: start; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .spin { animation-play-state: paused; }
+  .here .next svg { animation: none; }
 }

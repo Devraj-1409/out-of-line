@@ -6,6 +6,7 @@ import { setupFilm } from './film.ts';
 import { createFinale } from './finale.ts';
 import { beyond, clamp, joinParts, leftSide, lerp, mix, POINTS, smooth, toPath, type Pt } from './geo.ts';
 import { setupMenu } from './menu.ts';
+import { setupNext } from './next.ts';
 import { setupReceipts } from './receipts.ts';
 import { creators } from './stories/index.ts';
 import type { Frame } from './stories/story.ts';
@@ -167,9 +168,12 @@ function draw(now: number) {
   for (const path of [bold, thin]) show(path, lerp(1, visible, veil));
 
   instrument(p, i, t, room);
-  // The words on the title page are gone by the time the first card is in place.
+  // The title page is gone by the time the first card is in place.
   show(document.querySelector<HTMLElement>('.dek')!, fade(p, -2, -1, 0.4, 0.8));
+  document.querySelector('h1')!.style.opacity = String(fade(p, -2, -1, 0.8, 1));
   bookmarks.update(p);
+  film.update(p);
+  signs.update(p);
 }
 
 /** The coordinates and scale bar in the corner. */
@@ -223,7 +227,8 @@ const home = byId('home');
 setupReceipts(chapters);
 const bookmarks = setupBookmarks(chapters, (id) => travel(byId(id)));
 setupMenu(travel);
-setupFilm(steps, { at: phase, rewind: () => travel(home) });
+const film = setupFilm(steps, { at: phase, rewind: () => travel(home) });
+const signs = setupNext(steps, chapters, film.turn);
 layout();
 // The title's line starts out straight.
 drawn = chapters[0].story.frames()[0].line;

@@ -1,4 +1,5 @@
 import './style.css';
+import { onFrame, siteTime } from '../../clock.ts';
 import { beyond, clamp, inRing, joinParts, leftSide, lerp, levelCuts, POINTS, smooth, toPath, type Pt } from '../../geo.ts';
 import { boxAround, fitMap, type Box } from '../../map.ts';
 import { makeShatter } from '../../shatter.ts';
@@ -36,10 +37,10 @@ function run(ms: number, step: (v: number) => void) {
     step(1);
     return () => {};
   }
-  const start = performance.now();
-  let id = requestAnimationFrame(function tick(now) {
+  const start = siteTime();
+  let id = onFrame(function tick(now) {
     const v = clamp((now - start) / ms);
-    if (v < 1) id = requestAnimationFrame(tick);
+    if (v < 1) id = onFrame(tick);
     step(v);
   });
   return () => cancelAnimationFrame(id);

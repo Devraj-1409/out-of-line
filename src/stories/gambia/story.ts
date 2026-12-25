@@ -1,4 +1,5 @@
 import './style.css';
+import { onFrame, siteTime } from '../../clock.ts';
 import { clamp, dist, joinParts, lerp, mix, nearestOnRing, resample, smooth, toPath, type Pt } from '../../geo.ts';
 import { makeGrip } from '../../grip.ts';
 import { byId, calm, el, fade, set, show, tween, water, type View } from '../../svg.ts';
@@ -96,7 +97,7 @@ export const create: CreateStory = ({ under, over, redraw }) => {
     slider.value = String((goal / voyage.length) * 100);
     if (!sailing) {
       sailing = true;
-      requestAnimationFrame(step);
+      onFrame(step);
     }
   }
   function step() {
@@ -118,7 +119,7 @@ export const create: CreateStory = ({ under, over, redraw }) => {
     }
     redraw();
     sailing = sailed !== goal;
-    if (sailing) requestAnimationFrame(step);
+    if (sailing) onFrame(step);
   }
   slider.addEventListener('input', () => setGoal((Number(slider.value) / 100) * voyage.length));
   // The river winds about, so on the keyboard left and right mean downstream and upstream.
@@ -179,7 +180,7 @@ export const create: CreateStory = ({ under, over, redraw }) => {
     }
     firing = true;
     let told = false;
-    const start = performance.now();
+    const start = siteTime();
     const tick = (now: number) => {
       // The balls land at 1; the puffs and the twang are over at 2.
       flight = clamp((now - start) / 950, 0, 2);
@@ -189,9 +190,9 @@ export const create: CreateStory = ({ under, over, redraw }) => {
       }
       firing = flight < 2;
       redraw();
-      if (firing) requestAnimationFrame(tick);
+      if (firing) onFrame(tick);
     };
-    requestAnimationFrame(tick);
+    onFrame(tick);
   });
   /** The line near a hit swings like a plucked string. */
   function twang(line: Pt[]): Pt[] {
@@ -243,7 +244,7 @@ export const create: CreateStory = ({ under, over, redraw }) => {
   byId('gambia-race').addEventListener('click', () => {
     const run = ++racing;
     say('gambia-race-result', '');
-    const start = performance.now();
+    const start = siteTime();
     let told = 0;
     const tick = (now: number) => {
       if (run !== racing) return;
@@ -255,9 +256,9 @@ export const create: CreateStory = ({ under, over, redraw }) => {
         say('gambia-race-result', words);
       }
       redraw();
-      if (race < 1) requestAnimationFrame(tick);
+      if (race < 1) onFrame(tick);
     };
-    requestAnimationFrame(tick);
+    onFrame(tick);
   });
 
   function cameraAt(t: number): Camera {
